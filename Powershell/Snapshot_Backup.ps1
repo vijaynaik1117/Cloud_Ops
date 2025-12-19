@@ -5,8 +5,8 @@ Exports snapshot report to CSV.
 #>
 
 # Excel file path
-$ExcelPath = "C:\Users\NaikVija\Scripts\vm_list.xlsx"
-$ReportPath = "C:\Users\NaikVija\Scripts\Snapshot_Report.csv"
+$ExcelPath = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\vm_list.xlsx"
+$ReportPath = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\Snapshot_Report.csv"
 
 # Import Excel
 try {

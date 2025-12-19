@@ -14,7 +14,7 @@ $ErrorActionPreference = "SilentlyContinue"
 $ProgressPreference = "SilentlyContinue"
 
 # ==== Config ====
-$reportDir  = "C:\Reports"
+$reportDir  = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\Reports"
 $reportFile = "$reportDir\AzureStoragePerfReport.csv"
 $tempFile   = "$reportDir\AzureStoragePerfReport_temp.csv"
 $logFile    = "$reportDir\AzureStoragePerfReport.log"

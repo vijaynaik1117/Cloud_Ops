@@ -9,7 +9,7 @@ $ErrorActionPreference = "SilentlyContinue"
 $ProgressPreference = "SilentlyContinue"
 
 # ==== Config ====
-$reportDir = "C:\Reports"
+$reportDir = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\Reports"
 $tempFile = "$reportDir\AzureStorageGrowth_temp.csv"
 $reportFile = "$reportDir\AzureStorageGrowthReport.csv"
 $logFile = "$reportDir\AzureStorageGrowthReport.log"

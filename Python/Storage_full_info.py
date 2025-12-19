@@ -5,8 +5,8 @@ from azure.identity import AzureCliCredential
 from azure.mgmt.storage import StorageManagementClient
 from azure.mgmt.monitor import MonitorManagementClient
 
-INPUT_FILE = r"C:\Users\NaikVija\Scripts\storage_accounts_report.csv"
-OUTPUT_FILE = r"C:\Users\NaikVija\Scripts\storage_full_inventory.csv"
+INPUT_FILE = r"C:\Users\NaikVija\Scripts\Cloud_Ops\Python\storage_accounts_report.csv"
+OUTPUT_FILE = r"C:\Users\NaikVija\Scripts\Cloud_Ops\Python\storage_full_inventory.csv"
 
 
 # ============================================================

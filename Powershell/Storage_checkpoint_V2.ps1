@@ -2,7 +2,7 @@
 # Prereqs: az CLI logged in (az login), ImportExcel module installed for Excel export.
 
 $ErrorActionPreference = "Stop"
-$ReportDir = "C:\Reports"
+$ReportDir = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\Reports"
 if (-not (Test-Path $ReportDir)) { New-Item -Path $ReportDir -ItemType Directory | Out-Null }
 
 $CsvTemp   = Join-Path $ReportDir "Storage_FAST_temp.csv"
