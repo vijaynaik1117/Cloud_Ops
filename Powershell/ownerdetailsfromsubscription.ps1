@@ -2,7 +2,7 @@
 Connect-AzAccount
 
 # Path to Excel file
-$excelPath = "C:\Temp\storage_accounts.xlsx"
+$excelPath = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\Storage_Invetory\storage_accounts.xlsx"
 
 # Import Excel
 $storageList = Import-Excel $excelPath
@@ -43,4 +43,4 @@ foreach ($item in $storageList) {
 }
 
 # Export result
-$output | Export-Excel "C:\Temp\storage_owner_report.xlsx" -AutoSize
+$output | Export-Excel "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\Storage_Invetory\storage_owner_report.xlsx" -AutoSize
