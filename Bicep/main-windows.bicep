@@ -6,31 +6,31 @@
 // ###########################################
  
  
-param location string = 'West Europe  '
-param vmName string = 'NL-HQ-P-AP026'
-param vmIp string = '10.164.9.22'
-param vnetName string = 'vnet-euw-nl-hq-p-dmap2'
-param subnetName string = 'snet-euw-nl-hq-p-cicd'
+param location string = 'West Europe'
+param vmName string = 'FR-PG-P-AP033'
+param vmIp string = '10.196.83.25'
+param vnetName string = 'vnet-euw-fr-pg-p-uipath'
+param subnetName string = 'snet-euw-fr-pg-p-uipath'
 param storageAccountType string = 'Premium_LRS'
 param vmSize string = 'Standard_D4s_v3'
 param adminUsername string = 'winadmin'
 @secure()
 param adminPassword string
 param offer string = 'WindowsServer'
-param sku string = '2025-datacenter-g2'
+param sku string = '2019-Datacenter'
 param publisher string = 'MicrosoftWindowsServer'
 param osDiskSize int = 128
 param os string = 'win'
 param marketplace string = 'noncis'
-param vmResourceGroup string = 'rg-euw-nl-hq-p-dmap'
-param subid string = 'e3f5f758-aedc-45c5-96a5-09a81cf11df5'
+param vmResourceGroup string = 'rg-euw-fr-pg-p-uipath'
+param subid string = '1b31c489-a9e8-400f-9776-0035ff3f9526'
  
 @description('Is VM Details Verified')
 param deployVirtualMachine string
 
  var dataDiskDetails = [
    {
-     size: 50
+     size: 80
      storageAccountType: 'Premium_LRS'
    }
  ]

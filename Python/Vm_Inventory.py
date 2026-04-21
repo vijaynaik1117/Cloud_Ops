@@ -16,8 +16,8 @@ credential = DeviceCodeCredential()
 # ---------------------------
 # Input / Output files
 # ---------------------------
-vm_excel_file = r"C:\Users\NaikVija\Scripts\vm_list.xlsx"
-output_csv_file = r"C:\Users\NaikVija\Scripts\vm_report.csv"
+vm_excel_file = r"C:\Users\NaikVija\Scripts\Cloud_Ops\Python\vm_list.xlsx"
+output_csv_file = r"C:\Users\NaikVija\Scripts\Cloud_Ops\Python\vm_report.csv"
 output_json_file = r"C:\Users\NaikVija\Scripts\vm_report.json"
 
 # ---------------------------

@@ -1,0 +1,388 @@
+"VMName","Subscription","ResourceGroup","Status","Location","OperatingSystem","CostCenter","Approver","Owner","Error"
+"APERP11-test","alz-br-sg-p-sap","rg-use2-br-sg-p-sap-asr","VM deallocated","eastus2","Linux","BR-SG-604","llisboa@supergasbras.com.br","",""
+"APERP14-test","alz-br-sg-p-sap","rg-use2-br-sg-p-sap-asr","VM deallocated","eastus2","Linux","BR-SG-604","llisboa@supergasbras.com.br","",""
+"APERP20-test","alz-br-sg-p-sap","rg-use2-br-sg-p-sap-asr","VM deallocated","eastus2","Linux","BR-SG-604","llisboa@supergasbras.com.br","",""
+"APERP22-test","alz-br-sg-p-sap","rg-use2-br-sg-p-sap-asr","VM deallocated","eastus2","Linux","BR-SG-604","llisboa@supergasbras.com.br","",""
+"APERP41-test","alz-br-sg-p-sap","rg-use2-br-sg-p-sap-asr","VM deallocated","eastus2","Linux","BR-SG-604","llisboa@supergasbras.com.br","",""
+"BR-SG-D-AV1-1","alz-br-sg-d-dmap","rg-brs-br-sg-d-dmapavd","VM deallocated","brazilsouth","Windows","BR-SG-604","sweitse.leeuwen@shvenergy.com","sweitse.leeuwen@shvenergy.com",""
+"BR-SG-D-SAP009","alz-br-sg-d-sap","rg-use2-br-sg-d-sapclone","VM running","eastus2","Linux","BR-SG-604","","",""
+"BR-SG-P-AP002-test","alz-br-sg-p-sap","rg-use2-br-sg-p-sap-asr","Error","","","","","","Resource group 'rg-use2-br-sg-p-sap-asr' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-use2-br-sg-p-sap-asr' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : cbb3e42c-3ef8-4e66-8d6f-865904b3002d"
+"BR-SG-P-AP003","alz-br-sg-p-infrait","rg-use2-br-sg-p-infraitext","VM deallocated","eastus2","Windows","BR-SG-604","","",""
+"BR-SG-P-AV2-2","alz-br-sg-p-avd","RG-USE2-BR-SG-P-ITAVD","VM deallocated","eastus2","Windows","BR-SG-604","llisboa@supergasbras.com.br","abaptista@supergasbras.com.br",""
+"BR-SG-P-AV2-3","alz-br-sg-p-avd","rg-use2-br-sg-p-itavd","VM deallocated","eastus2","Windows","BR-SG-604","llisboa@supergasbras.com.br","abaptista@supergasbras.com.br",""
+"BR-SG-P-AV2-4","alz-br-sg-p-avd","rg-use2-br-sg-p-itavd","VM deallocated","eastus2","Windows","BR-SG-604","llisboa@supergasbras.com.br","abaptista@supergasbras.com.br",""
+"BR-SG-P-DC001","alz-br-sg-p-identity","rg-use2-br-sg-p-identity","VM deallocated","eastus2","Windows","BR-SG-604","llisboa@supergasbras.com.br","dan.pinheiro@supergasbras.com.br",""
+"BRSGAZMS05RPA","alz-br-sg-p-uipath","rg-use2-br-sg-p-uipath","VM deallocated","eastus2","Windows","BR-SG-604","llisboa@supergasbras.com.br","dan.pinheiro@supergasbras.com.br",""
+"BRTSTLX01EXC","alz-br-sg-p-infrait","rg-use2-br-sg-p-infraitint","Error","","","","","","Resource group 'rg-use2-br-sg-p-infraitint' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-use2-br-sg-p-infraitint' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 7ded316e-f915-46fa-82a5-13ffd683150d"
+"BRTVTMS01ESOC","alz-br-sg-p-apps","rg-use2-br-sg-p-apps-esoc","VM deallocated","eastus2","Unknown","BR-SG-604","llisboa@supergasbras.com.br","dan.pinheiro@supergasbras.com.br",""
+"BRTVTMS08APP","alz-br-sg-p-apps","rg-use2-br-sg-p-apps-wiseit","VM deallocated","eastus2","Unknown","BR-SG-604","llisboa@supergasbras.com.br","dan.pinheiro@supergasbras.com.br",""
+"CalorGBGImage","alz-gb-cg-p-avd","rg-euw-gb-cg-p-devavd","VM deallocated","westeurope","Windows","GB-CG-604","nwebber@calor.co.uk","jwalsh@calor.co.uk",""
+"DE-PG-P-AV0-9","alz-de-pg-p-erp","rg-euw-de-pg-p-erpavd","VM deallocated","westeurope","Windows","DE-PG-604","","",""
+"DE-PG-P-WBH01","CIP-DE-PG-P-AP001","cmp-de-pg-p-abh","VM deallocated","westeurope","Windows","DE-PG-604","jan.lukowsky@primagas.de","dirk.buedenbender@convista.com;meik.richters@primagas.de;igor.decastropardo@convista.com;pawel.januzik@convista.com",""
+"DK-PG-M-NAVMT02","CMP-DK-PG-M-PROD","rg-dk-pg-a-app","VM deallocated","westeurope","Windows","SE-SR-604","j.baraban@shve-srm.com","j.baraban@shve-srm.com",""
+"ES-PG-D-AP001","CIP-ES-PG-D-ADMP","RG-ES-PG-D","VM deallocated","westeurope","Windows","ES-PG-604","sweitse.leeuwen@shvenergy.com;l.zwanepol.k@shvenergy.com","NL_HQ_R_CCDATAANALYTICS_DMAP@shvenergy.com",""
+"ES-PG-P-AP005","CIP-ES-PG-P-ADMP","RG-ES-PG-P","VM deallocated","westeurope","Windows","ES-PG-604","sweitse.leeuwen@shvenergy.com;l.zwanepol.k@shvenergy.com","NL_HQ_R_CCDATAANALYTICS_DMAP@shvenergy.com",""
+"FR-PG-D-AV0-10","alz-fr-pg-d-boost","rg-euw-fr-pg-d-sapboostdataavd","VM deallocated","westeurope","Windows","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-D-AV0-12","alz-fr-pg-d-boost","rg-euw-fr-pg-d-sapboostdataavd","VM deallocated","westeurope","Windows","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-D-AV0-13","alz-fr-pg-d-boost","rg-euw-fr-pg-d-sapboostdataavd","VM deallocated","westeurope","Windows","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-D-AV0-14","alz-fr-pg-d-boost","rg-euw-fr-pg-d-sapboostdataavd","VM deallocated","westeurope","Windows","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-D-AV0-15","alz-fr-pg-d-boost","rg-euw-fr-pg-d-sapboostdataavd","VM deallocated","westeurope","Windows","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-D-AV0-16","alz-fr-pg-d-boost","rg-euw-fr-pg-d-sapboostdataavd","VM deallocated","westeurope","Windows","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-D-AV0-7","alz-fr-pg-d-boost","rg-euw-fr-pg-d-sapboostdataavd","VM deallocated","westeurope","Windows","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-D-AV0-8","alz-fr-pg-d-boost","rg-euw-fr-pg-d-sapboostdataavd","VM deallocated","westeurope","Windows","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-D-AV0-9","alz-fr-pg-d-boost","rg-euw-fr-pg-d-sapboostdataavd","VM deallocated","westeurope","Windows","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-D-AV1-0","alz-fr-pg-p-itsupport","rg-euw-fr-pg-p-supportavd","VM deallocated","westeurope","Windows","FR-PG-604","","",""
+"FR-PG-D-AV1-1","alz-fr-pg-p-itsupport","rg-euw-fr-pg-p-supportavd","VM deallocated","westeurope","Windows","FR-PG-604","","",""
+"FR-PG-D-AV1-IMG","alz-fr-pg-p-itsupport","rg-euw-fr-pg-p-supportavd","VM deallocated","westeurope","Windows","FR-PG-604","","",""
+"FR-PG-D-AV2-2","CIP-FR-PG-D-ADMP","rg-euw-fr-pg-d-admpavd","VM deallocated","westeurope","Windows","FR-PG-604","","",""
+"FR-PG-T-AP001","alz-nl-hq-sap-d-boost","RG-EUW-FR-PG-SAP-T-SAPBW","VM deallocated","westeurope","Linux","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-T-AP002","alz-nl-hq-sap-d-boost","RG-EUW-FR-PG-SAP-T-BOOST","VM deallocated","westeurope","Linux","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-T-AP003","alz-nl-hq-sap-d-boost","RG-EUW-FR-PG-SAP-T-BOOST","VM deallocated","westeurope","Linux","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-T-DB001","alz-nl-hq-sap-d-boost","RG-EUW-FR-PG-SAP-T-SAPBW","VM deallocated","westeurope","Linux","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-PG-T-DB002","alz-nl-hq-sap-d-boost","RG-EUW-FR-PG-SAP-T-BOOST","VM deallocated","westeurope","Linux","FR-PG-604","cnastase@primagaz.fr;vfranchi@primagaz.fr;bdeoliveira@primagaz.fr","ATCI.SHVE.BASISTeam@accenture.com;upender.ranga@accenture.com;abhishek.d.saha@accenture.com;rafi.b.mohammed@accenture.com",""
+"FR-SR-P-AV3-1","alz-fr-sr-p-avd","rg-euw-fr-sr-p-appavd","VM deallocated","westeurope","Windows","FR-SR-604","sebastien.pastor@shvgas-srm.com","gregory.vieiradesa@shvgas-srm.com",""
+"FR-SR-P-DC001","alz-fr-sr-p-identity","rg-euw-fr-sr-p-identity","VM stopped","westeurope","Windows","FR-SR-604","sebastien.pastor@shvgas-srm.com","gregory.vieiradesa@shvgas-srm.com",""
+"GB-CG-D-AP008","alz-gb-cg-d-boost","RG-EUW-GB-CG-D-BOOST","VM deallocated","westeurope","Linux","GB-CG-604","aioannou@calor.co.uk","snagavar@calor.co.uk",""
+"GB-CG-D-AP009","alz-gb-cg-d-boost","RG-EUW-GB-CG-D-BOOST","VM deallocated","westeurope","Linux","GB-CG-604","aioannou@calor.co.uk","snagavar@calor.co.uk",""
+"GB-CG-D-AP010","alz-gb-cg-d-boost","RG-EUW-GB-CG-D-BOOST","VM deallocated","westeurope","Linux","GB-CG-604","aioannou@calor.co.uk","snagavar@calor.co.uk",""
+"GB-CG-D-AV3-1","alz-gb-cg-p-avd","rg-euw-gb-cg-d-paragonavd","Error","","","","","","Resource group 'rg-euw-gb-cg-d-paragonavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-d-paragonavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 826938db-bf95-4c04-8584-48515b11c2d6"
+"GB-CG-D-DB004","alz-gb-cg-d-boost","RG-EUW-GB-CG-D-BOOST","VM deallocated","westeurope","Linux","GB-CG-604","aioannou@calor.co.uk","snagavar@calor.co.uk",""
+"GB-CG-D-DC001","alz-gb-cg-s-infra","RG-EUW-GB-CG-D-SBOXGENINFRA","VM deallocated","westeurope","Windows","GB-CG-604","nwebber@calor.co.uk","nwebber@calor.co.uk",""
+"GB-CG-D-SK001","alz-gb-cg-s-infra","RG-EUW-GB-CG-D-SBOXSK01","VM deallocated","westeurope","Windows","GB-CG-604","nwebber@calor.co.uk","nwebber@calor.co.uk",""
+"GB-CG-P-AV0-IMG","alz-nl-hq-sap-p-boost","rg-euw-gb-cg-p-sapboostdataavd","VM deallocated","westeurope","Windows","GB-CG-604","","",""
+"GB-CG-P-AV1-1","alz-gb-cg-p-avd","rg-euw-gb-cg-p-netsupportavd","Error","","","","","","Resource group 'rg-euw-gb-cg-p-netsupportavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-p-netsupportavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 2d541ed3-9ad6-4c9b-b332-4a2e8a004014"
+"GB-CG-P-AV1-3","alz-nl-hq-sap-p-boost","rg-euw-gb-cg-p-sapboostdataavd","VM deallocated","westeurope","Windows","GB-CG-604","aioannou@calor.co.uk","snagavar@calor.co.uk",""
+"GB-CG-P-AV3-1","alz-gb-cg-p-avd","rg-euw-gb-cg-p-devavd","Error","","","","","","Resource group 'rg-euw-gb-cg-p-devavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-p-devavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : da3f03d3-1b51-4d30-8c7f-5fc3a03cb093"
+"GB-CG-P-AV3-2","alz-gb-cg-p-avd","rg-euw-gb-cg-p-devavd","Error","","","","","","Resource group 'rg-euw-gb-cg-p-devavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-p-devavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 4dad141a-897e-4a86-bc87-91d81d46ec73"
+"GB-CG-P-AV3-3","alz-gb-cg-p-avd","rg-euw-gb-cg-p-devavd","Error","","","","","","Resource group 'rg-euw-gb-cg-p-devavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-p-devavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : ab54d363-f554-4835-89ff-06da3822e417"
+"GB-CG-P-AV3-5","alz-gb-cg-p-avd","rg-euw-gb-cg-p-devavd","Error","","","","","","Resource group 'rg-euw-gb-cg-p-devavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-p-devavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : a37dd7c7-f183-4965-b562-aed325af8e7a"
+"GB-CG-P-AV4-0","alz-gb-cg-p-avd","rg-euw-gb-cg-p-stdavd","Error","","","","","","Resource group 'rg-euw-gb-cg-p-stdavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-p-stdavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 6bd9e14d-9070-4f50-a126-4190fad1d22b"
+"GB-CG-P-AV4-1","alz-gb-cg-p-avd","rg-euw-gb-cg-p-stdavd","Error","","","","","","Resource group 'rg-euw-gb-cg-p-stdavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-p-stdavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : acf6cc08-7381-4c48-beeb-2224754fb23c"
+"GB-CG-P-AV7-1","alz-gb-cg-p-avd","rg-euw-gb-cg-p-portalsavd","Error","","","","","","Resource group 'rg-euw-gb-cg-p-portalsavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-p-portalsavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : a60b7e1a-42e5-4f74-8259-6c1c5fdec36d"
+"GB-CG-P-AV7-2","alz-gb-cg-p-avd","rg-euw-gb-cg-p-portalsavd","Error","","","","","","Resource group 'rg-euw-gb-cg-p-portalsavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-p-portalsavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : e8a238fe-9926-4fd4-8d70-b5138a7784a7"
+"GB-CG-P-AV8-4","alz-gb-cg-p-avd","rg-euw-gb-cg-p-sapavd","Error","","","","","","Resource group 'rg-euw-gb-cg-p-sapavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-p-sapavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : a995d9c9-8c6d-4653-a606-74f73ab32865"
+"GB-CG-P-AV8-7","alz-gb-cg-p-avd","rg-euw-gb-cg-p-sapavd","Error","","","","","","Resource group 'rg-euw-gb-cg-p-sapavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-gb-cg-p-sapavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 89af5921-b2bb-4079-b1ed-677332b996c9"
+"GB-CG-P-DC001","alz-gb-cg-p-identity","rg-euw-gb-cg-p-identity","VM deallocated","westeurope","Windows","GB-CG-604","dosaunde@calor.co.uk","dosaunde@calor.co.uk",""
+"GB-CG-P-DC002","alz-gb-cg-p-identity","rg-euw-gb-cg-p-identity","VM deallocated","westeurope","Windows","GB-CG-604","dosaunde@calor.co.uk","dosaunde@calor.co.uk",""
+"GB-CG-T-AP002","alz-gb-cg-p-boost","RG-EUN-GB-CG-T-BOOST","VM deallocated","northeurope","Linux","GB-CG-604","aioannou@calor.co.uk","snagavar@calor.co.uk",""
+"GB-CG-T-AP003","alz-gb-cg-p-boost","rg-eun-gb-cg-t-boost","VM deallocated","northeurope","Linux","GB-CG-604","aioannou@calor.co.uk","snagavar@calor.co.uk",""
+"GB-CG-T-AP004","alz-gb-cg-p-boost","rg-eun-gb-cg-t-boost","VM deallocated","northeurope","Linux","GB-CG-604","aioannou@calor.co.uk","snagavar@calor.co.uk",""
+"GB-CG-T-DB002","alz-gb-cg-p-boost","RG-EUN-GB-CG-T-BOOST","VM deallocated","northeurope","Linux","GB-CG-604","aioannou@calor.co.uk","snagavar@calor.co.uk",""
+"GL-EU-M-PKI001","GLOB-SHVE-ACT-HUB","cmp-glob-hub-m-ads","VM deallocated","westeurope","Windows","NL-HQ-509","andy.browne@shvenergy.com","oabramchuk@sii.pl;mjedryszek@sii.pl",""
+"HR-BP-P-AP001","alz-hr-bp-p-obtc","rg-euw-hr-bp-p-obtc","VM deallocated","westeurope","Linux","HR-BP-604","darko.jagarinec@butanplin.si","uros.kos@valkire.si",""
+"IE-CG-T-AV1-3","alz-ie-cg-d-avd","rg-eun-ie-cg-t-avd","VM deallocated","northeurope","Windows","IE-CG-604","marc.vanhuet@calorgas.ie","simon.hugill@calorgas.ie",""
+"IN-SG-P-AP007","alz-in-sg-p-solutionmgr","rg-inc-in-sg-p-solutionmgr","VM deallocated","centralindia","Windows","IN-SG-604","lsreddy@supergas.com","lsreddy@supergas.com",""
+"IN-SG-P-AV0-1","alz-in-sg-p-avd","rg-inc-in-sg-p-itavd","VM deallocated","centralindia","Windows","IN-SG-604","akgupta@supergas.com","lsreddy@supergas.com",""
+"IT-LG-P-DB004","alz-it-lg-p-sapcrm","rg-gwc-it-lg-p-sapcrm","VM deallocated","germanywestcentral","Linux","IT-LG-604","fderossi@liquigas.com","mconz@liquigas.com",""
+"IT-LG-T-AP010","alz-it-lg-p-infor","rg-gwc-it-lg-p-infor","VM deallocated","germanywestcentral","Windows","IT-LG-604","gantonietti@liquigas.com","alfredo.perillo@liquigas.com",""
+"nl-hq-a-app011","CMP-NL-HQ-M-Telemetry","RG-NL-HQ-A-Telemetry","VM deallocated","westeurope","Linux","NL-HQ-608","anselmo.guedes@shvenergy.com","appsupportenergy@aton.com;giuseppe.brando@aton.com",""
+"nl-hq-a-app012","CMP-NL-HQ-M-Telemetry","RG-NL-HQ-A-Telemetry","VM deallocated","westeurope","Linux","NL-HQ-608","anselmo.guedes@shvenergy.com","appsupportenergy@aton.com;giuseppe.brando@aton.com",""
+"nl-hq-a-app021","CMP-NL-HQ-M-Telemetry","rg-nl-hq-a-telemetry","VM deallocated","westeurope","Windows","NL-HQ-608","anselmo.guedes@shvenergy.com","appsupportenergy@aton.com;giuseppe.brando@aton.com",""
+"nl-hq-a-app022","CMP-NL-HQ-M-Telemetry","rg-nl-hq-a-telemetry","VM deallocated","westeurope","Windows","NL-HQ-608","anselmo.guedes@shvenergy.com","appsupportenergy@aton.com;giuseppe.brando@aton.com",""
+"NL-HQ-D-AV4-11","alz-nl-hq-sap-d-boost","RG-EUW-NL-HQ-SAP-D-BOOSTAVD","Error","","","","","","Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 4d37bebe-8430-48da-9911-46815b2ca70b"
+"NL-HQ-D-AV4-12","alz-nl-hq-sap-d-boost","RG-EUW-NL-HQ-SAP-D-BOOSTAVD","Error","","","","","","Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 0a402ce9-0cf2-4412-9e90-e17da69a17cc"
+"NL-HQ-D-AV4-15","alz-nl-hq-sap-d-boost","RG-EUW-NL-HQ-SAP-D-BOOSTAVD","Error","","","","","","Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 8a362a1a-d71e-4c2c-b98c-3927127feca8"
+"NL-HQ-D-AV4-19","alz-nl-hq-sap-d-boost","RG-EUW-NL-HQ-SAP-D-BOOSTAVD","Error","","","","","","Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 6c712b97-3e1d-42cc-a9ab-450b4e1d23e0"
+"NL-HQ-D-AV4-2","alz-nl-hq-sap-d-boost","RG-EUW-NL-HQ-SAP-D-BOOSTAVD","Error","","","","","","Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 78062b01-df22-4efa-9e74-50e6857c7955"
+"NL-HQ-D-AV4-20","alz-nl-hq-sap-d-boost","RG-EUW-NL-HQ-SAP-D-BOOSTAVD","Error","","","","","","Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 29cfe632-abd1-4fe0-af5b-1fd00ba6ebff"
+"NL-HQ-D-AV4-4","alz-nl-hq-sap-d-boost","RG-EUW-NL-HQ-SAP-D-BOOSTAVD","Error","","","","","","Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 8d9921b3-13f0-4da7-ac1c-2569755da5cd"
+"NL-HQ-D-AV4-5","alz-nl-hq-sap-d-boost","RG-EUW-NL-HQ-SAP-D-BOOSTAVD","Error","","","","","","Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 21f86e32-7b5e-437f-bb9a-936b7ce47b42"
+"NL-HQ-D-AV4-6","alz-nl-hq-sap-d-boost","RG-EUW-NL-HQ-SAP-D-BOOSTAVD","Error","","","","","","Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 7275de6e-4276-4359-88de-ce146a41536d"
+"NL-HQ-D-AV4-7","alz-nl-hq-sap-d-boost","RG-EUW-NL-HQ-SAP-D-BOOSTAVD","Error","","","","","","Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 5f462a88-39ed-4e97-b3f5-4a0bb4ead2a5"
+"NL-HQ-D-AV4-9","alz-nl-hq-sap-d-boost","RG-EUW-NL-HQ-SAP-D-BOOSTAVD","Error","","","","","","Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-EUW-NL-HQ-SAP-D-BOOSTAVD' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 79462003-6bab-4a42-b034-d69955d9f975"
+"NL-HQ-D-AV5-2","alz-nl-hq-d-bpc11","rg-euw-nl-hq-d-bpc11avd","VM deallocated","westeurope","Windows","NL-HQ-400","anselmo.guedes@shvenergy.com;edvanes@shvenergy.com","andre.vandijk@mybrand.nl;reggie.davidlee@mybrand.nl",""
+"NL-HQ-D-AV5-9","alz-nl-hq-d-bpc11","rg-euw-nl-hq-d-bpc11avd","VM deallocated","westeurope","Windows","NL-HQ-400","","",""
+"NL-HQ-D-AV9-2","alz-nl-hq-d-dmap","rg-euw-nl-hq-d-dmap","VM deallocated","westeurope","Windows","","","",""
+"NL-HQ-M-SOC01","CMP-NL-HQ-M-GlobalHub","RG-NL-HQ-M-SOC","Error","","","","","","The Resource 'Microsoft.Compute/virtualMachines/NL-HQ-M-SOC01' under resource group 'RG-NL-HQ-M-SOC' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorCode: ResourceNotFound
+ErrorMessage: The Resource 'Microsoft.Compute/virtualMachines/NL-HQ-M-SOC01' under resource group 'RG-NL-HQ-M-SOC' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 84d9877b-71a4-402e-b357-b18f27e2e721"
+"NL-HQ-P-AP012","alz-nl-hq-p-iga","RG-EUW-NL-HQ-P-IGA","VM deallocated","westeurope","Unknown","NL-HQ-619","","",""
+"NL-HQ-P-AP042","hub-nl-hq-p-msassess","rg-euw-nl-hq-p-msassess","VM deallocated","westeurope","Windows","NL-HQ-509","andy.browne@shvenergy.com","andy.browne@shvenergy.com",""
+"NL-HQ-P-AP069","alz-nl-hq-p-pentestcorp","RG-EUW-NL-HQ-P-PENTESTCORP","VM deallocated","westeurope","Linux","NL-HQ-510","mahdi.abdulrazak@shvenergy.com","ankit.parashar@shvenergy.com",""
+"nl-hq-p-ap074","alz-nl-hq-p-icc","rg-nl-hq-api-management-p","VM deallocated","westeurope","Linux","NL-HQ-605","anselmo.guedes@shvenergy.com","priyam.das@shvenergy.com",""
+"NL-HQ-P-AV4-4","alz-nl-hq-p-siisupport","rg-euw-nl-hq-p-siisupport","VM deallocated","westeurope","Windows","NL-HQ-509","","",""
+"NL-HQ-P-AV6-0","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pamavd","VM deallocated","westeurope","Windows","NL-HQ-619","david.hoeven@shvenergy.com;mahdi.abdulrazak@shvenergy.com","david.hoeven@shvenergy.com",""
+"NL-HQ-P-AV6-1","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pamavd","VM deallocated","westeurope","Windows","NL-HQ-619","david.hoeven@shvenergy.com;mahdi.abdulrazak@shvenergy.com","david.hoeven@shvenergy.com",""
+"NL-HQ-P-AV6-10","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pamavd","VM deallocated","westeurope","Windows","NL-HQ-619","david.hoeven@shvenergy.com;mahdi.abdulrazak@shvenergy.com","david.hoeven@shvenergy.com",""
+"NL-HQ-P-AV6-11","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pamavd","VM deallocated","westeurope","Windows","NL-HQ-619","david.hoeven@shvenergy.com;mahdi.abdulrazak@shvenergy.com","david.hoeven@shvenergy.com",""
+"NL-HQ-P-AV6-2","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pamavd","VM deallocated","westeurope","Windows","NL-HQ-619","david.hoeven@shvenergy.com;mahdi.abdulrazak@shvenergy.com","david.hoeven@shvenergy.com",""
+"NL-HQ-P-AV6-4","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pamavd","VM deallocated","westeurope","Windows","NL-HQ-619","david.hoeven@shvenergy.com;mahdi.abdulrazak@shvenergy.com","david.hoeven@shvenergy.com",""
+"NL-HQ-P-AV6-6","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pamavd","VM deallocated","westeurope","Windows","NL-HQ-619","david.hoeven@shvenergy.com;mahdi.abdulrazak@shvenergy.com","david.hoeven@shvenergy.com",""
+"NL-HQ-P-AV6-9","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pamavd","VM deallocated","westeurope","Windows","NL-HQ-619","david.hoeven@shvenergy.com;mahdi.abdulrazak@shvenergy.com","david.hoeven@shvenergy.com",""
+"NL-HQ-P-AV7-0","alz-nl-hq-p-ipam","rg-euw-nl-hq-p-ipamavd","VM deallocated","westeurope","Windows","NL-HQ-509","andy.browne@shvenergy.com","andy.browne@shvenergy.com",""
+"NL-HQ-P-AV8-3","alz-nl-hq-p-pam","rg-eun-nl-hq-p-pamavd","Error","","","","","","Resource group 'rg-eun-nl-hq-p-pamavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-eun-nl-hq-p-pamavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 28da2b22-8f0e-4c37-8928-985bb4f249a3"
+"NL-HQ-P-AVA-1","alz-nl-hq-p-dmap","rg-euw-nl-hq-p-dmap","VM deallocated","westeurope","Windows","","","",""
+"NL-HQ-P-AVA-6","alz-nl-hq-p-dmap","rg-euw-nl-hq-p-dmap","Error","","","","","","The Resource 'Microsoft.Compute/virtualMachines/NL-HQ-P-AVA-6' under resource group 'rg-euw-nl-hq-p-dmap' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorCode: ResourceNotFound
+ErrorMessage: The Resource 'Microsoft.Compute/virtualMachines/NL-HQ-P-AVA-6' under resource group 'rg-euw-nl-hq-p-dmap' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 99cfe95d-63af-4509-8456-3a5aea9437d9"
+"NL-HQ-P-CA01","NL-HQ-P-CA","nl-hq-p-ca","VM deallocated","westeurope","Windows","NL-HQ-509","andy.browne@shvenergy.com"," oabramchuk@sii.pl;mjedryszek@sii.pl",""
+"nl-hq-p-ipama","alz-nl-hq-p-ipam","rg-euw-nl-hq-p-ipamavd","Error","","","","","","Resource group 'rg-euw-nl-hq-p-ipamavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-euw-nl-hq-p-ipamavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 5ed6c834-0b37-4b50-99e0-31fa042e4f48"
+"NL-HQ-P-SCAN-VM01","CMP-NL-HQ-M-GlobalHub","rg-nl-hq-p-scan","Error","","","","","","Resource group 'rg-nl-hq-p-scan' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-nl-hq-p-scan' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 2ff5c441-d141-43ed-b5d7-c39cd17a03f3"
+"NL-HQ-T-IT001","hub-nl-hq-p-networking","rg-euw-nl-hq-t-privateaccess","VM deallocated","westeurope","Windows","NL-HQ-509","andy.browne@shvenergy.com","andy.browne@shvenergy.com",""
+"PL-GP-D-AV4-1","alz-pl-gp-d-costcalc","rg-euw-pl-gp-d-costcalcavd","VM deallocated","westeurope","Windows","PL-GP-604","grzegorz.sadowski@gaspol.pl","izabela.dudek@gaspol.pl",""
+"PL-GP-D-AV5-1","alz-pl-gp-d-om","RG-EUW-PL-GP-D-OMAVD","VM deallocated","westeurope","Windows","PL-GP-604","grzegorz.sadowski@gaspol.pl","sii-bartosz.pedziwiatr@gaspol.pl",""
+"PL-GP-D-AV8-7","alz-pl-gp-d-dmap","rg-euw-pl-gp-d-dmapavd","VM deallocated","westeurope","Windows","PL-GP-604","grzegorz.sadowski@gaspol.pl","vadym.babeshko@gaspol.pl",""
+"PL-GP-D-VD1-1","alz-pl-gp-d-portal","rg-euw-pl-gp-d-portalavd","VM deallocated","westeurope","Windows","PL-GP-604","grzegorz.sadowski@gaspol.pl","izabela.dudek@gaspol.pl",""
+"PL-GP-P-AP006","alz-pl-gp-p-shared","RG-EUW-PL-GP-P-TERRAFORM","VM deallocated","westeurope","Linux","PL-GP-604","","",""
+"PL-GP-P-AP008","CIP-PL-GP-P-AP001","rg-euw-pl-gp-p-tachospeed","VM deallocated","westeurope","Windows","PL-GP-604","","",""
+"PL-GP-P-AV1-1","alz-pl-gp-p-om","rg-euw-pl-gp-p-omavd","VM deallocated","westeurope","Windows","PL-GP-604","grzegorz.sadowski@gaspol.pl","sii-bartosz.pedziwiatr@gaspol.pl",""
+"PL-GP-P-AV2-2","alz-pl-gp-p-pdm","rg-euw-pl-gp-a-pdmavd","VM deallocated","westeurope","Windows","PL-GP-604","michal.koziel@gaspol.pl","sii-marcin.grabski@gaspol.pl",""
+"PL-GP-P-AV2-3","alz-pl-gp-p-pdm","rg-euw-pl-gp-a-pdmavd","VM deallocated","westeurope","Windows","PL-GP-604","michal.koziel@gaspol.pl","sii-marcin.grabski@gaspol.pl",""
+"PL-GP-P-AV3-1","alz-pl-gp-p-costcalc","rg-euw-pl-gp-p-costcalcavd","VM deallocated","westeurope","Windows","PL-GP-604","grzegorz.sadowski@gaspol.pl","izabela.dudek@gaspol.pl",""
+"PL-GP-P-AV4-3","alz-pl-gp-p-installadmin","rg-euw-pl-gp-p-telemetryavd","VM deallocated","westeurope","Windows","PL-GP-604","grzegorz.sadowski@gaspol.pl","bartosz.lisowski@gaspol.pl",""
+"PL-GP-P-AV8-1","alz-pl-gp-p-dmap","rg-euw-pl-gp-p-dmapavd","VM deallocated","westeurope","Windows","","","",""
+"PL-GP-P-AV9-1","alz-pl-gp-p-d365","rg-euw-pl-gp-p-d365avd","VM deallocated","westeurope","Windows","PL-GP-604","grzegorz.sadowski@gaspol.pl","artur.tomczyszyn@gaspol.pl",""
+"PL-GP-T-AP009","CIP-PL-GP-D-AP001","rg-euw-pl-gp-t-jiradevops","VM deallocated","westeurope","Linux","PL-GP-604","","",""
+"S-BR-M-DC001","GLOB-SHVE-ACT-SPOKE-SOUTH","cmp-south-br-m-ads","VM deallocated","brazilsouth","Windows","NL-HQ-509","andy.browne@shvenergy.com","oabramchuk@sii.pl;mjedryszek@sii.pl",""
+"S-BR-M-DC002","GLOB-SHVE-ACT-SPOKE-SOUTH","cmp-south-br-m-ads","VM deallocated","brazilsouth","Windows","NL-HQ-509","andy.browne@shvenergy.com","oabramchuk@sii.pl;mjedryszek@sii.pl",""
+"SHVB2626","alz-br-sg-p-apps","rg-use2-br-sg-p-apps-wiseit","Error","","","","","","Resource group 'rg-use2-br-sg-p-apps-wiseit' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-use2-br-sg-p-apps-wiseit' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : afe304f7-ad65-45e7-9879-befe5fe30746"
+"US-PP-D-AV1-1","alz-us-pp-d-rcc","rg-usc-us-pp-d-rccavd","VM deallocated","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-D-AV1-IMG","alz-us-pp-d-rcc","rg-usc-us-pp-d-rccavd","VM deallocated","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-D-AV3-0","alz-us-pp-d-dwh","rg-usc-us-pp-d-dwhavd","VM deallocated","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV2-1","alz-us-pp-p-cis","RG-USC-US-PP-P-CISAVD","VM running","centralus","Windows","US-PP-604","b.cutshall@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV2-2","alz-us-pp-p-cis","rg-usc-us-pp-p-cisavd","VM running","centralus","Windows","US-PP-604","b.cutshall@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV3-1","alz-us-pp-p-greatplains","rg-usc-us-pp-p-greatplainsavd","VM deallocated","centralus","Windows","US-PP-604","b.cutshall@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV3-2","alz-us-pp-p-greatplains","rg-usc-us-pp-p-greatplainsavd","VM deallocated","centralus","Windows","US-PP-604","b.cutshall@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV3-5","alz-us-pp-p-greatplains","rg-usc-us-pp-p-greatplainsavd","VM deallocated","centralus","Windows","US-PP-604","b.cutshall@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV3-6","alz-us-pp-p-greatplains","rg-usc-us-pp-p-greatplainsavd","VM deallocated","centralus","Windows","US-PP-604","b.cutshall@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV5-0","alz-us-pp-p-dwh","rg-usc-us-pp-p-dwhavd","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV5-1","alz-us-pp-p-dwh","rg-usc-us-pp-p-dwhavd","VM deallocated","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV6-2","alz-us-pp-p-avd","rg-usc-us-pp-p-itavd","VM deallocated","centralus","Windows","US-PP-604","murali.regulagedda@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV6-3","alz-us-pp-p-avd","rg-usc-us-pp-p-itavd","VM deallocated","centralus","Windows","US-PP-604","murali.regulagedda@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-0","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-1","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-10","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-11","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-12","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-14","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-15","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-16","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-2","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-20","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-23","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-3","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-4","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-6","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-8","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV7-9","alz-us-pp-p-rcc","rg-usc-us-pp-p-rcc","VM running","centralus","Windows","US-PP-604","r.sanches-isabella@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-P-AV8-2","alz-us-pp-p-greatplains","rg-usc-us-pp-p-greatplainsavd","Error","","","","","","Resource group 'rg-usc-us-pp-p-greatplainsavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-usc-us-pp-p-greatplainsavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : bc6a961c-61c9-411d-98f9-20e52fa7a11b"
+"US-PP-P-AV8-3","alz-us-pp-p-greatplains","rg-usc-us-pp-p-greatplainsavd","Error","","","","","","Resource group 'rg-usc-us-pp-p-greatplainsavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-usc-us-pp-p-greatplainsavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 3a4aea3a-b61f-48ca-ad40-43d0d458f324"
+"US-PP-T-AV0-3","alz-us-pp-d-rcc","rg-usc-us-pp-t-rccavd","Error","","","","","","Resource group 'rg-usc-us-pp-t-rccavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-usc-us-pp-t-rccavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : ccc416b1-f415-4009-bf5c-298682946f24"
+"US-PP-T-AV2-2","alz-us-pp-d-greatplains","rg-usc-us-pp-t-greatplainsavd","VM deallocated","centralus","Windows","US-PP-604","b.cutshall@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-T-AV3-1","alz-us-pp-d-cis","rg-usc-us-pp-t-cisavd","VM deallocated","centralus","Windows","US-PP-604","b.cutshall@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"US-PP-T-AV4-0","alz-us-pp-d-greatplains","rg-usc-us-pp-t-greatplainsavd","Error","","","","","","Resource group 'rg-usc-us-pp-t-greatplainsavd' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'rg-usc-us-pp-t-greatplainsavd' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 639984a9-8019-48be-8874-738b1f412d95"
+"US-PP-T-AV5-IMG","alz-us-pp-d-cis","rg-usc-us-pp-t-cisavd","VM deallocated","centralus","Windows","US-PP-604","b.cutshall@pinnaclepropane.com","b.cutshall@pinnaclepropane.com",""
+"vm-gwc-nl-hq-a-gw-opsjump","alz-nl-hq-p-gw","rg-gwc-nl-hq-a-gw-opsjump","VM deallocated","germanywestcentral","Windows","NL-HQ-606","gert.maas@shvenergy.com","gert.maas@shvenergy.com;maria.tzaneti@shvenergy.com",""
+"WEST-US-M-DC002DR","alz-br-sg-p-infrait","RG-USE2-BR-SG-P-INFRAITINT-DRPTEST","Error","","","","","","Resource group 'RG-USE2-BR-SG-P-INFRAITINT-DRPTEST' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-USE2-BR-SG-P-INFRAITINT-DRPTEST' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 782824bd-43db-4e0a-9d51-956e92c254d7"

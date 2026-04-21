@@ -1,0 +1,8 @@
+"VMName","Subscription","ResourceGroup","Status","Remark","Timestamp"
+"NL-HQ-P-AP091","CMP-NL-HQ-M-Telemetry","RG-NL-HQ-P-Telemetry","FAILED","Encryption at host is not allowed for a VM having disks that were encrypted with Azure Disk Encryption. For more information, see https://aka.ms/hberestrictions 
+ErrorCode: OperationNotAllowed
+ErrorMessage: Encryption at host is not allowed for a VM having disks that were encrypted with Azure Disk Encryption. For more information, see https://aka.ms/hberestrictions 
+ErrorTarget: 
+StatusCode: 409
+ReasonPhrase: 
+OperationID : a8da3d90-4945-44bd-9068-0929aec240b0","2026-04-18 18:31:48"

@@ -1,0 +1,37 @@
+[2026-04-18 21:28:31] [INFO] =============================================================
+[2026-04-18 21:28:31] [INFO]  Encryption-At-Host Remediation Script Starting
+[2026-04-18 21:28:31] [INFO] =============================================================
+[2026-04-18 21:28:31] [INFO] CSV Path : C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\Encryption_todo.csv
+[2026-04-18 21:28:31] [INFO] Log File : .\EncryptionAtHost_Remediation_20260418_212831.log
+[2026-04-18 21:28:32] [INFO] Already logged in as: adm-vijay.naik@shvenergy.com
+[2026-04-18 21:28:32] [INFO] Reading CSV: C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\Encryption_todo.csv
+[2026-04-18 21:28:32] [INFO] Total VMs in CSV   : 4
+[2026-04-18 21:28:32] [INFO] VMs with Disabled  : 4
+[2026-04-18 21:28:32] [INFO] -------------------------------------------------------------
+[2026-04-18 21:28:32] [INFO] Target VMs to remediate:
+[2026-04-18 21:28:32] [INFO]   -> VMName: FR-SR-P-AP012 | Subscription: alz-fr-sr-p-apps | ResourceGroup: rg-euw-fr-sr-p-apps
+[2026-04-18 21:28:32] [INFO]   -> VMName: FRLDMSNAV16-P | Subscription: alz-fr-sr-p-navision | ResourceGroup: rg-euw-fr-sr-p-navision
+[2026-04-18 21:28:32] [INFO]   -> VMName: PL-GP-P-AP006 | Subscription: alz-pl-gp-p-shared | ResourceGroup: RG-EUW-PL-GP-P-TERRAFORM
+[2026-04-18 21:28:32] [INFO]   -> VMName: PL-GP-P-AP008 | Subscription: CIP-PL-GP-P-AP001 | ResourceGroup: rg-euw-pl-gp-p-tachospeed
+[2026-04-18 21:28:32] [INFO] -------------------------------------------------------------
+[2026-04-18 21:28:32] [INFO] =============================================================
+[2026-04-18 21:28:32] [INFO] Processing VM: FR-SR-P-AP012 | Sub: alz-fr-sr-p-apps | RG: rg-euw-fr-sr-p-apps
+[2026-04-18 21:28:32] [INFO] Switching to subscription: alz-fr-sr-p-apps
+[2026-04-18 21:28:37] [INFO] Subscription context set: 9c5a0c22-a293-4818-b5af-428b7c18ad91
+[2026-04-18 21:28:37] [INFO] Fetching VM object for: FR-SR-P-AP012
+[2026-04-18 21:28:38] [INFO] Current EncryptionAtHost setting on VM object: 
+[2026-04-18 21:28:38] [INFO] Stopping (deallocating) VM: FR-SR-P-AP012 ...
+[2026-04-18 21:29:20] [SUCCESS] VM stopped successfully: FR-SR-P-AP012
+[2026-04-18 21:29:21] [INFO] VM Power State: VM deallocated
+[2026-04-18 21:29:21] [INFO] Enabling Encryption At Host on VM: FR-SR-P-AP012 ...
+[2026-04-18 21:29:54] [SUCCESS] Encryption At Host ENABLED successfully on: FR-SR-P-AP012
+[2026-04-18 21:29:54] [INFO] Starting VM: FR-SR-P-AP012 ...
+[2026-04-18 21:32:18] [SUCCESS] VM started successfully: FR-SR-P-AP012
+[2026-04-18 21:32:19] [INFO] VERIFICATION — EncryptionAtHost on FR-SR-P-AP012 : True
+[2026-04-18 21:32:19] [INFO] =============================================================
+[2026-04-18 21:32:19] [INFO] Processing VM: FRLDMSNAV16-P | Sub: alz-fr-sr-p-navision | RG: rg-euw-fr-sr-p-navision
+[2026-04-18 21:32:19] [INFO] Switching to subscription: alz-fr-sr-p-navision
+[2026-04-18 21:32:25] [INFO] Subscription context set: a2839a24-27e7-4e0e-886d-49124cc3f505
+[2026-04-18 21:32:25] [INFO] Fetching VM object for: FRLDMSNAV16-P
+[2026-04-18 21:32:26] [INFO] Current EncryptionAtHost setting on VM object: 
+[2026-04-18 21:32:26] [INFO] Stopping (deallocating) VM: FRLDMSNAV16-P ...
