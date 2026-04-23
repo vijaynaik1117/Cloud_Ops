@@ -1,0 +1,5 @@
+Powershell/Reports/
+*.json
+*_Inventory_*.json
+*_Report_*.json
+*_Audit_*.csv
