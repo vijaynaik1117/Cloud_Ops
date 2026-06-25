@@ -1,0 +1,91 @@
+[2026-05-16 08:39:39] [INFO] =============================================================
+[2026-05-16 08:39:39] [INFO]  Encryption-At-Host Remediation Script Starting
+[2026-05-16 08:39:39] [INFO] =============================================================
+[2026-05-16 08:39:39] [INFO] CSV Path : C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\encryption_at_host_audit.csv
+[2026-05-16 08:39:39] [INFO] Log File : .\EncryptionAtHost_Remediation_20260516_083939.log
+[2026-05-16 08:39:39] [INFO] Already logged in as: adm-vijay.naik@shvenergy.com
+[2026-05-16 08:39:39] [INFO] Reading CSV: C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\encryption_at_host_audit.csv
+[2026-05-16 08:39:39] [INFO] Total VMs in CSV   : 93
+[2026-05-16 08:39:39] [INFO] VMs with Disabled  : 53
+[2026-05-16 08:39:39] [INFO] -------------------------------------------------------------
+[2026-05-16 08:39:39] [INFO] Target VMs to remediate:
+[2026-05-16 08:39:39] [INFO]   -> VMName: BR-SG-D-AV1-0 | Subscription: alz-br-sg-d-dmap | ResourceGroup: rg-brs-br-sg-d-dmapavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: BR-SG-D-AV1-1 | Subscription: alz-br-sg-d-dmap | ResourceGroup: RG-BRS-BR-SG-D-DMAPAVD
+[2026-05-16 08:39:39] [INFO]   -> VMName: FR-PG-D-AV0-5 | Subscription: alz-fr-pg-d-boost | ResourceGroup: rg-euw-fr-pg-d-sapboostdataavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: FR-PG-D-AV0-6 | Subscription: alz-fr-pg-d-boost | ResourceGroup: rg-euw-fr-pg-d-sapboostdataavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: FR-PG-D-AV0-7 | Subscription: alz-fr-pg-d-boost | ResourceGroup: rg-euw-fr-pg-d-sapboostdataavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: GB-CG-D-AV1-0 | Subscription: alz-gb-cg-d-rpaautomate | ResourceGroup: rg-gwc-gb-cg-d-rpaautomate
+[2026-05-16 08:39:39] [INFO]   -> VMName: GB-CG-D-AV1-1 | Subscription: alz-gb-cg-d-rpaautomate | ResourceGroup: rg-gwc-gb-cg-d-rpaautomate
+[2026-05-16 08:39:39] [INFO]   -> VMName: GB-CG-D-AV3-0 | Subscription: alz-gb-cg-p-avd | ResourceGroup: RG-EUW-GB-CG-D-PARAGONAVD
+[2026-05-16 08:39:39] [INFO]   -> VMName: GB-CG-D-AV3-1 | Subscription: alz-gb-cg-p-avd | ResourceGroup: rg-euw-gb-cg-d-paragonavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: IE-CG-T-AV1-1 | Subscription: alz-ie-cg-d-avd | ResourceGroup: rg-eun-ie-cg-t-avd
+[2026-05-16 08:39:39] [INFO]   -> VMName: IE-CG-T-AV1-2 | Subscription: alz-ie-cg-d-avd | ResourceGroup: rg-eun-ie-cg-t-avd
+[2026-05-16 08:39:39] [INFO]   -> VMName: IN-SG-D-AV1-2 | Subscription: alz-in-sg-d-sap | ResourceGroup: rg-inc-in-sg-d-sapavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: IN-SG-D-AV1-3 | Subscription: alz-in-sg-d-sap | ResourceGroup: rg-inc-in-sg-d-sapavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: IN-SG-D-AV0-0 | Subscription: alz-in-sg-d-tito | ResourceGroup: rg-inc-in-sg-d-spavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: IT-LG-D-AV2-1 | Subscription: alz-it-lg-d-avd | ResourceGroup: rg-euw-it-lg-d-avd
+[2026-05-16 08:39:39] [INFO]   -> VMName: IT-LG-D-AV2-2 | Subscription: alz-it-lg-d-avd | ResourceGroup: rg-euw-it-lg-d-avd
+[2026-05-16 08:39:39] [INFO]   -> VMName: IT-LG-D-AV2-3 | Subscription: alz-it-lg-d-avd | ResourceGroup: rg-euw-it-lg-d-avd
+[2026-05-16 08:39:39] [INFO]   -> VMName: IT-LG-D-AV2-4 | Subscription: alz-it-lg-d-avd | ResourceGroup: rg-euw-it-lg-d-avd
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV5-2 | Subscription: alz-nl-hq-d-bpc11 | ResourceGroup: rg-euw-nl-hq-d-bpc11avd
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV5-8 | Subscription: alz-nl-hq-d-bpc11 | ResourceGroup: RG-EUW-NL-HQ-D-BPC11AVD
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV5-9 | Subscription: alz-nl-hq-d-bpc11 | ResourceGroup: rg-euw-nl-hq-d-bpc11avd
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV1-1 | Subscription: alz-nl-hq-d-ccoe | ResourceGroup: rg-euw-nl-hq-d-ccoe
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV1-3 | Subscription: alz-nl-hq-d-ccoe | ResourceGroup: RG-EUW-NL-HQ-D-CCOE
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV1-4 | Subscription: alz-nl-hq-d-ccoe | ResourceGroup: RG-EUW-NL-HQ-D-CCOE
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV9-0 | Subscription: alz-nl-hq-d-dmap | ResourceGroup: rg-euw-nl-hq-d-dmap
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV9-1 | Subscription: alz-nl-hq-d-dmap | ResourceGroup: RG-EUW-NL-HQ-D-DMAP
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV9-2 | Subscription: alz-nl-hq-d-dmap | ResourceGroup: rg-euw-nl-hq-d-dmap
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV9-3 | Subscription: alz-nl-hq-d-dmap | ResourceGroup: rg-euw-nl-hq-d-dmap
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-T-AV0-0 | Subscription: alz-nl-hq-d-mip | ResourceGroup: rg-euw-nl-hq-t-mip
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV7-7 | Subscription: alz-nl-hq-d-pam | ResourceGroup: rg-euw-nl-hq-d-pamavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: NL-HQ-D-AV7-8 | Subscription: alz-nl-hq-d-pam | ResourceGroup: rg-euw-nl-hq-d-pamavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: PL-GP-D-AV4-1 | Subscription: alz-pl-gp-d-costcalc | ResourceGroup: rg-euw-pl-gp-d-costcalcavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: PL-GP-D-AV1-0 | Subscription: alz-pl-gp-d-d365 | ResourceGroup: rg-euw-pl-gp-d-d365avd
+[2026-05-16 08:39:39] [INFO]   -> VMName: PL-GP-D-AV8-6 | Subscription: alz-pl-gp-d-dmap | ResourceGroup: RG-EUW-PL-GP-D-DMAPAVD
+[2026-05-16 08:39:39] [INFO]   -> VMName: PL-GP-D-AV8-7 | Subscription: alz-pl-gp-d-dmap | ResourceGroup: RG-EUW-PL-GP-D-DMAPAVD
+[2026-05-16 08:39:39] [INFO]   -> VMName: PL-GP-D-AV8-9 | Subscription: alz-pl-gp-d-dmap | ResourceGroup: rg-euw-pl-gp-d-dmapavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: PL-GP-D-AV2-1 | Subscription: alz-pl-gp-d-installadmin | ResourceGroup: rg-euw-pl-gp-d-telemetryavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: PL-GP-D-AV7-1 | Subscription: alz-pl-gp-d-obtc | ResourceGroup: RG-EUW-PL-GP-D-OBTCAVD
+[2026-05-16 08:39:39] [INFO]   -> VMName: PL-GP-D-AV5-1 | Subscription: alz-pl-gp-d-om | ResourceGroup: rg-euw-pl-gp-d-omavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: PL-GP-D-AV6-1 | Subscription: alz-pl-gp-d-pdm | ResourceGroup: rg-euw-pl-gp-d-pdmavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: PL-GP-D-AV3-1 | Subscription: alz-pl-gp-d-routemgmt | ResourceGroup: rg-euw-pl-gp-d-routemgmtavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: US-PP-T-AV3-1 | Subscription: alz-us-pp-d-cis | ResourceGroup: rg-usc-us-pp-t-cisavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: US-PP-T-AV3-2 | Subscription: alz-us-pp-d-cis | ResourceGroup: rg-usc-us-pp-t-cisavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: US-PP-T-AV5-1 | Subscription: alz-us-pp-d-cis | ResourceGroup: rg-usc-us-pp-t-cisavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: US-PP-T-AV5-2 | Subscription: alz-us-pp-d-cis | ResourceGroup: rg-usc-us-pp-t-cisavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: US-PP-D-AV3-0 | Subscription: alz-us-pp-d-dwh | ResourceGroup: rg-usc-us-pp-d-dwhavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: US-PP-D-AV3-1 | Subscription: alz-us-pp-d-dwh | ResourceGroup: rg-usc-us-pp-d-dwhavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: US-PP-D-AV1-0 | Subscription: alz-us-pp-d-rcc | ResourceGroup: rg-usc-us-pp-d-rccavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: US-PP-D-AV1-1 | Subscription: alz-us-pp-d-rcc | ResourceGroup: rg-usc-us-pp-d-rccavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: US-PP-T-AV0-3 | Subscription: alz-us-pp-d-rcc | ResourceGroup: rg-usc-us-pp-t-rccavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: US-PP-T-AV0-5 | Subscription: alz-us-pp-d-rcc | ResourceGroup: rg-usc-us-pp-t-rccavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: FR-PG-D-AV2-2 | Subscription: CIP-FR-PG-D-ADMP | ResourceGroup: rg-euw-fr-pg-d-admpavd
+[2026-05-16 08:39:39] [INFO]   -> VMName: FR-PG-D-AV2-3 | Subscription: CIP-FR-PG-D-ADMP | ResourceGroup: rg-euw-fr-pg-d-admpavd
+[2026-05-16 08:39:39] [INFO] -------------------------------------------------------------
+[2026-05-16 08:39:39] [INFO] =============================================================
+[2026-05-16 08:39:39] [INFO] Processing VM: BR-SG-D-AV1-0 | Sub: alz-br-sg-d-dmap | RG: rg-brs-br-sg-d-dmapavd
+[2026-05-16 08:39:39] [INFO] Switching to subscription: alz-br-sg-d-dmap
+[2026-05-16 08:39:43] [INFO] Subscription context set: b451d2b8-38fb-4a42-a86c-34b11be2b3c2
+[2026-05-16 08:39:43] [INFO] Fetching VM object for: BR-SG-D-AV1-0
+[2026-05-16 08:39:45] [INFO] Current EncryptionAtHost setting on VM object: 
+[2026-05-16 08:39:45] [INFO] Stopping (deallocating) VM: BR-SG-D-AV1-0 ...
+[2026-05-16 08:39:59] [SUCCESS] VM stopped successfully: BR-SG-D-AV1-0
+[2026-05-16 08:40:00] [INFO] VM Power State: VM deallocated
+[2026-05-16 08:40:00] [INFO] Enabling Encryption At Host on VM: BR-SG-D-AV1-0 ...
+[2026-05-16 08:40:34] [SUCCESS] Encryption At Host ENABLED successfully on: BR-SG-D-AV1-0
+[2026-05-16 08:40:34] [INFO] Starting VM: BR-SG-D-AV1-0 ...
+[2026-05-16 08:44:07] [SUCCESS] VM started successfully: BR-SG-D-AV1-0
+[2026-05-16 08:44:09] [INFO] VERIFICATION — EncryptionAtHost on BR-SG-D-AV1-0 : True
+[2026-05-16 08:44:09] [INFO] =============================================================
+[2026-05-16 08:44:09] [INFO] Processing VM: BR-SG-D-AV1-1 | Sub: alz-br-sg-d-dmap | RG: RG-BRS-BR-SG-D-DMAPAVD
+[2026-05-16 08:44:09] [INFO] Switching to subscription: alz-br-sg-d-dmap
+[2026-05-16 08:44:16] [INFO] Subscription context set: b451d2b8-38fb-4a42-a86c-34b11be2b3c2
+[2026-05-16 08:44:16] [INFO] Fetching VM object for: BR-SG-D-AV1-1
+[2026-05-16 08:44:17] [INFO] Current EncryptionAtHost setting on VM object: 
+[2026-05-16 08:44:17] [INFO] Stopping (deallocating) VM: BR-SG-D-AV1-1 ...
+[2026-05-16 08:44:32] [SUCCESS] VM stopped successfully: BR-SG-D-AV1-1
+[2026-05-16 08:44:33] [INFO] VM Power State: VM deallocated
+[2026-05-16 08:44:33] [INFO] Enabling Encryption At Host on VM: BR-SG-D-AV1-1 ...
+[2026-05-16 08:45:06] [SUCCESS] Encryption At Host ENABLED successfully on: BR-SG-D-AV1-1
+[2026-05-16 08:45:06] [INFO] Starting VM: BR-SG-D-AV1-1 ...

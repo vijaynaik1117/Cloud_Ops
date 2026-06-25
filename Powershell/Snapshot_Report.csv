@@ -1,0 +1,69 @@
+"VMName","SubscriptionId","ResourceGroup","OSDisk","OSDiskSKU","SnapshotName","SnapshotSKU","SnapshotType","Status","Timestamp"
+"PL-GP-P-AP002","CIP-PL-GP-P-ADMP","RG-PL-GP-P","N/A","N/A","N/A","N/A","Full","Failed: Resource group 'RG-PL-GP-P' could not be found.
+ErrorCode: ResourceGroupNotFound
+ErrorMessage: Resource group 'RG-PL-GP-P' could not be found.
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 4352dc4a-e903-40d6-b9e0-d712e5627a9d","6/20/2026 7:10:44 PM"
+"NL-HQ-M-DC01","CMP-NL-HQ-M-PROD","rg-nl-hq-m-dc-prod","NL-HQ-M-DC01_OsDisk_1_adfa70cdaf854a68a23471aad90c8eae","StandardSSD_LRS","NL-HQ-M-DC01_OSDisk_Snapshot_20_06_2026_19_10","Standard_LRS","Full","Success","6/20/2026 7:10:53 PM"
+"NL-HQ-M-DC02","CMP-NL-HQ-M-PROD","rg-nl-hq-m-dc-prod","NL-HQ-M-DC02_OsDisk_1_0834a8a89bd64ac4ae03ef8ca81a14c4","StandardSSD_LRS","NL-HQ-M-DC02_OSDisk_Snapshot_20_06_2026_19_10","Standard_LRS","Full","Success","6/20/2026 7:11:00 PM"
+"ES-PG-P-DB001","alz-es-pg-p-digilog","rg-euw-es-pg-p-digilog","ES-PG-P-DB001-OSDISK","Premium_LRS","ES-PG-P-DB001_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:11:08 PM"
+"NL-HQ-P-ADD001","hub-nl-hq-p-addscorp","rg-euw-nl-hq-p-addscorp","NL-HQ-P-ADD001-OSDISK","Premium_LRS","NL-HQ-P-ADD001_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:11:18 PM"
+"NL-HQ-P-AP023","alz-nl-hq-p-pam","rg-euw-nl-hq-p-endpoints","NL-HQ-P-AP023-osdisk","StandardSSD_LRS","NL-HQ-P-AP023_OSDisk_Snapshot_20_06_2026_19_10","Standard_LRS","Full","Success","6/20/2026 7:11:27 PM"
+"NL-HQ-P-AP060","alz-nl-hq-p-pam","rg-euw-nl-hq-p-endpoints","NL-HQ-P-AP060_OsDisk_1_63bd02fb0c974710a2e07dbb63b3e608","Premium_LRS","NL-HQ-P-AP060_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:11:34 PM"
+"NL-HQ-P-AP033","alz-nl-hq-p-pam","rg-euw-nl-hq-p-endpoints","NL-HQ-P-AP033-osdisk","StandardSSD_LRS","NL-HQ-P-AP033_OSDisk_Snapshot_20_06_2026_19_10","Standard_LRS","Full","Success","6/20/2026 7:11:42 PM"
+"NL-HQ-P-AP050","alz-nl-hq-p-iga","rg-inc-nl-hq-p-iga","NL-HQ-P-AP050-OSDISK","Premium_LRS","NL-HQ-P-AP050_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:11:50 PM"
+"NL-HQ-P-AP051","alz-nl-hq-p-iga","rg-inc-nl-hq-p-iga","NL-HQ-P-AP051-OSDISK","Premium_LRS","NL-HQ-P-AP051_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:11:59 PM"
+"NL-HQ-P-DB002","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pam","NL-HQ-P-DB002-osdisk","StandardSSD_LRS","NL-HQ-P-DB002_OSDisk_Snapshot_20_06_2026_19_10","Standard_LRS","Full","Success","6/20/2026 7:12:06 PM"
+"NL-HQ-P-DB003","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pam","NL-HQ-P-DB003-osdisk","StandardSSD_LRS","NL-HQ-P-DB003_OSDisk_Snapshot_20_06_2026_19_10","Standard_LRS","Full","Success","6/20/2026 7:12:13 PM"
+"NL-HQ-P-DB004","alz-nl-hq-p-pam","rg-eun-nl-hq-p-pam","NL-HQ-P-DB004-osdisk","StandardSSD_LRS","NL-HQ-P-DB004_OSDisk_Snapshot_20_06_2026_19_10","Standard_LRS","Full","Success","6/20/2026 7:12:20 PM"
+"HR-BP-T-AP001","alz-hr-bp-d-obtc","rg-euw-hr-bp-t-obtc","HR-BP-T-AP001-OSDISK","Premium_LRS","HR-BP-T-AP001_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:12:28 PM"
+"FR-SR-P-DC001","alz-fr-sr-p-identity","rg-euw-fr-sr-p-identity","N/A","N/A","N/A","N/A","Full","Failed: The Resource 'Microsoft.Compute/virtualMachines/FR-SR-P-DC001' under resource group 'rg-euw-fr-sr-p-identity' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorCode: ResourceNotFound
+ErrorMessage: The Resource 'Microsoft.Compute/virtualMachines/FR-SR-P-DC001' under resource group 'rg-euw-fr-sr-p-identity' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : db224da1-a2e0-4bde-b38f-bfbda63792c4","6/20/2026 7:12:31 PM"
+"FR-SR-P-AP005","alz-fr-sr-p-sage","rg-euw-fr-sr-p-sage","FR-SR-P-AP005_OsDisk_1_c71b57613df740bcacd1fbedc8cdb6c1","Premium_LRS","FR-SR-P-AP005_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:12:39 PM"
+"FR-SRM-P-HE01","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SRM-P-HE01-OSdisk-00","Premium_LRS","FR-SRM-P-HE01_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:12:48 PM"
+"ES-PG-P-AP003","CIP-ES-PG-P-ADMP","rg-es-pg-p","N/A","N/A","N/A","N/A","Full","Failed: The Resource 'Microsoft.Compute/virtualMachines/ES-PG-P-AP003' under resource group 'rg-es-pg-p' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorCode: ResourceNotFound
+ErrorMessage: The Resource 'Microsoft.Compute/virtualMachines/ES-PG-P-AP003' under resource group 'rg-es-pg-p' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 9e8d542b-65a9-45e4-bd2d-8272f35abf8a","6/20/2026 7:12:51 PM"
+"PL-GP-P-AP004","alz-pl-gp-p-dmap","RG-EUW-PL-GP-P-DMAP","PL-GP-P-AP004-osDisk","Premium_LRS","PL-GP-P-AP004_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:13:01 PM"
+"PL-GP-P-AP005","CIP-PL-GP-P-AP001","rg-euw-pl-gp-p-eea","plgppap005-osdisk-20241108-150003","Premium_LRS","PL-GP-P-AP005_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:13:10 PM"
+"PL-GP-P-AP006","alz-pl-gp-p-shared","RG-EUW-PL-GP-P-TERRAFORM","PL-GP-P-AP006_OsDisk_1_d49660a0d61c4118856b16b56e04e725","Premium_LRS","PL-GP-P-AP006_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:13:19 PM"
+"PL-GP-P-AP007","alz-pl-gp-p-shared","rg-euw-pl-gp-p-terraform","PL-GP-P-AP006SnapshotDisk","Premium_LRS","PL-GP-P-AP007_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:13:27 PM"
+"PL-GP-P-AP003","CIP-PL-GP-P-AP001","rg-euw-pl-gp-p-nexis4","plgppap003-osdisk-20250808-072629","Premium_LRS","PL-GP-P-AP003_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:13:36 PM"
+"FR-SR-P-AP004","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SR-P-AP004-osDisk","Premium_LRS","FR-SR-P-AP004_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:13:44 PM"
+"FR-SR-P-DB001","alz-fr-sr-p-sql","rg-euw-fr-sr-p-sql","FR-SR-P-DB001_OsDisk_1_8f91cc3870e8426eae7bfcbf28a39de3","Premium_LRS","FR-SR-P-DB001_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:13:54 PM"
+"FR-SR-P-IT001","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SR-P-IT001-osDisk","Premium_LRS","FR-SR-P-IT001_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:14:01 PM"
+"FR-SR-P-PANW","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SR-P-PANW_OsDisk_1_80075a24acf64577b88a96321f0f6980","Premium_LRS","FR-SR-P-PANW_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:14:12 PM"
+"FR-SR-P-WS001","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","osdisk-euw-fr-sr-p-ws001","Premium_LRS","FR-SR-P-WS001_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:14:18 PM"
+"FR-SRM-P-API01","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SRM-P-API01-OSdisk-00","Standard_LRS","FR-SRM-P-API01_OSDisk_Snapshot_20_06_2026_19_10","Standard_LRS","Full","Success","6/20/2026 7:14:28 PM"
+"FR-SRM-P-SAP01","alz-fr-sr-p-sap","RG-EUW-FR-SR-P-SAP","FR-SRM-P-SAP01-OSdisk-00","Premium_LRS","FR-SRM-P-SAP01_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:14:36 PM"
+"FR-SRM-P-VARC","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SRM-P-VARC-OSdisk-00","Premium_LRS","FR-SRM-P-VARC_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:14:43 PM"
+"FRLDMSNAV16-P","alz-fr-sr-p-navision","rg-euw-fr-sr-p-navision","FRLDMSNAV16-P-osdisk-27-04-2026","Premium_LRS","FRLDMSNAV16-P_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:14:54 PM"
+"FRLDMS12","alz-fr-sr-p-apps","RG-EUW-FR-SR-P-APPS","FRLDMS12-OSdisk-00","Premium_LRS","FRLDMS12_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:15:03 PM"
+"FR-SR-P-IT001","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SR-P-IT001-osDisk","Premium_LRS","FR-SR-P-IT001_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:15:09 PM"
+"FR-SR-P-AP006","alz-fr-sr-p-novas","rg-euw-fr-sr-p-novas","FR-SR-P-AP006-osDisk","Premium_LRS","FR-SR-P-AP006_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:15:19 PM"
+"FR-SR-P-AP007","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SR-P-AP007-osDisk","Premium_LRS","FR-SR-P-AP007_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:15:27 PM"
+"FR-SR-P-AP008","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SR-P-AP008-osDisk","Premium_LRS","FR-SR-P-AP008_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:15:35 PM"
+"FR-SR-P-AP009","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SR-P-AP009-osDisk","Premium_LRS","FR-SR-P-AP009_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:15:42 PM"
+"FR-SR-P-AP010","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SR-P-AP010-osDisk","Premium_LRS","FR-SR-P-AP010_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:15:50 PM"
+"FR-SR-P-AP012","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SR-P-AP012_OsDisk_1_97bfbeed365844c69dd87478135884b0","Premium_LRS","FR-SR-P-AP012_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:15:57 PM"
+"FR-SR-P-AP011","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","FR-SR-P-AP011-osDisk","Premium_LRS","FR-SR-P-AP011_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:16:07 PM"
+"FR-SRM-P-AP001","alz-fr-sr-p-dmap","rg-euw-fr-srm-p-dmap","FR-SRM-P-AP001-osDisk","Premium_LRS","FR-SRM-P-AP001_OSDisk_Snapshot_20_06_2026_19_10","Premium_LRS","Full","Success","6/20/2026 7:16:17 PM"
+"FR-SRM-P-DR01","alz-fr-sr-p-apps","rg-euw-fr-sr-p-apps","N/A","N/A","N/A","N/A","Full","Failed: The Resource 'Microsoft.Compute/virtualMachines/FR-SRM-P-DR01' under resource group 'rg-euw-fr-sr-p-apps' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorCode: ResourceNotFound
+ErrorMessage: The Resource 'Microsoft.Compute/virtualMachines/FR-SRM-P-DR01' under resource group 'rg-euw-fr-sr-p-apps' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 00ae9c41-5228-4480-b22a-cfdf6ee755a4","6/20/2026 7:16:20 PM"
+"PL-GP-P-AP008","CIP-PL-GP-P-AP001","rg-euw-pl-gp-p-tachospeed","PL-GP-P-AP008_OsDisk_1_9a5ad252e9fb41678316138f3f1123df","StandardSSD_LRS","PL-GP-P-AP008_OSDisk_Snapshot_20_06_2026_19_10","Standard_LRS","Full","Success","6/20/2026 7:16:30 PM"

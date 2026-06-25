@@ -1,0 +1,74 @@
+======================================================================
+  AZURE STORAGE PERFORMANCE & METRICS REPORT — SUMMARY
+======================================================================
+  Generated At     : 2026-05-26 23:56:17
+  Metrics Window   : Last 24 hours
+
+----------------------------------------------------------------------
+  OVERVIEW
+----------------------------------------------------------------------
+  Total Storage Accounts : 945
+  Total Used Capacity    : 6517652.95 GB
+  Avg Availability       : 100.0%
+  Avg E2E Latency        : 22.76 ms
+  Total Transactions     : 194,682,643
+
+----------------------------------------------------------------------
+  SKU / REPLICATION BREAKDOWN
+----------------------------------------------------------------------
+  SkuName.PREMIUM_V2_LRS    : 34 accounts, 174060.36 GB
+  SkuName.PREMIUM_V2_ZRS    : 1 accounts, 3311.75 GB
+  SkuName.PREMIUM_LRS       : 42 accounts, 129845.95 GB
+  SkuName.PREMIUM_ZRS       : 29 accounts, 343884.46 GB
+  SkuName.STANDARD_V2_GRS   : 2 accounts, 2.97 GB
+  SkuName.STANDARD_V2_LRS   : 4 accounts, 0.0 GB
+  SkuName.STANDARD_GRS      : 85 accounts, 1099508.93 GB
+  SkuName.STANDARD_LRS      : 557 accounts, 3866579.43 GB
+  SkuName.STANDARD_RAGRS    : 106 accounts, 650758.58 GB
+  SkuName.STANDARD_RAGZRS   : 1 accounts, 371.65 GB
+  SkuName.STANDARD_ZRS      : 84 accounts, 249328.87 GB
+
+----------------------------------------------------------------------
+  TOP 10 BY USED CAPACITY
+----------------------------------------------------------------------
+  gbcgpbaas02                          1550627.5 GB   Util: 83.33%
+  diagnostics2pxem448a35n              615889.55 GB   Util: 83.33%
+  dlsadcarczglobshvestdp               351128.32 GB   Util: 83.33%
+  alzuse2brsgprdarchive                297788.32 GB   Util: 83.33%
+  st01adcdepgstdp                      262972.07 GB   Util: 83.33%
+  dlsadcstoreglobshvestdp              203457.89 GB   Util: 83.33%
+  dlsadcitlgstdp                       168272.59 GB   Util: 83.33%
+  alzeuwdepgpstdbackup                 155367.13 GB   Util: 83.33%
+  alzuse2brsgtdbarchive                149689.48 GB   Util: 83.33%
+  alzeuwfrsrpmig                       147307.94 GB   Util: 83.33%
+
+----------------------------------------------------------------------
+  HIGH LATENCY ACCOUNTS (E2E > 500ms)
+----------------------------------------------------------------------
+  alzeuwitlgpobtcdata                 E2E: 1471.86ms   Server: 1476.25ms
+  dlsadcdropzstoreglobstdp            E2E: 575.0ms   Server: 573.83ms
+
+----------------------------------------------------------------------
+  LOW AVAILABILITY ACCOUNTS (< 99.9%)
+----------------------------------------------------------------------
+  None — all accounts at 99.9%+ availability
+
+----------------------------------------------------------------------
+  IOPS & DISK LAYOUT SUMMARY
+----------------------------------------------------------------------
+  42x  SkuName.PREMIUM_LRS
+  34x  SkuName.PREMIUM_V2_LRS
+  1x  SkuName.PREMIUM_V2_ZRS
+  29x  SkuName.PREMIUM_ZRS
+  85x  SkuName.STANDARD_GRS
+  557x  SkuName.STANDARD_LRS
+  106x  SkuName.STANDARD_RAGRS
+  1x  SkuName.STANDARD_RAGZRS
+  2x  SkuName.STANDARD_V2_GRS
+  4x  SkuName.STANDARD_V2_LRS
+  84x  SkuName.STANDARD_ZRS
+
+======================================================================
+  Output CSV   : storage_report_20260526_184718.csv
+  Output Excel : storage_report_20260526_184718.xlsx
+======================================================================

@@ -1,38 +1,47 @@
 # -------- CONFIG --------
-$InputFile  = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\vm_list.csv"
+$InputFile  = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\stopped_vm_list.csv"
 $OutputFile = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\vm_stop_audit.csv"
 
 Connect-AzAccount
 
-$vms = Import-Csv $InputFile
+$vms = Import-Csv -Path $InputFile
 
 $results = @()
-$processedSubs = @{}
+$currentSub = ""
 
 $startTime = (Get-Date).AddDays(-90)
 $endTime   = Get-Date
 
 foreach ($vm in $vms) {
 
+    $vmName = $vm.NAME
+    $subId  = $vm.SUBSCRIPTION
+    $rgName = $vm.'RESOURCE GROUP'
+
     try {
-        if (-not $processedSubs.ContainsKey($vm.SUBSCRIPTION)) {
-            Set-AzContext -SubscriptionId $vm.SUBSCRIPTION | Out-Null
-            $processedSubs[$vm.SUBSCRIPTION] = $true
+
+        if ([string]::IsNullOrWhiteSpace($vmName) -or 
+            [string]::IsNullOrWhiteSpace($subId) -or 
+            [string]::IsNullOrWhiteSpace($rgName)) {
+
+            throw "Missing VM name, subscription ID, or resource group in CSV."
         }
 
-        Write-Host "Checking VM: $($vm.NAME)" -ForegroundColor Cyan
+        if ($currentSub -ne $subId) {
+            Set-AzContext -SubscriptionId $subId -ErrorAction Stop | Out-Null
+            $currentSub = $subId
+        }
 
-        # -------- Build EXACT Resource ID --------
-        $resourceId = "/subscriptions/$($vm.SUBSCRIPTION)/resourceGroups/$($vm.'RESOURCE GROUP')/providers/Microsoft.Compute/virtualMachines/$($vm.NAME)"
+        Write-Host "Checking VM: $vmName in Subscription: $subId" -ForegroundColor Cyan
 
-        # -------- Get Logs --------
+        $resourceId = "/subscriptions/$subId/resourceGroups/$rgName/providers/Microsoft.Compute/virtualMachines/$vmName"
+
         $logs = Get-AzActivityLog `
             -StartTime $startTime `
             -EndTime $endTime `
             -ResourceId $resourceId `
-            -WarningAction SilentlyContinue
+            -ErrorAction Stop
 
-        # -------- Filter STOP events --------
         $stopLogs = $logs | Where-Object {
             $_.OperationName.Value -in @(
                 "Microsoft.Compute/virtualMachines/deallocate/action",
@@ -43,9 +52,9 @@ foreach ($vm in $vms) {
         if ($stopLogs) {
             foreach ($log in $stopLogs) {
                 $results += [PSCustomObject]@{
-                    VMName         = $vm.NAME
-                    SubscriptionId = $vm.SUBSCRIPTION
-                    ResourceGroup  = $vm.'RESOURCE GROUP'
+                    VMName         = $vmName
+                    SubscriptionId = $subId
+                    ResourceGroup  = $rgName
                     Operation      = $log.OperationName.Value
                     Caller         = $log.Caller
                     Status         = $log.Status.Value
@@ -55,22 +64,21 @@ foreach ($vm in $vms) {
         }
         else {
             $results += [PSCustomObject]@{
-                VMName         = $vm.NAME
-                SubscriptionId = $vm.SUBSCRIPTION
-                ResourceGroup  = $vm.'RESOURCE GROUP'
-                Operation      = "No Stop Activity Found"
+                VMName         = $vmName
+                SubscriptionId = $subId
+                ResourceGroup  = $rgName
+                Operation      = "No Stop Activity Found in Last 90 Days"
                 Caller         = ""
                 Status         = ""
                 TimeStamp      = ""
             }
         }
-
     }
     catch {
         $results += [PSCustomObject]@{
-            VMName         = $vm.NAME
-            SubscriptionId = $vm.SUBSCRIPTION
-            ResourceGroup  = $vm.'RESOURCE GROUP'
+            VMName         = $vmName
+            SubscriptionId = $subId
+            ResourceGroup  = $rgName
             Operation      = "Error"
             Caller         = $_.Exception.Message
             Status         = ""
@@ -79,6 +87,8 @@ foreach ($vm in $vms) {
     }
 }
 
-$results | Sort-Object VMName, TimeStamp | Export-Csv -Path $OutputFile -NoTypeInformation
+$results |
+    Sort-Object VMName, TimeStamp |
+    Export-Csv -Path $OutputFile -NoTypeInformation -Encoding UTF8
 
-Write-Host "✅ Report generated: $OutputFile" -ForegroundColor Green
+Write-Host "Report generated successfully: $OutputFile" -ForegroundColor Green

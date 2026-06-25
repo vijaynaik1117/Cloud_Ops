@@ -1,5 +1,0 @@
-﻿VMName,Subscription,ResourceGroup,EncryptionAtHost
-FR-SR-P-AP012,alz-fr-sr-p-apps,rg-euw-fr-sr-p-apps,Disabled
-FRLDMSNAV16-P,alz-fr-sr-p-navision,rg-euw-fr-sr-p-navision,Disabled
-PL-GP-P-AP006,alz-pl-gp-p-shared,RG-EUW-PL-GP-P-TERRAFORM,Disabled
-PL-GP-P-AP008,CIP-PL-GP-P-AP001,rg-euw-pl-gp-p-tachospeed,Disabled

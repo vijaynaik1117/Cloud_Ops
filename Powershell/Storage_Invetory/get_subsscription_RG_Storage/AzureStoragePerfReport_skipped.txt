@@ -1,6 +1,0 @@
-72a40321-a393-4841-8d02-788add6fddb0|rg-euw-de-pg-d-lena|alzeuwdepgdlena
-72a40321-a393-4841-8d02-788add6fddb0|rg-euw-de-pg-t-lena|alzeuwdepgtlena
-fe68ca72-f2a0-4ce6-9e8e-a97dfbc24aaa|RG-GB-CG-P-BAAS|gbcgpbaas02
-0fa9e789-1a68-41d3-88c4-2f36eb5f6602|RG-BNL-PG-M-MGMT|bnlpgmsa02
-e7acf5b8-c826-4fca-9414-8c6c04cc4e41|blobbackupprod|blobbackupprodlog
-87d09977-b494-4a6d-b45a-444eb938ecde|RG-NL-HQ-M-SOC|diagnosticsjx4g6vqzdeks

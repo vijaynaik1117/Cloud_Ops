@@ -1,95 +1,216 @@
-import pandas as pd
-from azure.identity import AzureCliCredential
+from azure.identity import DefaultAzureCredential
+from azure.mgmt.resource.subscriptions import SubscriptionClient
 from azure.mgmt.compute import ComputeManagementClient
+from azure.mgmt.monitor import MonitorManagementClient
 
-input_file = r"C:\Users\NaikVija\Scripts\Cloud_Ops\Python\vm_list.csv"
-output_file = r"C:\Users\NaikVija\Scripts\Cloud_Ops\Python\vm_inventory.csv"
+from datetime import datetime, timedelta
+import pandas as pd
 
-# Azure authentication
-credential = AzureCliCredential()
-# Read input
-df = pd.read_csv(input_file)
+# =========================================================
+# CONFIG
+# =========================================================
+
+INPUT_FILE  = r"C:\Users\NaikVija\Scripts\Cloud_Ops\Python\stopped_vm_list.csv"
+OUTPUT_FILE = r"C:\Users\NaikVija\Scripts\Cloud_Ops\Python\vm_deallocate_report.csv"
+
+# =========================================================
+# AUTHENTICATION
+# =========================================================
+
+credential = DefaultAzureCredential()
+
+# =========================================================
+# LOAD SUBSCRIPTIONS
+# =========================================================
+
+subscription_client = SubscriptionClient(credential)
+
+subscription_map = {}
+
+print("Loading subscriptions...")
+
+for sub in subscription_client.subscriptions.list():
+
+    subscription_map[sub.display_name.lower()] = sub.subscription_id
+    subscription_map[sub.subscription_id.lower()] = sub.subscription_id
+
+print(f"Loaded {len(subscription_map)} subscriptions")
+
+# =========================================================
+# READ INPUT CSV
+# =========================================================
+
+vms = pd.read_csv(INPUT_FILE)
 
 results = []
 
-for _, row in df.iterrows():
-    vm_name = row["NAME"]
-    sub_id = row["SUBSCRIPTION"]
-    rg = row["RESOURCE GROUP"]
+# =========================================================
+# DATE RANGE
+# =========================================================
+
+end_time = datetime.utcnow()
+start_time = end_time - timedelta(days=90)
+
+# =========================================================
+# PROCESS EACH VM
+# =========================================================
+
+for _, vm in vms.iterrows():
+
+    vm_name = str(vm["VMName"]).strip()
+    sub_input = str(vm["Subscription"]).strip()
+    rg = str(vm["ResourceGroup"]).strip()
+
+    print(f"\nChecking VM: {vm_name}")
 
     try:
-        compute_client = ComputeManagementClient(credential, sub_id)
 
-        # -------- Get VM (Full) --------
-        vm = compute_client.virtual_machines.get(rg, vm_name)
+        # -------------------------------------------------
+        # RESOLVE SUBSCRIPTION
+        # -------------------------------------------------
 
-        # -------- Get VM Instance View (Status) --------
-        vm_instance = compute_client.virtual_machines.instance_view(rg, vm_name)
+        sub_key = sub_input.lower()
 
-        # -------- VM Status --------
-        status = "Unknown"
-        for s in vm_instance.statuses:
-            if "PowerState" in s.code:
-                if "running" in s.code:
-                    status = "VM running"
-                elif "stopped" in s.code:
-                    status = "VM stopped"
-                elif "deallocated" in s.code:
-                    status = "VM deallocated"
+        if sub_key not in subscription_map:
 
-        # -------- Location --------
-        location = vm.location
+            results.append({
+                "VMName": vm_name,
+                "Subscription": sub_input,
+                "ResourceGroup": rg,
+                "OperationName": "Subscription Not Found",
+                "EventInitiatedBy": "",
+                "Status": "",
+                "TimeStamp": ""
+            })
 
-        # -------- OS Detection --------
-        if vm.os_profile and vm.os_profile.windows_configuration:
-            os_type = "Windows"
-        elif vm.os_profile and vm.os_profile.linux_configuration:
-            os_type = "Linux"
-        elif vm.storage_profile.os_disk.os_type:
-            os_type = str(vm.storage_profile.os_disk.os_type)
-        else:
-            os_type = "Unknown"
+            continue
 
-        # -------- Tags --------
-        tags = vm.tags if vm.tags else {}
-        tag_string = "; ".join([f"{k}={v}" for k, v in tags.items()])
+        subscription_id = subscription_map[sub_key]
 
-        # -------- Extensions --------
-        extensions = compute_client.virtual_machine_extensions.list(rg, vm_name)
+        # -------------------------------------------------
+        # COMPUTE CLIENT
+        # -------------------------------------------------
 
-        ext_list = []
-        for ext in extensions:
-            ext_list.append(f"{ext.name}({ext.type})")
+        compute_client = ComputeManagementClient(
+            credential,
+            subscription_id
+        )
 
-        extensions_str = "; ".join(ext_list) if ext_list else "None"
+        # -------------------------------------------------
+        # GET VM
+        # -------------------------------------------------
 
-        # -------- Final Row --------
-        results.append({
-            "VM Name": vm_name,
-            "Subscription": sub_id,
-            "Resource Group": rg,
-            "Status": status,
-            "Location": location,
-            "Operating System": os_type,
-            "Tags": tag_string,
-            "Extensions": extensions_str
-        })
+        vm_obj = compute_client.virtual_machines.get(
+            rg,
+            vm_name
+        )
+
+        resource_id = vm_obj.id
+
+        # -------------------------------------------------
+        # MONITOR CLIENT
+        # -------------------------------------------------
+
+        monitor_client = MonitorManagementClient(
+            credential,
+            subscription_id
+        )
+
+        # -------------------------------------------------
+        # FILTER STRING
+        # -------------------------------------------------
+
+        filter_string = (
+            f"resourceUri eq '{resource_id}'"
+        )
+
+        # -------------------------------------------------
+        # GET LOGS
+        # -------------------------------------------------
+
+        logs = monitor_client.activity_logs.list(
+            filter=filter_string,
+            select="eventTimestamp,caller,operationName,status"
+        )
+
+        found = False
+
+        # -------------------------------------------------
+        # FILTER EVENTS IN PYTHON
+        # -------------------------------------------------
+
+        for log in logs:
+
+            if not log.event_timestamp:
+                continue
+
+            # TIME FILTER
+            if log.event_timestamp.replace(tzinfo=None) < start_time:
+                continue
+
+            operation = ""
+
+            if log.operation_name:
+                operation = log.operation_name.localized_value
+
+            # DEALLOCATE EVENT
+            if operation == "Deallocate Virtual Machine":
+
+                found = True
+
+                caller = log.caller if log.caller else ""
+
+                status = ""
+                if log.status:
+                    status = log.status.localized_value
+
+                results.append({
+                    "VMName": vm_name,
+                    "Subscription": sub_input,
+                    "ResourceGroup": rg,
+                    "OperationName": operation,
+                    "EventInitiatedBy": caller,
+                    "Status": status,
+                    "TimeStamp": log.event_timestamp
+                })
+
+        # -------------------------------------------------
+        # NO EVENT FOUND
+        # -------------------------------------------------
+
+        if not found:
+
+            results.append({
+                "VMName": vm_name,
+                "Subscription": sub_input,
+                "ResourceGroup": rg,
+                "OperationName": "No Deallocate Event Found",
+                "EventInitiatedBy": "",
+                "Status": "",
+                "TimeStamp": ""
+            })
 
     except Exception as e:
+
         results.append({
-            "VM Name": vm_name,
-            "Subscription": sub_id,
-            "Resource Group": rg,
-            "Status": "Error",
-            "Location": "",
-            "Operating System": "",
-            "Tags": "",
-            "Extensions": "",
-            "Error": str(e)
+            "VMName": vm_name,
+            "Subscription": sub_input,
+            "ResourceGroup": rg,
+            "OperationName": "Error",
+            "EventInitiatedBy": str(e),
+            "Status": "",
+            "TimeStamp": ""
         })
 
-# -------- Save Output --------
-output_df = pd.DataFrame(results)
-output_df.to_csv(output_file, index=False)
+# =========================================================
+# EXPORT REPORT
+# =========================================================
 
-print(f"✅ Inventory generated: {output_file}")
+df = pd.DataFrame(results)
+
+df.to_csv(OUTPUT_FILE, index=False)
+
+print("\n=================================================")
+print("REPORT GENERATED SUCCESSFULLY")
+print(f"Output File: {OUTPUT_FILE}")
+print("=================================================")

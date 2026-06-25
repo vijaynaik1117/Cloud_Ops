@@ -8,8 +8,8 @@ Outputs an Excel file with VM metadata + Tag_<key> columns.
 
 
 # ---------- Config ----------
-$InputFile = "C:\Users\NaikVija\Scripts\vm_list.xlsx"   # <-- change to your file path
-$OutputFile = "C:\Users\NaikVija\Scripts\VM_Details_With_Tags_$(Get-Date -Format yyyyMMdd_HHmmss).xlsx"
+$InputFile = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\vm_list.xlsx"   # <-- change to your file path
+$OutputFile = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\VM_Details_With_Tags_$(Get-Date -Format yyyyMMdd_HHmmss).xlsx"
 $TimeOutSeconds = 30
 
 # ---------- Read Excel ----------

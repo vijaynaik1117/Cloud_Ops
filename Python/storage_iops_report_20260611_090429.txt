@@ -1,0 +1,409 @@
+============================================================================
+  AZURE STORAGE PERFORMANCE & IOPS ANALYSIS REPORT
+============================================================================
+  Generated At             : 2026-06-11 09:04:29 UTC
+  Source File              : IOPS-Report.xlsx
+  Metrics Window           : Last 24 hours
+
+
+────────────────────────────────────────────────────────────────────────────
+  OVERVIEW
+────────────────────────────────────────────────────────────────────────────
+  Total Storage Accounts   : 945
+  Subscriptions            : 250
+  Resource Groups          : 590
+  Locations / Regions      : 14
+  Total Used Capacity      :   307,572.14 GB
+  Total Transactions       :    223,740,176
+  Total Ingress            :     3,649.21 GB
+  Total Egress             :     4,032.82 GB
+  Avg E2E Latency          :   18.18 ms
+  Avg Server Latency       :   14.00 ms
+
+  ── IOPS ──────────────────────────────────────────────
+  Total Possible IOPS      :   27,380,000 IOPS
+  Total Actual IOPS        :      294,979 IOPS
+  IOPS Headroom (unused)   :   27,085,021 IOPS
+  Overall IOPS Utilisation :   1.08%
+
+  ── THROUGHPUT ────────────────────────────────────────
+  Total Max Throughput     : 1,051,000.00 MB/s
+  Total Actual Throughput  :  47,005.00 MB/s
+  Overall Throughput Util  :   4.47%
+
+  ── HEALTH DISTRIBUTION ───────────────────────────────
+  🔴 Critical              :     1  accounts
+  🟡 Warning               :     0  accounts
+  🟢 Healthy               :   573  accounts
+  ⚪ Unknown               :   371  accounts
+  💤 Idle / No Traffic     :     0  accounts
+
+────────────────────────────────────────────────────────────────────────────
+  SKU / REPLICATION BREAKDOWN
+────────────────────────────────────────────────────────────────────────────
+  SKU                           Accts       Used GB   Actual IOPS      Max IOPS  IOPS Util
+  --------------------------------------------------------------------------
+  Standard Lrs                  557.0    171,951.83 GB       173,783 IOPS    11,140,000 IOPS    1.56%
+  Standard Ragrs                106.0     29,750.08 GB        31,668 IOPS     2,120,000 IOPS    1.49%
+  Standard Grs                   85.0     50,459.42 GB        31,506 IOPS     1,700,000 IOPS    1.85%
+  Standard Zrs                   84.0     10,471.35 GB        24,403 IOPS     1,680,000 IOPS    1.45%
+  Premium Lrs                    43.0     23,178.23 GB        15,293 IOPS     4,300,000 IOPS    0.36%
+  Premium Zrs                    29.0     14,264.72 GB         9,760 IOPS     2,900,000 IOPS    0.34%
+  Premium V2 Lrs                 33.0      7,342.14 GB         7,377 IOPS     3,300,000 IOPS    0.22%
+  Standard V2 Grs                 2.0          0.15 GB           500 IOPS        40,000 IOPS    1.25%
+  Standard Ragzrs                 1.0         15.50 GB           500 IOPS        20,000 IOPS    2.50%
+  Premium V2 Zrs                  1.0        138.72 GB           189 IOPS       100,000 IOPS    0.19%
+  Standard V2 Lrs                 4.0          0.00 GB             0 IOPS        80,000 IOPS    0.00%
+
+────────────────────────────────────────────────────────────────────────────
+  LOCATION / REGION BREAKDOWN
+────────────────────────────────────────────────────────────────────────────
+  Location                  Accts       Used GB        IOPS   Ingress GB   Egress GB
+  --------------------------------------------------------------------------
+  westeurope                662.0    252,844.12 GB       209,079 IOPS      1,790.33 GB      2,303.52 GB
+  brazilsouth                27.0     19,528.80 GB        17,438 IOPS         45.99 GB        163.02 GB
+  eastus2                    27.0     22,078.51 GB        15,574 IOPS      1,032.77 GB      1,029.69 GB
+  centralindia               46.0      3,045.02 GB        12,882 IOPS         16.20 GB         29.57 GB
+  germanywestcentral         36.0      1,677.16 GB        12,323 IOPS         73.79 GB         73.67 GB
+  centralus                  42.0      4,717.95 GB        11,260 IOPS        209.28 GB         56.86 GB
+  northeurope                71.0      3,347.01 GB         9,414 IOPS        479.12 GB        373.75 GB
+  eastus                      9.0         85.45 GB         2,502 IOPS          1.60 GB          0.47 GB
+  francecentral               6.0         21.56 GB         1,500 IOPS          0.01 GB          0.00 GB
+  southindia                  3.0         44.10 GB         1,001 IOPS          0.00 GB          0.00 GB
+  swedencentral               9.0          5.28 GB         1,000 IOPS          0.00 GB          0.00 GB
+  southcentralus              5.0        172.18 GB           506 IOPS          0.11 GB          2.27 GB
+  southeastasia               1.0          5.00 GB           500 IOPS          0.00 GB          0.00 GB
+  westindia                   1.0          0.00 GB             0 IOPS          0.00 GB          0.00 GB
+
+────────────────────────────────────────────────────────────────────────────
+  IOPS ANALYSIS — POSSIBLE vs ACTUAL
+────────────────────────────────────────────────────────────────────────────
+  Metric                                                Value
+  ------------------------------------------------------------
+  Total Possible IOPS (SKU cap × accounts)     18,580,000 IOPS
+  Total Actual IOPS (Estimated)                   294,979 IOPS
+  IOPS Headroom Remaining                      18,285,021 IOPS
+  Overall Fleet IOPS Utilisation               1.59%
+  Accounts with IOPS data                                 589
+  Accounts with IOPS ≥ 1000 (High)                          7
+  Accounts with IOPS ≥ 750 (Warning)                       11
+  Max IOPS — single account                         8,862 IOPS
+  Avg IOPS — per account                              500 IOPS
+  Median IOPS — per account                           500 IOPS
+  Peak IOPS observed (Actual_PeakIOPS)              1,912 IOPS
+
+  ── IOPS UTILISATION DISTRIBUTION ────────────────────────
+  0 – 10%    Idle / Under-used        452  ██████████████████████░░░░░░   78.7%
+  10 – 25%   Low                       55  ██░░░░░░░░░░░░░░░░░░░░░░░░░░    9.6%
+  25 – 50%   Moderate                  33  █░░░░░░░░░░░░░░░░░░░░░░░░░░░    5.7%
+  50 – 80%   Normal                    31  █░░░░░░░░░░░░░░░░░░░░░░░░░░░    5.4%
+  80 – 95%   High ⚠                     1  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.2%
+  95 – 100%  Near Capacity 🔴            1  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.2%
+  > 100%     Over-provisioned ‼         1  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.2%
+
+────────────────────────────────────────────────────────────────────────────
+  TOP 20 HIGH IOPS ACCOUNTS
+────────────────────────────────────────────────────────────────────────────
+    #  Account                                  SKU                  Location             Actual        Max     Util  Health
+  --------------------------------------------------------------------------------------
+    1.  alzbrsbrsgpprepochana                    Premium Lrs          brazilsouth             8,862 IOPS      100,000 IOPS   0.00%  🟢 Healthy
+    2.  alzuse2brsgprdarchive                    Premium Zrs          eastus2                 6,285 IOPS      100,000 IOPS  21.00%  🟢 Healthy
+    3.  alzuse2brsgtdbarchive                    Premium V2 Lrs       eastus2                 3,217 IOPS      100,000 IOPS   5.00%  🟢 Healthy
+    4.  gbcgpbaas02                              Standard Lrs         westeurope              3,123 IOPS       20,000 IOPS   0.00%  🟢 Healthy
+    5.  diagnostics2pxem448a35n                  Standard Lrs         westeurope              1,625 IOPS       20,000 IOPS  13.00%  🟢 Healthy
+    6.  alzuse2brsgdevarchive                    Premium Lrs          eastus2                 1,582 IOPS      100,000 IOPS  17.00%  🟢 Healthy
+    7.  dlsadcarczglobshvestdp                   Standard Grs         westeurope              1,202 IOPS       20,000 IOPS   0.00%  🟢 Healthy
+    8.  st01adcdepgstdp                          Standard Grs         westeurope                957 IOPS       20,000 IOPS   0.00%  🟢 Healthy
+    9.  dlsadcstoreglobshvestdp                  Standard Grs         westeurope                842 IOPS       20,000 IOPS   3.00%  🟢 Healthy
+   10.  dlsadcitlgstdp                           Standard Lrs         westeurope                783 IOPS       20,000 IOPS   2.00%  🟢 Healthy
+   11.  alzeuwdepgpstdbackup                     Standard Ragrs       westeurope                762 IOPS       20,000 IOPS  47.00%  🟢 Healthy
+   12.  alzeuwfrsrpmig                           Standard Lrs         westeurope                745 IOPS       20,000 IOPS  16.00%  🟢 Healthy
+   13.  dlsadcplgpstdp                           Standard Grs         westeurope                717 IOPS       20,000 IOPS  19.00%  🟢 Healthy
+   14.  aseuweshvep                              Standard Ragrs       westeurope                713 IOPS       20,000 IOPS   2.02%  🟢 Healthy
+   15.  cmpnlhqpstdtelemetryboom                 Standard Zrs         westeurope                711 IOPS       20,000 IOPS   1.00%  🟢 Healthy
+   16.  alzeuwnlhqdstdicc                        Standard Ragrs       westeurope                674 IOPS       20,000 IOPS  22.00%  🟢 Healthy
+   17.  dlsadcbepgstdp                           Standard Lrs         westeurope                663 IOPS       20,000 IOPS   3.00%  🟢 Healthy
+   18.  alzeuwfrpgdiagpstg                       Standard Lrs         westeurope                661 IOPS       20,000 IOPS  59.00%  🟢 Healthy
+   19.  dlsadcespgstdp                           Standard Lrs         westeurope                651 IOPS       20,000 IOPS   1.00%  🟢 Healthy
+   20.  alzeuwnlhqpqroc                          Standard Ragrs       westeurope                651 IOPS       20,000 IOPS   1.00%  🟢 Healthy
+
+────────────────────────────────────────────────────────────────────────────
+  ⚠  CRITICAL / WARNING IOPS ACCOUNTS  (1 accounts)
+────────────────────────────────────────────────────────────────────────────
+  Account                                    SKU                   Actual IOPS   Max IOPS   Util%  Status
+  --------------------------------------------------------------------------------------
+  alzgwcitlgpsapnfsapp                       Premium Zrs                   143 IOPS      100,000 IOPS 150.19%  🔴 Critical
+
+────────────────────────────────────────────────────────────────────────────
+  THROUGHPUT ANALYSIS — POSSIBLE vs ACTUAL
+────────────────────────────────────────────────────────────────────────────
+  Metric                                                Value
+  ------------------------------------------------------------
+  Total Possible Throughput                  674,000.00 MB/s
+  Total Actual Throughput                     47,005.00 MB/s
+  Overall Throughput Utilisation               6.97%
+  Max Throughput — single account              1,773.00 MB/s
+  Avg Throughput — per account                    79.80 MB/s
+  Peak Ingress observed                           30.85 MB/s
+  Peak Egress observed                            81.13 MB/s
+
+  Top 20 by Actual Throughput:
+  Account                                    SKU                   Actual MB/s   Max MB/s     Util
+  ----------------------------------------------------------------------------------
+  alzbrsbrsgpprepochana                      Premium Lrs            1,773.00 MB/s   2,000.00 MB/s   0.00%
+  alzuse2brsgprdarchive                      Premium Zrs            1,258.00 MB/s   2,000.00 MB/s  40.00%
+  diagnostics2pxem448a35n                    Standard Lrs           1,000.00 MB/s   1,000.00 MB/s   3.00%
+  gbcgpbaas02                                Standard Lrs           1,000.00 MB/s   1,000.00 MB/s   0.00%
+  dlsadcarczglobshvestdp                     Standard Grs             937.00 MB/s   1,000.00 MB/s   0.00%
+  alzuse2brsgtdbarchive                      Premium V2 Lrs           644.00 MB/s   2,000.00 MB/s   5.00%
+  st01adcdepgstdp                            Standard Grs             631.00 MB/s   1,000.00 MB/s   0.00%
+  dlsadcstoreglobshvestdp                    Standard Grs             488.00 MB/s   1,000.00 MB/s   6.00%
+  dlsadcitlgstdp                             Standard Lrs             414.00 MB/s   1,000.00 MB/s   2.00%
+  alzeuwdepgpstdbackup                       Standard Ragrs           388.00 MB/s   1,000.00 MB/s  43.00%
+  alzeuwfrsrpmig                             Standard Lrs             366.00 MB/s   1,000.00 MB/s   1.00%
+  dlsadcplgpstdp                             Standard Grs             331.00 MB/s   1,000.00 MB/s   5.00%
+  aseuweshvep                                Standard Ragrs           326.00 MB/s   1,000.00 MB/s   3.00%
+  cmpnlhqpstdtelemetryboom                   Standard Zrs             324.00 MB/s   1,000.00 MB/s   2.00%
+  alzuse2brsgdevarchive                      Premium Lrs              317.00 MB/s   2,000.00 MB/s   2.00%
+  alzeuwnlhqdstdicc                          Standard Ragrs           278.00 MB/s   1,000.00 MB/s   1.96%
+  dlsadcbepgstdp                             Standard Lrs             264.00 MB/s   1,000.00 MB/s   2.00%
+  alzeuwfrpgdiagpstg                         Standard Lrs             262.00 MB/s   1,000.00 MB/s   4.00%
+  dlsadcespgstdp                             Standard Lrs             249.00 MB/s   1,000.00 MB/s   2.00%
+  alzeuwnlhqpqroc                            Standard Ragrs           249.00 MB/s   1,000.00 MB/s   0.00%
+
+────────────────────────────────────────────────────────────────────────────
+  STORAGE CAPACITY
+────────────────────────────────────────────────────────────────────────────
+  Total Used Capacity      :   307,572.14 GB
+  Max single account used  :    65,575.56 GB
+  Avg used per account     :       328.25 GB
+  Accounts with usage data : 937
+  Accounts with 0 GB used  : 348
+
+  Top 20 by Used Capacity:
+  Account                                    SKU                  Location              Used GB  Kind
+  ------------------------------------------------------------------------------------------
+  gbcgpbaas02                                Standard Lrs         westeurope          65,575.56 GB  Storage V2
+  diagnostics2pxem448a35n                    Standard Lrs         westeurope          28,128.42 GB  Storage V2
+  dlsadcarczglobshvestdp                     Standard Grs         westeurope          17,556.43 GB  Storage V2
+  alzbrsbrsgpprepochana                      Premium Lrs          brazilsouth         17,485.78 GB  Block Blob Storage
+  alzuse2brsgprdarchive                      Premium Zrs          eastus2             12,330.49 GB  File Storage
+  st01adcdepgstdp                            Standard Grs         westeurope          11,433.57 GB  Storage V2
+  dlsadcstoreglobshvestdp                    Standard Grs         westeurope           8,572.15 GB  Storage V2
+  dlsadcitlgstdp                             Standard Lrs         westeurope           7,096.92 GB  Storage V2
+  alzeuwdepgpstdbackup                       Standard Ragrs       westeurope           6,566.05 GB  Storage V2
+  alzuse2brsgtdbarchive                      Premium V2 Lrs       eastus2              6,195.83 GB  File Storage
+  alzeuwfrsrpmig                             Standard Lrs         westeurope           6,137.83 GB  Storage V2
+  dlsadcplgpstdp                             Standard Grs         westeurope           5,439.82 GB  Storage V2
+  aseuweshvep                                Standard Ragrs       westeurope           5,330.87 GB  Storage V2
+  cmpnlhqpstdtelemetryboom                   Standard Zrs         westeurope           5,284.56 GB  Storage V2
+  alzeuwnlhqdstdicc                          Standard Ragrs       westeurope           4,363.25 GB  Storage V2
+  dlsadcbepgstdp                             Standard Lrs         westeurope           4,089.18 GB  Storage V2
+  alzeuwfrpgdiagpstg                         Standard Lrs         westeurope           4,041.52 GB  Storage V2
+  dlsadcespgstdp                             Standard Lrs         westeurope           3,793.92 GB  Storage V2
+  alzeuwnlhqpqroc                            Standard Ragrs       westeurope           3,790.00 GB  Storage V2
+  nlhqdsapwvdsa                              Standard Lrs         westeurope           3,114.70 GB  Storage V2
+
+────────────────────────────────────────────────────────────────────────────
+  LATENCY ANALYSIS
+────────────────────────────────────────────────────────────────────────────
+  Metric                                                Value
+  ------------------------------------------------------------
+  Avg E2E Latency (fleet)                      18.18 ms
+  Max E2E Latency (worst account)            3173.54 ms
+  Min E2E Latency (best account)                1.00 ms
+  Avg Server Latency (fleet)                   14.00 ms
+  Avg Network Latency                           4.29 ms
+  Accounts with E2E > 500 ms (critical)                     1
+  Accounts with E2E > 100 ms (warn)                        21
+
+  🔴 CRITICAL E2E LATENCY (> 500 ms):
+  Account                                         Avg E2E     Max E2E     Min E2E
+  ----------------------------------------------------------------------------
+  alzeuwitlgpobtcdata                          2089.28 ms  3173.54 ms  1224.17 ms
+
+  🟡 HIGH E2E LATENCY (100–500 ms):
+  Account                                         Avg E2E     Max E2E     Min E2E
+  ----------------------------------------------------------------------------
+  alzeuwplgpdstddms                             429.32 ms   590.60 ms   290.41 ms
+  alzeuwplgppstddms                             225.39 ms   368.11 ms    67.81 ms
+  stusalzppprcc01                               208.31 ms   215.61 ms   201.68 ms
+  stazureaiope462413168881                      204.00 ms   204.00 ms   204.00 ms
+  dlsadcdropzstoreglobstdp                      186.50 ms   366.00 ms     7.00 ms
+  dlsadcgbcgstdp                                159.75 ms  1865.27 ms    16.73 ms
+  alzincnlhqdstdpetromax                        151.93 ms   319.00 ms    25.75 ms
+  dlsadcespgstdp                                150.08 ms   528.50 ms    11.90 ms
+  dlsadcitlgstdp                                143.55 ms  1057.66 ms    11.61 ms
+  nlhqmcloudopssa01                             141.89 ms   228.93 ms    97.78 ms
+  sasiitemp                                     139.00 ms   231.00 ms     6.00 ms
+  st01adcfrsrmstdp                              129.19 ms  1288.69 ms     5.00 ms
+  bnlpgmsa02                                    126.13 ms   278.13 ms     3.00 ms
+  dlsadcstoreglobshvestdd                       125.89 ms   286.00 ms    36.31 ms
+  alzincnlhqd2stdsunsource                      115.36 ms   333.29 ms     8.00 ms
+  dmapfinopsdtyeohzuudnts2                      114.48 ms   228.94 ms     3.00 ms
+  alzincnlhqdstdsunsource                       111.48 ms   317.00 ms     5.00 ms
+  dlsadcbepgstdt                                107.01 ms   142.00 ms    76.00 ms
+  dlsadcespgstdd                                105.95 ms   214.72 ms    33.48 ms
+  cmpusppmtechmahindradiag                      102.87 ms   283.57 ms     5.00 ms
+
+  🟢 TOP 20 LOWEST E2E LATENCY (best performers):
+  Account                                         Avg E2E      Server     Network
+  ----------------------------------------------------------------------------
+  alzeuwplgptksef                                 1.03 ms     1.03 ms     0.00 ms
+  alzeuwplgpaksef                                 1.28 ms     1.22 ms     0.06 ms
+  alzeuwplgppod                                   1.50 ms     1.48 ms     0.02 ms
+  stuscusppitav                                   1.67 ms     1.50 ms     0.17 ms
+  alzgwcitlgppresaptrans                          1.83 ms     1.81 ms     0.02 ms
+  alzeuwplgppksef                                 2.13 ms     2.09 ms     0.04 ms
+  alzeuwplgptom                                   2.14 ms     2.10 ms     0.04 ms
+  alzuse2brsgdsapasr                              2.28 ms     2.25 ms     0.03 ms
+  st03adcitlgstdt                                 2.33 ms     2.25 ms     0.08 ms
+  alzeuwplgppiac                                  2.34 ms     2.23 ms     0.11 ms
+  alzeuwplgpaobtc                                 2.35 ms     2.24 ms     0.11 ms
+  alzeuwplgppstdportalavd                         2.40 ms     2.20 ms     0.20 ms
+  alzgwcitlgpsapnfsapp                            2.59 ms     2.56 ms     0.03 ms
+  alzincinsgpsaps4nfstrans                        2.68 ms     2.61 ms     0.07 ms
+  alzgwcitlgastdsapcrmnfs                         2.71 ms     2.68 ms     0.03 ms
+  alzeuwnlhqpstdcustidapi                         2.79 ms     2.73 ms     0.06 ms
+  steuwplgpeaapvd                                 2.80 ms     2.70 ms     0.10 ms
+  alzeuwplgpdstddmsproxy                          2.81 ms     2.79 ms     0.02 ms
+  alzeuwplgptptax                                 2.85 ms     2.80 ms     0.05 ms
+  stuscusppdrccav                                 2.86 ms     2.72 ms     0.14 ms
+
+────────────────────────────────────────────────────────────────────────────
+  TRANSACTION & TRAFFIC ANALYSIS
+────────────────────────────────────────────────────────────────────────────
+  Metric                                                Value
+  ------------------------------------------------------------
+  Total Transactions (fleet)                    223,740,176
+  Max Transactions — single account              18,753,819
+  Avg Transactions — per account                    246,139
+  Total Ingress (fleet)                          3,649.21 GB
+  Total Egress (fleet)                           4,032.82 GB
+  Peak Ingress — single account                   30.85 MB/s
+  Peak Egress — single account                    81.13 MB/s
+  Accounts with 0 transactions                              2  ← decommission candidates
+
+  Top 20 by Total Transactions:
+  Account                                    SKU                  Location           Transactions
+  --------------------------------------------------------------------------------------
+  sapmediamnt                                Standard Ragrs       westeurope           18,753,819
+  alzgwcitlgpsapnfsapp                       Premium Zrs          germanywestcentral     18,556,009
+  steuniecgpavd                              Premium Lrs          northeurope          17,273,992
+  stuscusppprccvd                            Premium V2 Lrs       centralus            15,631,714
+  alzeuwgbcgpstdsapfsboomi                   Standard Zrs         westeurope           10,766,629
+  stuscuspppcisvd                            Premium V2 Lrs       centralus             7,584,997
+  nlhqpsdwvdsa                               Standard Lrs         westeurope            6,865,350
+  alzeuwcgsapfspstgsol                       Premium Zrs          westeurope            6,864,700
+  alzgwcitlgppresaptrans                     Premium Zrs          germanywestcentral      6,123,700
+  steuwnlhqpdpvd                             Premium Lrs          westeurope            5,634,365
+  alzeuwfrpgpstdsapfsboomi                   Standard Zrs         westeurope            5,497,493
+  alzeuwfrpgppreboostsol                     Premium Zrs          westeurope            4,677,490
+  dlsadcdropzplgpstdp                        Standard Grs         westeurope            4,333,571
+  alzeuwfrpgpsapnfs1                         Premium Zrs          westeurope            3,971,667
+  alzeuwcgsapfspstgs4hana                    Premium Zrs          westeurope            3,917,961
+  alzeuwcgsapfspstg2                         Premium Zrs          westeurope            3,446,516
+  steuwgbcgpdevvd                            Standard Lrs         westeurope            2,701,437
+  steuwgbcgpsapvd                            Premium Lrs          westeurope            2,697,097
+  cmpnlhqpstdtelemetry                       Standard Zrs         westeurope            2,625,730
+  steuwnlhqddpvd                             Premium Lrs          westeurope            2,503,554
+
+────────────────────────────────────────────────────────────────────────────
+  🔒 SECURITY FLAGS (HTTPS / Access Policy Issues)
+────────────────────────────────────────────────────────────────────────────
+  Accounts flagged for security review : 356
+  (Criteria: 0/null capacity + Unknown performance health)
+
+  Account                                      SKU                      Subscription
+  --------------------------------------------------------------------------------------
+  abnormalsvk7zmtdrtgbk                        Standard Lrs             hub-nl-hq-p-management-monitoring
+  adceastindmstdsa01                           Standard Lrs             GLOB-SHVE-ACT-SPOKE-EAST
+  adcglobhubdrstdsa01                          Standard Lrs             GLOB-SHVE-DR-HUB
+  adcnlhqpstdbu                                Standard Lrs             CMP-NL-HQ-M-Backup
+  adcnlhqpvastdbu                              Standard Lrs             CMP-NL-HQ-M-Backup
+  adcnortheudrstdsa01                          Standard Lrs             GLOB-SHVE-DR-SPOKE-NORTH
+  adcnortheumstdsa01                           Standard Lrs             GLOB-SHVE-ACT-SPOKE-NORTH
+  adcsouthbrmstdsa01                           Standard Lrs             GLOB-SHVE-ACT-SPOKE-SOUTH
+  adcwestusdrstdsa01                           Standard Lrs             GLOB-SHVE-DR-SPOKE-WEST
+  adcwestusmstdsa01                            Standard Lrs             GLOB-SHVE-ACT-SPOKE-WEST
+  adedepgm4pinterfaces                         Standard Ragrs           CIP-DE-PG-P-AP001
+  alabnlhqsabrowne2330                         Standard Lrs             alz-nl-hq-s-ccoeadm-abrowne
+  alzbrsbrsgdstddmaplog                        Standard Lrs             alz-br-sg-d-dmap
+  alzbrsbrsgpstddmaplog                        Standard Lrs             alz-br-sg-p-dmap
+  alzbrsbrsgtstddmaplog                        Standard Lrs             alz-br-sg-d-dmap
+  alzcmpusppmstagging                          Standard Ragrs           CMP-US-PP-M-PROD
+  alzeeuwplgpimagetest                         Standard Ragrs           alz-pl-gp-p-onlineado
+  alzeungbcgtstdya0                            Standard Lrs             alz-gb-cg-p-boost
+  alzeuniecgpstdavddiag                        Standard Lrs             alz-ie-cg-p-avd
+  alzeuniecgpstdbcprod                         Standard Lrs             alz-ie-cg-p-businesscentral
+  … and 336 more accounts
+
+────────────────────────────────────────────────────────────────────────────
+  💤 IDLE ACCOUNTS — No Traffic Detected  (38 accounts)
+────────────────────────────────────────────────────────────────────────────
+  Account                                      SKU                           Used GB  Location
+  --------------------------------------------------------------------------------------
+  alzcmpusppmstagging                          Standard Ragrs                   0.00 GB  centralus
+  alzeuwdepgpstdstagging                       Standard Ragrs                   1.48 GB  westeurope
+  alzeuwdepgsqlreports                         Standard Lrs                     0.00 GB  westeurope
+  alzeuwgbcgpstdqual                           Standard Lrs                   182.97 GB  westeurope
+  alzeuwnlffpstdaspenavd                       Standard Lrs                    N/A  westeurope
+  alzeuwnlhqpstdkfxtosap                       Standard Grs                     0.00 GB  westeurope
+  alzeuwplgpaod                                Premium Lrs                      0.00 GB  westeurope
+  alzeuwplgpsstddefender                       Standard Lrs                     0.00 GB  westeurope
+  alzgwcitlgastdsapnfsdb                       Premium Zrs                      0.00 GB  germanywestcentral
+  alzincinsgdstddiag                           Standard V2 Lrs                  0.00 GB  centralindia
+  alzincinsgpsaps4nfsdb                        Premium Zrs                     N/A  centralindia
+  alzuse2brsgd2avia                            Standard V2 Lrs                  0.00 GB  eastus2
+  alzuse2brsgp2avia                            Standard V2 Lrs                  0.00 GB  eastus2
+  alzuse2brsgpshrdapiblob                      Standard Lrs                     0.35 GB  eastus2
+  alzuse2brsgrestore                           Standard Lrs                     0.00 GB  eastus2
+  alzuse2brsgt2avia                            Standard V2 Lrs                  0.00 GB  eastus2
+  calorgbfuncjson8b22                          Standard Lrs                     0.00 GB  northeurope
+  calorgbfuncjsondsup8e22                      Standard Lrs                     0.00 GB  northeurope
+  cipglobsapsapboxfile01                       Premium Lrs                      1.00 GB  westeurope
+  cmpnlhqmehw05                                Standard Ragrs               2,966.80 GB  westeurope
+  … and 18 more accounts
+
+────────────────────────────────────────────────────────────────────────────
+  HEALTH MATRIX — SKU × STATUS
+────────────────────────────────────────────────────────────────────────────
+  SKU                           🔴  Critical  🟢   Healthy  ⚪   Unknown    Total
+  ------------------------------------------------------------------------------------------------
+  Premium Lrs                              0            28            15       43
+  Premium V2 Lrs                           0            30             3       33
+  Premium V2 Zrs                           0             1             0        1
+  Premium Zrs                              1            20             8       29
+  Standard Grs                             0            59            26       85
+  Standard Lrs                             0           326           231      557
+  Standard Ragrs                           0            59            47      106
+  Standard Ragzrs                          0             1             0        1
+  Standard V2 Grs                          0             1             1        2
+  Standard V2 Lrs                          0             0             4        4
+  Standard Zrs                             0            48            36       84
+
+────────────────────────────────────────────────────────────────────────────
+  📋 RECOMMENDATIONS SUMMARY
+────────────────────────────────────────────────────────────────────────────
+  Recommendation                                                Count
+  --------------------------------------------------------------------
+  OPTIMAL - Performance is within healthy range                   573
+  Insufficient data                                               371
+  UPGRADE SKU - IOPS utilization > 90%. Consider upgrading to higher performance tier      1
+
+  ── ACTION REQUIRED ─────────────────────────────────────
+
+  🔴 CRITICAL (1) — Immediate action needed:
+    • alzgwcitlgpsapnfsapp  [Premium Zrs]  IOPS:          143 IOPS  Util: 150.19%
+
+  ── GENERAL RECOMMENDATIONS ──────────────────────────
+  ⚡ Upgrade SKU or scale out for 1 critical IOPS accounts.
+  🗑️  Evaluate decommissioning 38 idle (zero-transaction) accounts.
+  🔒 Audit 356 accounts with no capacity data for security posture.
+  📈 Consider Premium SKU for accounts with consistent IOPS > 10,000.
+  🌍 Review geo-distribution: consolidate low-usage regions where possible.
+
+============================================================================
+  Source : IOPS-Report.xlsx
+  Report generated at 2026-06-11 09:04:29 UTC
+============================================================================

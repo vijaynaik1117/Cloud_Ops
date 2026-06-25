@@ -1,0 +1,385 @@
+========================================================================
+  STORAGE PERFORMANCE & IOPS ANALYSIS REPORT
+========================================================================
+  Generated At   : 2026-06-11 07:24:20 UTC
+  Storage CSV    : Storage_Report.csv
+  IOPS Report    : IOPS-Report.xlsx
+
+
+────────────────────────────────────────────────────────────────────────
+  OVERVIEW
+────────────────────────────────────────────────────────────────────────
+  Total Storage Accounts   : 946
+  Total Used Capacity      :     304,081.60 GB
+  Total Allocated Capacity :     364,897.82 GB
+  Overall Storage Util     :  83.33%
+  Avg Availability         : 100.00%
+  Avg E2E Latency          : 23.50 ms
+  Total Transactions       : 211,743,764
+
+  Total Actual IOPS        :        294,979
+  Total Max/Possible IOPS  :              0
+  Overall IOPS Utilisation :   0.00%
+
+  Total Actual Throughput  :           0.00 MB/s
+  Total Max Throughput     :           0.00 MB/s
+  Overall Throughput Util  :   0.00%
+
+────────────────────────────────────────────────────────────────────────
+  SKU / REPLICATION BREAKDOWN
+────────────────────────────────────────────────────────────────────────
+  Standard_LRS                         225.0 accts  Used:    168,707.43 GB  Alloc:    202,448.84 GB  Util: 83.33%
+  Standard_GRS                          44.0 accts  Used:     50,485.65 GB  Alloc:     60,582.80 GB  Util: 83.33%
+  Standard_RAGRS                        37.0 accts  Used:     29,557.02 GB  Alloc:     35,468.40 GB  Util: 83.33%
+  Premium_LRS                           18.0 accts  Used:     23,187.02 GB  Alloc:     27,824.42 GB  Util: 83.33%
+  Premium_ZRS                           19.0 accts  Used:     14,193.76 GB  Alloc:     17,032.52 GB  Util: 83.33%
+  Standard_ZRS                          49.0 accts  Used:     10,463.15 GB  Alloc:     12,555.75 GB  Util: 83.33%
+  PremiumV2_LRS                         34.0 accts  Used:      7,333.39 GB  Alloc:      8,800.07 GB  Util: 83.33%
+  PremiumV2_ZRS                          1.0 accts  Used:        138.54 GB  Alloc:        166.25 GB  Util: 83.33%
+  Standard_RAGZRS                        0.0 accts  Used:         15.50 GB  Alloc:         18.60 GB  Util: 83.33%
+  StandardV2_GRS                         1.0 accts  Used:          0.14 GB  Alloc:          0.17 GB  Util: 82.35%
+  StandardV2_LRS                         4.0 accts  Used:          0.00 GB  Alloc:          0.00 GB  Util:  0.00%
+
+────────────────────────────────────────────────────────────────────────
+  IOPS UTILISATION SUMMARY
+────────────────────────────────────────────────────────────────────────
+  Metric                                             Value
+  --------------------------------------------------------
+  Total Actual IOPS                               294,979
+  Total Max/Possible IOPS                               0
+  Remaining Headroom (IOPS)                             0
+  Overall IOPS Utilisation                           0.00%
+  Accounts with IOPS data                             589
+  Accounts at >={IOPS_UTIL_WARN}% IOPS util             78
+  Max single-account IOPS                           8,862
+  Avg IOPS per account                                501
+  Median IOPS per account                             500
+
+────────────────────────────────────────────────────────────────────────
+  IOPS UTILISATION DISTRIBUTION (Actual / Max)
+────────────────────────────────────────────────────────────────────────
+  0–25%   (Low / Idle)                   440 accounts  ██████████████████████████████
+  25–50%  (Moderate)                      28 accounts  █
+  50–75%  (Normal)                        15 accounts  █
+  75–90%  (High)                          14 accounts  
+  90–100% (Near Capacity ⚠)                1 accounts  
+  >100%   (Over-provisioned ‼)            57 accounts  ███
+
+────────────────────────────────────────────────────────────────────────
+  TOP 20 HIGH IOPS ACCOUNTS
+────────────────────────────────────────────────────────────────────────
+  Account                                           Actual        Max     Util
+  ---------------------------------------------------------------------------
+  alzbrsbrsgpprepochana                              8,862        nan   0.00%
+  alzuse2brsgprdarchive                              6,285        nan  21.00%
+  alzuse2brsgtdbarchive                              3,217        nan   5.00%
+  gbcgpbaas02                                        3,123        nan   0.00%
+  diagnostics2pxem448a35n                            1,625        nan  13.00%
+  alzuse2brsgdevarchive                              1,582        nan  17.00%
+  dlsadcarczglobshvestdp                             1,202        nan   0.00%
+  st01adcdepgstdp                                      957        nan   0.00%
+  dlsadcstoreglobshvestdp                              842        nan   3.00%
+  dlsadcitlgstdp                                       783        nan   2.00%
+  alzeuwdepgpstdbackup                                 762        nan  47.00%
+  alzeuwfrsrpmig                                       745        nan  16.00%
+  dlsadcplgpstdp                                       717        nan  19.00%
+  aseuweshvep                                          713        nan 202.00%
+  cmpnlhqpstdtelemetryboom                             711        nan   1.00%
+  alzeuwnlhqdstdicc                                    674        nan  22.00%
+  dlsadcbepgstdp                                       663        nan   3.00%
+  alzeuwfrpgdiagpstg                                   661        nan  59.00%
+  dlsadcespgstdp                                       651        nan   1.00%
+  alzeuwnlhqpqroc                                      651        nan   1.00%
+
+────────────────────────────────────────────────────────────────────────
+  ACCOUNTS AT ≥80.0% IOPS UTILISATION  ⚠  (78 accounts)
+────────────────────────────────────────────────────────────────────────
+  Account                                           Actual        Max     Util
+  ---------------------------------------------------------------------------
+  alzgwcitlgpsapnfsapp                                 143        nan 15019.00% ‼
+  stuscusppprccvd                                      271        nan 6676.00% ‼
+  stuscuspppcisvd                                      135        nan 6503.00% ‼
+  alzeuwcgsapfspstgsol                                 153        nan 5193.00% ‼
+  sapmediamnt                                          507        nan 4281.00% ‼
+  alzgwcitlgppresaptrans                               185        nan 3831.00% ‼
+  steuniecgpavd                                        556        nan 3596.00% ‼
+  alzeuwfrpgppreboostsol                               155        nan 3493.00% ‼
+  alzeuwfrpgpsapnfs1                                   165        nan 2786.00% ‼
+  alzeuwgbcgpstdsapfsboomi                             511        nan 2439.00% ‼
+  alzeuwcgsapfspstg2                                   178        nan 2241.00% ‼
+  nlhqpsdwvdsa                                         512        nan 1552.00% ‼
+  steuwnlhqpdpvd                                       421        nan 1549.00% ‼
+  stuscuspppgpwd                                       137        nan 1510.00% ‼
+  steuwgbcgpsapvd                                      241        nan 1295.00% ‼
+  alzgwcitlgpstdsapcrmnfs                              123        nan 1292.00% ‼
+  alzeuwcgsapfspstg1                                   139        nan 1272.00% ‼
+  alzeuwfrpgpstdsapfsboomi                             504        nan 1262.00% ‼
+  alzgwcitlgasapsmb                                    214        nan 1194.00% ‼
+  alzeuwfrpgpsapnfs2                                   135        nan 979.00% ‼
+  alzgwcitlgpsapsmb                                    248        nan 958.00% ‼
+  dlsadcdropzplgpstdp                                  524        nan 957.00% ‼
+  alzeuwcgsapfspstgs4hana                              475        nan 955.00% ‼
+  steuniecgpavd01                                      144        nan 910.00% ‼
+  steuwnlhqddpvd                                       352        nan 823.00% ‼
+  steuwfrsrpappvd                                      164        nan 806.00% ‼
+  alzeuwplgppksef                                      123        nan 794.00% ‼
+  alzeuwfrpgppreboostgrc                               133        nan 746.00% ‼
+  stnlhqpbpc11vd                                       131        nan 608.00% ‼
+  cmpnlhqpstdtelemetry                                 505        nan 602.00% ‼
+  stdepgperpvd                                         139        nan 599.00% ‼
+  stuscuspppdwavd                                      145        nan 592.00% ‼
+  steuwgbcgpdevvd                                      529        nan 591.00% ‼
+  stincinsgddrastavd                                   143        nan 548.00% ‼
+  alzuse2brsgpinfraitasr                               120        nan 530.00% ‼
+  alzuse2brsgdsapnasr                                  500        nan 520.00% ‼
+  steuniecgtsqlmig                                     518        nan 517.00% ‼
+  alzgwcitlgastdsapnfsapp                              121        nan 500.00% ‼
+  alzeuwnlhqastdboostboomi                             501        nan 465.00% ‼
+  nlhqdsapwvdsa                                        624        nan 443.00% ‼
+  hubeuwnlhqpstdlogging                                579        nan 426.00% ‼
+  alzincinsgpsaps4nfs4                                 122        nan 406.00% ‼
+  alzeuwplgpapdm                                       501        nan 397.00% ‼
+  alzgwciecgasr                                        543        nan 387.00% ‼
+  nlhqpampwvdsa                                        516        nan 379.00% ‼
+  alzeuwplgpppdm                                       501        nan 347.00% ‼
+  dlsadcdepgpanalytics                                 501        nan 324.00% ‼
+  steuplgpddmapvd                                      172        nan 293.00% ‼
+  nlnhqpampwvdsa                                       515        nan 289.00% ‼
+  alzgwcitlgastdsapcrmnfs                              120        nan 283.00% ‼
+  steuwgbcgppgav                                       138        nan 280.00% ‼
+  alzeuwplgppksefhub                                   500        nan 262.00% ‼
+  steuwfrpgdsapboostvd                                 131        nan 246.00% ‼
+  alzeuwplgpdstdnetd365                                500        nan 240.00% ‼
+  alzincinsgpsaps4nfsapp                               120        nan 211.00% ‼
+  aseuweshvep                                          713        nan 202.00% ‼
+  stuse2brsgpitvd                                      154        nan 201.00% ‼
+  steuwgbcgpbtvd                                       123        nan 193.00% ‼
+  stasinsgdavd                                         140        nan 187.00% ‼
+  alzgwcitlgpmsa                                       500        nan 162.00% ‼
+  alzgwcitlgamsa                                       500        nan 162.00% ‼
+  cgboostpwvdsa                                        516        nan 151.00% ‼
+  stgwcgbcgdrpavd                                      132        nan 151.00% ‼
+  pc01f7808ea10b3c64b837                               500        nan 149.00% ‼
+  pa0nfs0f7cc2b4ce2b078                                500        nan 148.00% ‼
+  stincinsgdspavd                                      508        nan 145.00% ‼
+  frpgdadmpwvdsa                                       521        nan 143.00% ‼
+  steuwfrsrpappsharevd                                 141        nan 142.00% ‼
+  alzeuwplgppcomp                                      500        nan 141.00% ‼
+  alzeuwplgptpdm                                       500        nan 133.00% ‼
+  adedepgmsapmedia01                                   513        nan 127.00% ‼
+  alzeuwplgpdpdm                                       500        nan 123.00% ‼
+  alzeuwdepgpfiles                                     189        nan 113.00% ‼
+  steuwgbcgpportalsvd                                  128        nan 112.00% ‼
+  hubuscnlhqpstdlogging                                500        nan 105.00% ‼
+  alzincinsgpsaps4nfstrans                             122        nan 102.00% ‼
+  stuscuspppitav                                       121        nan  99.00% ⚠
+  alzeuwcggbdiagpstg                                   586        nan  87.00% ⚠
+
+────────────────────────────────────────────────────────────────────────
+  THROUGHPUT UTILISATION SUMMARY
+────────────────────────────────────────────────────────────────────────
+  Metric                                             Value
+  --------------------------------------------------------
+  Total Actual Throughput                        0.00 MB/s
+  Total Max Throughput                           0.00 MB/s
+  Headroom                                       0.00 MB/s
+  Overall Throughput Util                            0.00%
+  Max single-account Throughput            N/A
+  Avg Throughput per account               N/A
+
+────────────────────────────────────────────────────────────────────────
+  TOP 20 HIGHEST THROUGHPUT ACCOUNTS
+────────────────────────────────────────────────────────────────────────
+  Account                                        Actual MB/s   Max MB/s     Util
+  -----------------------------------------------------------------------------
+  alzeuwnlffpstdaspenavd                                 nan        nan    N/A
+  dbstorage4dm3gactijoeg                                 nan        nan   0.00%
+  dlsadcespgstdp                                         nan        nan   2.00%
+  st01adcespgstdp                                        nan        nan   0.00%
+  alzbrsbrsgdstddmapdl                                   nan        nan  52.00%
+  alzbrsbrsgdstddmaplog                                  nan        nan    N/A
+  alzbrsbrsgtstddmapdl                                   nan        nan   0.00%
+  alzbrsbrsgtstddmaplog                                  nan        nan    N/A
+  dbstorageaqfzgry5z3ydu                                 nan        nan    N/A
+  dbstoragesfsqymmodksh6                                 nan        nan   3.00%
+  stbrsbrsgdmapvd                                        nan        nan   0.00%
+  alzbrsbrsgpstddmapdl                                   nan        nan   0.00%
+  alzbrsbrsgpstddmaplog                                  nan        nan    N/A
+  dbstorageoc73ii4un5y4m                                 nan        nan   0.00%
+  stbrsbrsgpmapvd                                        nan        nan   0.00%
+  dlsadcespgstdd                                         nan        nan   0.00%
+  dlsadcespgstdt                                         nan        nan   0.00%
+  st01adcespgstdd                                        nan        nan   0.00%
+  st01adcespgstdt                                        nan        nan   0.00%
+  st03adcespgstdd                                        nan        nan    N/A
+
+────────────────────────────────────────────────────────────────────────
+  TOP 20 BY USED CAPACITY
+────────────────────────────────────────────────────────────────────────
+  Account                                               Used GB        Alloc GB     Util
+  -------------------------------------------------------------------------------------
+  gbcgpbaas02.ee8a3b76-2ff6-4c8e-96b8-da48924542e3      63,285.30 GB      75,942.36 GB  83.33%
+  nan                                                28,105.22 GB      33,726.26 GB  83.33%
+  dlsadcarczglobshvestdp.3d458ab9-ab58-4a43-8d87-4ba9d8956719; dlsadcarczglobshvestdp.8164413e-1e7e-48fe-b7e7-5b9887e5a8bb      17,556.43 GB      21,067.72 GB  83.33%
+  nan                                                17,485.78 GB      20,982.94 GB  83.33%
+  alzuse2brsgprdarchive.f91611ad-26be-45dd-9613-55fc1ccdca94      12,259.62 GB      14,711.54 GB  83.33%
+  st01adcdepgstdp.42f683ad-0ac2-46f3-b0ad-d04d4dcc2c41; st01adcdepgstdp.5c2d6178-54e9-4177-b3e3-b5231639ad87      11,433.57 GB      13,720.28 GB  83.33%
+  dlsadcstoreglobshvestdp.13c186f6-678e-4d15-98b3-ac721938cf75; dlsadcstoreglobshvestdp.25afbdc9-82c2-440c-81a2-326c555e934e; dlsadcstoreglobshvestdp.6b67cbae-1c7e-4ef5-85b9-181294ca5c19; dlsadcstoreglobshvestdp.07dd6a8e-1d1b-476e-9d04-2e7837e00b2d; dlsadcstoreglobshvestdp.5b5caea7-aeaf-4515-8887-6868ee37ab43; dlsadcstoreglobshvestdp.80778126-c7b6-4c1b-8813-89139e10db1d; dlsadcstoreglobshvestdp.98a2512d-76c7-4f4b-93a2-fae9215e02b6       8,560.68 GB      10,272.82 GB  83.33%
+  dlsadcitlgstdp.703da956-c53a-4f82-ab37-72159f431edf; dlsadcitlgstdp.3220ac14-4aa6-4422-b6b6-e432f1e46a9e       7,087.12 GB       8,504.54 GB  83.33%
+  nan                                                 6,572.27 GB       7,886.72 GB  83.33%
+  alzuse2brsgtdbarchive.e81bca78-cc47-4a2a-a97d-e5540399a951       6,195.99 GB       7,435.19 GB  83.33%
+  nan                                                 6,137.83 GB       7,365.40 GB  83.33%
+  dlsadcplgpstdp.86ea9e08-fa5a-4e42-af62-ce0c44defbeb; dlsadcplgpstdp.d5f67103-80e3-4c40-a97e-65e87dee9244; dlsadcplgpstdp.4fbd73ea-eaa0-439e-818d-90665789bd0f       5,428.90 GB       6,514.68 GB  83.33%
+  nan                                                 5,325.66 GB       6,390.79 GB  83.33%
+  nan                                                 5,279.99 GB       6,335.99 GB  83.33%
+  alzeuwnlhqdstdicc.4fb1965e-2f71-497a-aec8-8b966e23bd92       4,336.18 GB       5,203.42 GB  83.33%
+  dlsadcbepgstdp.7e38b20d-8eb6-4d9e-aca0-f071900ca622; dlsadcbepgstdp.b2a1099b-f512-4787-b2c7-88460fc7f1b8; dlsadcbepgstdp.0dc71a4d-85fd-4de6-a163-c3e525edd4d0       4,086.24 GB       4,903.49 GB  83.33%
+  nan                                                 4,041.55 GB       4,849.86 GB  83.33%
+  nan                                                 3,790.00 GB       4,548.00 GB  83.33%
+  dlsadcespgstdp.f19188d5-530a-4265-85ec-e15c149e0510; dlsadcespgstdp.d2e4db67-8652-4b20-97ed-47e0fab17d8c; dlsadcespgstdp.e6ddf0ed-9a88-4e8f-b01d-4f833cb42a34; dlsadcespgstdp.6e6c3bde-8c90-43f2-8b0c-d44c4ee1f8d1       3,580.77 GB       4,296.92 GB  83.33%
+  nan                                                 3,021.92 GB       3,626.30 GB  83.33%
+
+────────────────────────────────────────────────────────────────────────
+  OVER-UTILISED ACCOUNTS — Capacity ≥ 90.0%  ⚠  (33 accounts)
+────────────────────────────────────────────────────────────────────────
+  Account                                               Used GB        Alloc GB     Util
+  -------------------------------------------------------------------------------------
+  alzeuwplgpttel.451b2d56-df62-4e6e-946e-6ebdab80b638           0.02 GB           0.02 GB 100.00%
+  nan                                                     0.02 GB           0.02 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  alzeuwgbcgplogm.5a581d7e-71ec-4498-9911-798702268cfc           0.01 GB           0.01 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  alzeunpamdiagpstg.6a9a4647-8dba-4181-bff5-f5b13153034b           0.01 GB           0.01 GB 100.00%
+  alzeuwgbcgdlogm.3472f457-9550-465d-875d-27c73093f6e5           0.01 GB           0.01 GB 100.00%
+  dlsadcdropzgbcgstdp.b5fc8e4d-acba-4220-9f60-8c95e817bd66; dlsadcdropzgbcgstdp.eb37d27c-f6c5-4b0a-8abb-1cd4e83fc3ba; dlsadcdropzgbcgstdp.7f420583-24fe-400e-a8bc-93324f256a04; dlsadcdropzgbcgstdp.d7a186dc-112f-49f1-87d2-5e8f42920fbd           0.01 GB           0.01 GB 100.00%
+  dlsadcdepgcrmd.02cd4268-f91d-4ec7-adf9-836dc147b0fc; dlsadcdepgcrmd.ad541d13-d8fa-447b-993a-8ddc4ca8246b           0.01 GB           0.01 GB 100.00%
+  dlsadcdepgcrmt.a31bddc7-e903-47c7-9f7a-73599993045a; dlsadcdepgcrmt.5200288c-57e0-4713-a68b-f85dcdebee8b           0.01 GB           0.01 GB 100.00%
+  dlsadciecgstdt.0f94f206-c07b-4f2f-87bd-4c6cee19ddb8; dlsadciecgstdt.d01eeb74-f1ba-4fa8-a676-d2fb632e4c8a           0.01 GB           0.01 GB 100.00%
+  nan                                                     0.02 GB           0.02 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  alzsdcnlhqpstdgenai.9597b86d-85d8-48df-b931-911edc41ade6; alzsdcnlhqpstdgenai.5efd103e-0f41-4fb0-8b16-68f611707477; alzsdcnlhqpstdgenai.f4391d63-f85f-40f4-8aab-eb8b65d546cd; alzsdcnlhqpstdgenai.266b470f-eb4c-4c11-aa3a-f4443f68708e           0.01 GB           0.01 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  nan                                                     0.02 GB           0.02 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  nan                                                     0.02 GB           0.02 GB 100.00%
+  alzeuwgbcgtlogm.e09e619e-53f7-47d3-b16a-64c1f851d254           0.01 GB           0.01 GB 100.00%
+  alzeuwnlhqdstdsftpsapfr.012bf55e-235b-46bc-94cf-fe8c24e0b098           0.02 GB           0.02 GB 100.00%
+  alzeuwnlhqtstdkfx2sapfr.a55c91a9-5b9e-4590-9db6-0c42fae1fbb2           0.02 GB           0.02 GB 100.00%
+  alzeuwnlhqtstdkfxweb2sap.f69ffc9d-8e8f-4bff-977c-92977dca89d5           0.02 GB           0.02 GB 100.00%
+  nan                                                     0.02 GB           0.02 GB 100.00%
+  alzeuwfraimpshr.5b86507b-712f-4b35-91ef-d2ffaeaa7624           0.02 GB           0.02 GB 100.00%
+  alzeuwnlhqastdkfxweb2sap.2eebfb83-aed0-439d-a385-420567124600           0.02 GB           0.02 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  nan                                                     0.01 GB           0.01 GB 100.00%
+  nan                                                     0.02 GB           0.02 GB 100.00%
+
+────────────────────────────────────────────────────────────────────────
+  HIGH E2E LATENCY ACCOUNTS — > 100 ms  ⚠  (29 accounts)
+────────────────────────────────────────────────────────────────────────
+  alzeuwitlgpobtcdata.9d3804b5-91bf-4f31-a0cc-3c7ba050d3fb; alzeuwitlgpobtcdata.646043f7-dc8f-4918-8c45-3a246e6731f6   1857.41 ms
+  dlsadcdropzstoreglobstdp.452d622b-f0e1-47ce-8713-4df6082436c1; dlsadcdropzstoreglobstdp.b93da354-97bd-44de-a548-71cb2aa999df; dlsadcdropzstoreglobstdp.684f384a-4c98-420e-9715-1c0a98a5e452; dlsadcdropzstoreglobstdp.9e986fd1-8b0f-4940-a926-d091c57fa82b    462.50 ms
+  alzeuwplgpdstddms.9834a0fe-b8f3-478e-bca6-c9715d535804    331.73 ms
+  st01adcfrsrmstdp.8ef27323-385a-4d25-b23f-2a29ad0f4953; st01adcfrsrmstdp.6215e43c-d57d-4a2b-9e58-c58b03944983    269.12 ms
+  nan                                                   249.30 ms
+  nan                                                   208.88 ms
+  nan                                                   207.00 ms
+  alzincnlhqdstdpetromax.946edd60-7747-4f94-942b-a2cbce5fdd6d    198.32 ms
+  dlsadcgbcgstdp.3ae526a0-21de-4b0d-84fc-62c420414de8; dlsadcgbcgstdp.607599ce-f838-4941-9896-f41f751b5ae8    188.11 ms
+  alzbrsbrsgpstddmapdl.7ae50a82-7ec2-4738-8a91-61c94a08b737    185.40 ms
+  nan                                                   172.67 ms
+  dlsadcfrpgstdd.0573e6bf-a599-4d47-96b9-cb5b8961a6cb; dlsadcfrpgstdd.0647a21a-b003-4011-a5c9-7de05ea3055e; dlsadcfrpgstdd.fa6c43e6-2d61-47c9-a6ab-f2761ba2fcba; dlsadcfrpgstdd.ab861905-4f4d-4083-945a-895b53fa2f77; dlsadcfrpgstdd.ad0a7645-b962-4ed1-9f39-1a494b958f70    168.61 ms
+  alzincnlhqdstdsunsource.33d5b9b2-a4c5-462b-9ef0-2f446fd38295; alzincnlhqdstdsunsource.73308da7-1706-4b70-87c7-aaf7bb478ebc; alzincnlhqdstdsunsource.a9e8d3d9-c937-49ba-b5c9-561e68842e0f    155.19 ms
+  alzincnlhqd2stdsunsource.7858d4f2-7152-4233-a97a-563d948183cd; alzincnlhqd2stdsunsource.e23e9f22-fdd3-4dcb-b188-2d7ec361501f    152.02 ms
+  nan                                                   148.07 ms
+  nan                                                   141.94 ms
+  alzeuwnlhqdstdigaboomi.a4c10316-fde0-4801-9daf-493455ba8abc    137.46 ms
+  alzeuwdepgpstddatesftp.0eb2d542-51b5-41e2-91d3-b6b481723300    136.67 ms
+  nan                                                   133.46 ms
+  nan                                                   132.50 ms
+
+────────────────────────────────────────────────────────────────────────
+  LOW E2E LATENCY — Bottom 20 (non-zero)
+────────────────────────────────────────────────────────────────────────
+  alzeuwplgptksef.79310cc6-b2fd-4186-805b-ad7ca57b1d9b      1.04 ms
+  alzeuwplgpaksef.2591576b-b639-4c47-bb3d-47786ba01ba2      1.22 ms
+  alzeuwplgppod.22d895c8-7f4e-4690-ab73-af7e54d31983      1.59 ms
+  nan                                                     2.00 ms
+  alzeuwplgppksef.58f0a97a-eb7b-4adc-9bba-e87fbd24f83b      2.07 ms
+  alzeuwplgptom.0c8414b2-8461-4257-8eaf-65f0230cc322      2.21 ms
+  alzuse2brsgdsapasr.ae817b25-685e-4250-b775-b7232bb844ff      2.31 ms
+  st03adcitlgstdt.2734b622-a809-40ad-b4e2-37fae48e26be; st03adcitlgstdt.827130b4-50c2-4753-9d70-79480271f954      2.34 ms
+  alzeuwplgpaobtc.5134d01d-52f8-4507-a797-3d776b5c37dc; alzeuwplgpaobtc.bf9fe15c-0bd4-4058-94ed-62345ed9bee1; alzeuwplgpaobtc.a8026586-d775-403f-8ef8-e0eab6126c38      2.36 ms
+  nan                                                     2.36 ms
+  nan                                                     2.50 ms
+  alzgwcitlgpsapnfsapp.f9c1f764-398a-4c51-9166-f31cf51d9860      2.58 ms
+  alzgwcitlgppresaptrans.1241eea0-3a9f-461f-98a0-d04af45e91e7      2.60 ms
+  alzeuwnlhqpstdsignin.36bb8f3d-2f14-48dd-8d25-4359f981822d      2.75 ms
+  st03adcitlgstdp.6121bb5c-ab09-423a-beb1-46e48bc521cc; st03adcitlgstdp.dc04d35f-bd11-415e-826f-f05f099a9897      2.81 ms
+  alzgwcitlgastdsapnfsapp.e5615213-b2c6-4151-99b7-3e2ca4842b3d      2.81 ms
+  alzeuwplgptptax.31d5cad0-d40f-4693-9142-bb4a74df9e0b      2.85 ms
+  nan                                                     2.90 ms
+  st03adcespgstdd.40bd0fa7-a5a7-4852-abcb-058cec2ecf72      2.92 ms
+  st01adcgbcgstda.bae44ab8-b1f3-4830-9a24-94f8b470a5b5      2.92 ms
+
+────────────────────────────────────────────────────────────────────────
+  HIGH FILE SERVER LATENCY — > 500 ms  (0 accounts)
+────────────────────────────────────────────────────────────────────────
+  None — no file server accounts exceed threshold.
+
+────────────────────────────────────────────────────────────────────────
+  LOW AVAILABILITY ACCOUNTS — < 99.9%  (0 accounts)
+────────────────────────────────────────────────────────────────────────
+  None — all accounts at 99.9%+ availability.
+
+────────────────────────────────────────────────────────────────────────
+  COMBINED HEALTH FLAGS SUMMARY
+────────────────────────────────────────────────────────────────────────
+  Accounts with IOPS util ≥ 80.0%   :    78
+  Accounts with capacity util ≥ 90.0%  :    15
+  Accounts with high latency (> 100 ms) :    19
+  Accounts with low availability       :     0
+  --------------------------------------------------
+  Total accounts with ≥1 flag          :   112
+  Accounts with multiple flags         :     0
+
+────────────────────────────────────────────────────────────────────────
+  TRANSACTION METRICS
+────────────────────────────────────────────────────────────────────────
+  Total Transactions          :        211,743,764
+  Max Transactions (account)  :         18,867,164
+  Avg Transactions (account)  :            224,543
+  Accounts with 0 transactions:   116  ← candidates for decommission
+
+  Top 20 by Transactions:
+  Account                                          Transactions  SKU
+  ---------------------------------------------------------------------------
+  alzgwcitlgpsapnfsapp.f9c1f764-398a-4c51-9166-f31cf51d9860      18,867,164  Premium_ZRS
+  nan                                                18,832,911  Standard_RAGRS
+  stuscusppprccvd.c8b1c5e9-544b-448f-9a0f-64f9709f9004      16,188,978  PremiumV2_LRS
+  nan                                                12,254,044  Premium_LRS
+  alzeuwgbcgpstdsapfsboomi.7bfc9a88-c20a-415a-92c1-fa3e6783976b      10,824,052  Standard_ZRS
+  nan                                                 6,919,526  Premium_ZRS
+  alzgwcitlgppresaptrans.1241eea0-3a9f-461f-98a0-d04af45e91e7       6,087,887  Premium_ZRS
+  alzeuwfrpgpstdsapfsboomi.433d4251-484e-4839-8c26-2337b17e2b97       5,574,385  Standard_ZRS
+  nan                                                 4,935,654  Standard_LRS
+  alzeuwfrpgppreboostsol.707d6343-84f0-4ba8-b41a-e38182c1a0e4       4,678,395  Premium_ZRS
+  steuwnlhqpdpvd.fe60f468-d936-48cc-9a46-16855dca45e7       4,294,384  Premium_LRS
+  nan                                                 4,166,277  Standard_GRS
+  nan                                                 4,147,630  Premium_ZRS
+  nan                                                 4,144,297  Premium_ZRS
+  nan                                                 3,453,494  Premium_ZRS
+  steuwgbcgpsapvd.ca1e5328-d9b3-4a13-bea4-96a09037dc17       2,552,527  Premium_LRS
+  nan                                                 2,448,085  Standard_LRS
+  steuniecgtsqlmig.5f4f804b-1ab7-461e-ba13-b5a47e215c8c       2,345,753  Standard_LRS
+  stuscuspppgpwd.8153b732-b730-4a80-bf06-da0c20a34b9b       2,303,100  PremiumV2_LRS
+  alzuse2brsgdsapnasr.07f0285a-af27-459b-bf29-2617300cf2e4       2,262,253  Standard_ZRS
+
+========================================================================
+  Sources : IOPS-Report.xlsx  |  Storage_Report.csv
+  Report generated at 2026-06-11 07:24:20 UTC
+========================================================================

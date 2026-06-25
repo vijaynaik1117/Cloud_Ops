@@ -1,90 +1,97 @@
-<#
-.SYNOPSIS
-    This script reads a list of Azure VMs from an Excel file (vm_list.xlsx)
-    and checks if each VM is available and its current power status.
-    
-.REQUIREMENTS
-    - Az PowerShell module
-    - ImportExcel module
-    - Valid Azure login session (Connect-AzAccount)
-#>
+# -------- CONFIG --------
+$InputFile  = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\vm_list.xlsx"
+$OutputFile = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\vm_inventory_report.xlsx"
 
-# -------------------------
-# Prerequisites
-# -------------------------
-Import-Module Az.Accounts -ErrorAction SilentlyContinue
-Import-Module Az.Compute -ErrorAction SilentlyContinue
-Import-Module ImportExcel -ErrorAction SilentlyContinue
+Connect-AzAccount
 
-# Login to Azure if not already
-if (-not (Get-AzContext)) {
-    Connect-AzAccount
-}
-
-# -------------------------
-# Input and Output Paths
-# -------------------------
-$inputFile  = "C:\Users\NaikVija\Scripts\vm_list.xlsx"        # <-- Change this path
-$outputFile = "C:\Users\NaikVija\Scripts\VM_Status_Report.xlsx"
-
-# -------------------------
-# Import VM List
-# -------------------------
+# -------- READ INPUT --------
 try {
-    $vmList = Import-Excel -Path $inputFile
+    $inputVMs = Import-Excel $InputFile -ErrorAction Stop
 } catch {
-    Write-Host "❌ Failed to read $inputFile. Ensure it's a valid .xlsx file." -ForegroundColor Red
-    exit
+    Write-Host "❌ Failed to read Excel file" -ForegroundColor Red
+    return
 }
 
-if (-not $vmList) {
-    Write-Host "⚠️ No data found in $inputFile" -ForegroundColor Yellow
-    exit
-}
-
-# -------------------------
-# Process Each VM
-# -------------------------
 $results = @()
 
-foreach ($vm in $vmList) {
-    $vmName        = $vm.VMName
-    $subscription  = $vm.SubscriptionId
-    $rgName        = $vm.ResourceGroup
+# -------- GET ALL SUBSCRIPTIONS --------
+$subscriptions = Get-AzSubscription
 
-    Write-Host "🔍 Checking VM: $vmName in Subscription: $subscription ..." -ForegroundColor Cyan
+foreach ($vmInput in $inputVMs) {
 
-    try {
-        # Switch to the right subscription
-        Set-AzContext -SubscriptionId $subscription -ErrorAction Stop | Out-Null
+    $vmName = $vmInput.VMName
+    $found = $false
 
-        # Fetch VM status
-        $vmInfo = Get-AzVM -Name $vmName -ResourceGroupName $rgName -Status -ErrorAction Stop
+    Write-Host "`n🔍 Searching: $vmName" -ForegroundColor Cyan
 
-        # Extract Power State (e.g., VM running, VM stopped)
-        $powerState = ($vmInfo.Statuses | Where-Object { $_.Code -match "PowerState" }).DisplayStatus
+    foreach ($sub in $subscriptions) {
 
-        # Mark as Available
-        $availability = "Available"
+        try {
+            Set-AzContext -SubscriptionId $sub.Id -ErrorAction Stop | Out-Null
+
+            # Try to get VM
+            $vm = Get-AzVM -Name $vmName -Status -ErrorAction SilentlyContinue
+
+            if ($vm) {
+                $found = $true
+
+                # -------- STATUS --------
+                $powerState = ($vm.Statuses | Where-Object {
+                    $_.Code -like "PowerState/*"
+                }).DisplayStatus
+
+                switch ($powerState) {
+                    "VM running"      { $status = "Running" }
+                    "VM stopped"      { $status = "Stopped" }
+                    "VM deallocated"  { $status = "Deallocated" }
+                    default           { $status = "Unknown" }
+                }
+
+                # -------- IP --------
+                $ip = "N/A"
+                try {
+                    $nicId = $vm.NetworkProfile.NetworkInterfaces[0].Id
+                    $nicName = ($nicId -split "/")[-1]
+
+                    $nic = Get-AzNetworkInterface -Name $nicName -ResourceGroupName $vm.ResourceGroupName
+                    $ip = $nic.IpConfigurations[0].PrivateIpAddress
+                }
+                catch {
+                    $ip = "N/A"
+                }
+
+                # -------- ADD RESULT --------
+                $results += [PSCustomObject]@{
+                    VMName            = $vmName
+                    SubscriptionName  = $sub.Name
+                    SubscriptionId    = $sub.Id
+                    ResourceGroup     = $vm.ResourceGroupName
+                    Status            = $status
+                    PrivateIP         = $ip
+                }
+
+                break
+            }
+        }
+        catch {
+            continue
+        }
     }
-    catch {
-        # VM not found or inaccessible
-        $powerState = "Unknown"
-        $availability = "Unavailable or Not Found"
-    }
 
-    # Collect result
-    $results += [PSCustomObject]@{
-        SubscriptionId = $subscription
-        ResourceGroup  = $rgName
-        VMName         = $vmName
-        PowerState     = $powerState
-        Availability   = $availability
+    # -------- NOT FOUND --------
+    if (-not $found) {
+        $results += [PSCustomObject]@{
+            VMName            = $vmName
+            SubscriptionName  = "NotFound"
+            SubscriptionId    = "NotFound"
+            ResourceGroup     = "NotFound"
+            Status            = "NotFound"
+            PrivateIP         = "NotAvailable"
+        }
     }
 }
 
-# -------------------------
-# Export Results
-# -------------------------
-$results | Export-Excel -Path $outputFile -AutoSize
-Write-Host "`n✅ VM Status Report generated successfully at:`n$outputFile" -ForegroundColor Green
+# -------- EXPORT REPORT --------
+$results | Export-Excel -Path $OutputFile -AutoSize
+
+Write-Host "`n✅ Report generated: $OutputFile" -ForegroundColor Green
