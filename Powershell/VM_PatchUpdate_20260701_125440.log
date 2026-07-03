@@ -1,0 +1,13 @@
+[2026-07-01 12:54:40] [INFO] Loading VM list from: .\vm_list.xlsx
+[2026-07-01 12:54:40] [INFO] Found 183 VM(s) to process.
+[2026-07-01 12:54:40] [INFO] Processing: admandybrown003 | RG: devops-labs | Sub: alz-nl-hq-s-ccoeadm-abrowne
+[2026-07-01 12:54:43] [INFO] Switched to subscription: alz-nl-hq-s-ccoeadm-abrowne
+[2026-07-01 12:54:45] [ERROR] Update failed for admandybrown003 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 6bbd2c9d-f7ce-4e05-90af-424057e8cdcd
+[2026-07-01 12:54:45] [INFO] Processing: asr-tempc3cf4f1 | RG: rg-eun-ie-cg-p-asr | Sub: alz-ie-cg-p-asr
+[2026-07-01 12:54:46] [INFO] Switched to subscription: alz-ie-cg-p-asr

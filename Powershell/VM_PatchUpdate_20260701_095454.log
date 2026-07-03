@@ -1,0 +1,15 @@
+[2026-07-01 09:54:54] [INFO] Loading VM list from: .\vm_list.xlsx
+[2026-07-01 09:54:55] [INFO] Found 3 VM(s) to process.
+[2026-07-01 09:54:55] [INFO] Processing: NL-HQ-A-GE001 | RG: rg-gwc-nl-hq-a-genai | Sub: alz-nl-hq-p-genai
+[2026-07-01 09:54:57] [INFO] Switched to subscription: alz-nl-hq-p-genai
+[2026-07-01 09:57:04] [SUCCESS] SUCCESS – NL-HQ-A-GE001 updated.
+[2026-07-01 09:57:04] [INFO] Processing: NL-HQ-D-AP002 | RG: rg-euw-nl-hq-d-dmap | Sub: alz-nl-hq-d-dmap
+[2026-07-01 09:57:06] [INFO] Switched to subscription: alz-nl-hq-d-dmap
+[2026-07-01 09:57:39] [SUCCESS] SUCCESS – NL-HQ-D-AP002 updated.
+[2026-07-01 09:57:39] [INFO] Processing: NL-HQ-D-AP012 | RG: rg-euw-nl-hq-d-dmapstore | Sub: alz-nl-hq-d-dmapstore
+[2026-07-01 09:57:41] [INFO] Switched to subscription: alz-nl-hq-d-dmapstore
+[2026-07-01 09:58:14] [SUCCESS] SUCCESS – NL-HQ-D-AP012 updated.
+[2026-07-01 09:58:14] [INFO] ==========================================
+[2026-07-01 09:58:14] [INFO] Done. Total: 3 | Success: 3 | Failed: 0 | Skipped: 0
+[2026-07-01 09:58:14] [INFO] Log saved to: .\VM_PatchUpdate_20260701_095454.log
+[2026-07-01 09:58:14] [INFO] Results CSV: .\VM_PatchUpdate_20260701_095454_Results.csv

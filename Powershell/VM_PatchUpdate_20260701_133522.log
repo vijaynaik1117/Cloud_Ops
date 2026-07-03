@@ -1,0 +1,51 @@
+[2026-07-01 13:35:23] [INFO] Loading VM list from: .\vm_list.xlsx
+[2026-07-01 13:35:23] [INFO] Found 183 VM(s) to process.
+[2026-07-01 13:35:23] [INFO] Processing: admandybrown003 | RG: devops-labs | Sub: alz-nl-hq-s-ccoeadm-abrowne
+[2026-07-01 13:35:25] [INFO] Switched to subscription: alz-nl-hq-s-ccoeadm-abrowne
+[2026-07-01 13:35:27] [ERROR] Update failed for admandybrown003 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: Bad Request
+OperationID : af92a234-934d-4d11-9508-9623754ac96f
+[2026-07-01 13:35:27] [INFO] Processing: asr-tempc3cf4f1 | RG: rg-eun-ie-cg-p-asr | Sub: alz-ie-cg-p-asr
+[2026-07-01 13:35:28] [INFO] Switched to subscription: alz-ie-cg-p-asr
+[2026-07-01 13:46:43] [SUCCESS] SUCCESS – asr-tempc3cf4f1 updated.
+[2026-07-01 13:46:43] [INFO] Processing: BE-PG-D-AP002 | RG: rg-euw-be-pg-d-dmap | Sub: alz-be-pg-d-dmap
+[2026-07-01 13:46:44] [INFO] Switched to subscription: alz-be-pg-d-dmap
+[2026-07-01 13:47:18] [SUCCESS] SUCCESS – BE-PG-D-AP002 updated.
+[2026-07-01 13:47:18] [INFO] Processing: BE-PG-P-AP006 | RG: rg-euw-be-pg-p-powerautomate | Sub: alz-nl-hq-p-powerautomate
+[2026-07-01 13:47:19] [INFO] Switched to subscription: alz-nl-hq-p-powerautomate
+[2026-07-01 13:47:55] [SUCCESS] SUCCESS – BE-PG-P-AP006 updated.
+[2026-07-01 13:47:55] [INFO] Processing: BE-PG-P-AP015 | RG: rg-euw-be-pg-p-dmap | Sub: alz-be-pg-p-dmap
+[2026-07-01 13:47:56] [INFO] Switched to subscription: alz-be-pg-p-dmap
+[2026-07-01 13:48:33] [SUCCESS] SUCCESS – BE-PG-P-AP015 updated.
+[2026-07-01 13:48:33] [INFO] Processing: CG-GB-D-PRG01 | RG: rg-euw-gb-cg-d-paragon | Sub: alz-gb-cg-d-paragon
+[2026-07-01 13:48:34] [INFO] Switched to subscription: alz-gb-cg-d-paragon
+[2026-07-01 13:48:35] [ERROR] Update failed for CG-GB-D-PRG01 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : ca8bbb5d-bede-4667-a6cb-1a614a1b5698
+[2026-07-01 13:48:35] [INFO] Processing: DE-PG-D-AP001 | RG: rg-euw-de-pg-d-lena | Sub: alz-de-pg-d-lena
+[2026-07-01 13:48:36] [INFO] Switched to subscription: alz-de-pg-d-lena
+[2026-07-01 13:49:09] [SUCCESS] SUCCESS – DE-PG-D-AP001 updated.
+[2026-07-01 13:49:09] [INFO] Processing: DE-PG-D-AP002 | RG: rg-euw-de-pg-d-lena | Sub: alz-de-pg-d-lena
+[2026-07-01 13:49:43] [SUCCESS] SUCCESS – DE-PG-D-AP002 updated.
+[2026-07-01 13:49:43] [INFO] Processing: DE-PG-D-AP003 | RG: rg-euw-de-pg-d-lena | Sub: alz-de-pg-d-lena
+[2026-07-01 13:50:18] [SUCCESS] SUCCESS – DE-PG-D-AP003 updated.
+[2026-07-01 13:50:18] [INFO] Processing: DE-PG-D-AP005 | RG: rg-euw-de-pg-d-lena | Sub: alz-de-pg-d-lena
+[2026-07-01 13:50:52] [SUCCESS] SUCCESS – DE-PG-D-AP005 updated.
+[2026-07-01 13:50:52] [INFO] Processing: DE-PG-D-AP006 | RG: rg-euw-de-pg-d-dmap | Sub: alz-de-pg-d-dmap
+[2026-07-01 13:50:54] [INFO] Switched to subscription: alz-de-pg-d-dmap
+[2026-07-01 13:51:28] [SUCCESS] SUCCESS – DE-PG-D-AP006 updated.
+[2026-07-01 13:51:28] [INFO] Processing: DE-PG-D-GA001 | RG: rg-sdc-de-pg-d-genai | Sub: alz-de-pg-d-genai
+[2026-07-01 13:51:29] [INFO] Switched to subscription: alz-de-pg-d-genai
+[2026-07-01 13:53:36] [SUCCESS] SUCCESS – DE-PG-D-GA001 updated.
+[2026-07-01 13:53:36] [INFO] Processing: DE-PG-P-AP001 | RG: rg-euw-de-pg-p-transform | Sub: alz-de-pg-p-infrastructure
+[2026-07-01 13:53:38] [INFO] Switched to subscription: alz-de-pg-p-infrastructure
+[2026-07-01 13:54:12] [SUCCESS] SUCCESS – DE-PG-P-AP001 updated.
+[2026-07-01 13:54:12] [INFO] Processing: DE-PG-P-AP011 | RG: rg-gwc-de-pg-p-matrix42 | Sub: alz-de-pg-p-infrastructure

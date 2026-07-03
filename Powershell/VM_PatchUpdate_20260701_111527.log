@@ -1,0 +1,309 @@
+[2026-07-01 11:15:28] [INFO] Loading VM list from: .\vm_list.xlsx
+[2026-07-01 11:15:28] [INFO] Found 48 VM(s) to process.
+[2026-07-01 11:15:28] [INFO] Processing: CG-GB-D-PRG01 | RG: rg-euw-gb-cg-d-paragon | Sub: alz-gb-cg-d-paragon
+[2026-07-01 11:15:29] [INFO] Switched to subscription: alz-gb-cg-d-paragon
+[2026-07-01 11:15:30] [ERROR] Update failed for CG-GB-D-PRG01 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 6af3a431-e092-48c0-8ce0-a4bb81f721de
+[2026-07-01 11:15:30] [INFO] Processing: FR-SR-T-DB001 | RG: rg-euw-fr-sr-t-sql | Sub: alz-fr-sr-d-sql
+[2026-07-01 11:15:32] [INFO] Switched to subscription: alz-fr-sr-d-sql
+[2026-07-01 11:15:35] [ERROR] Update failed for FR-SR-T-DB001 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 81225ac6-782a-4c13-b31f-0452932687d5
+[2026-07-01 11:15:35] [INFO] Processing: FR-SRM-P-AP001 | RG: rg-euw-fr-srm-p-dmap | Sub: alz-fr-sr-p-dmap
+[2026-07-01 11:15:36] [INFO] Switched to subscription: alz-fr-sr-p-dmap
+[2026-07-01 11:16:10] [SUCCESS] SUCCESS – FR-SRM-P-AP001 updated.
+[2026-07-01 11:16:10] [INFO] Processing: FR-SRM-T-SAP01 | RG: rg-euw-fr-sr-t-sap | Sub: alz-fr-sr-d-sap
+[2026-07-01 11:16:12] [INFO] Switched to subscription: alz-fr-sr-d-sap
+[2026-07-01 11:16:16] [ERROR] Update failed for FR-SRM-T-SAP01 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 6d8411f9-2de2-47dd-8508-56b49154e5eb
+[2026-07-01 11:16:16] [INFO] Processing: FRLDMSNAV16-P | RG: rg-euw-fr-sr-p-navision | Sub: alz-fr-sr-p-navision
+[2026-07-01 11:16:18] [INFO] Switched to subscription: alz-fr-sr-p-navision
+[2026-07-01 11:16:20] [ERROR] Update failed for FRLDMSNAV16-P : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 19d335bb-5168-44ff-8620-231f8c4bdf29
+[2026-07-01 11:16:20] [INFO] Processing: GB-CG-D-PTX01 | RG: rg-euw-gb-cg-d-ptx | Sub: alz-gb-cg-d-ptx
+[2026-07-01 11:16:22] [INFO] Switched to subscription: alz-gb-cg-d-ptx
+[2026-07-01 11:16:24] [ERROR] Update failed for GB-CG-D-PTX01 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 50a0945d-1da7-42e8-9070-b4701b98670e
+[2026-07-01 11:16:24] [INFO] Processing: GB-CG-P-AP015 | RG: rg-euw-gb-cg-p-atonrams | Sub: alz-gb-cg-p-aton
+[2026-07-01 11:16:25] [INFO] Switched to subscription: alz-gb-cg-p-aton
+[2026-07-01 11:17:00] [SUCCESS] SUCCESS – GB-CG-P-AP015 updated.
+[2026-07-01 11:17:00] [INFO] Processing: GB-CG-P-BAAS01 | RG: rg-gb-cg-p-baas | Sub: CIP-GB-CG-P-AP001
+[2026-07-01 11:17:02] [INFO] Switched to subscription: CIP-GB-CG-P-AP001
+[2026-07-01 11:17:07] [ERROR] Update failed for GB-CG-P-BAAS01 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 8f15b7fa-15ed-40be-a396-b03482fd7c85
+[2026-07-01 11:17:07] [INFO] Processing: GB-CG-P-PRG01 | RG: rg-euw-gb-cg-p-paragon | Sub: alz-gb-cg-p-paragon
+[2026-07-01 11:17:08] [INFO] Switched to subscription: alz-gb-cg-p-paragon
+[2026-07-01 11:17:13] [ERROR] Update failed for GB-CG-P-PRG01 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 5286a4db-0b78-417d-a539-37422d5ae294
+[2026-07-01 11:17:13] [INFO] Processing: GB-CG-P-PTX02 | RG: rg-euw-gb-cg-p-ptx | Sub: alz-gb-cg-p-ptx
+[2026-07-01 11:17:14] [INFO] Switched to subscription: alz-gb-cg-p-ptx
+[2026-07-01 11:17:16] [ERROR] Update failed for GB-CG-P-PTX02 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 5e1f13cf-9533-4dda-bfa1-dd8a757d8391
+[2026-07-01 11:17:16] [INFO] Processing: GB-CG-P-SQL30 | RG: rg-euw-gb-cg-p-paragon | Sub: alz-gb-cg-p-paragon
+[2026-07-01 11:17:17] [INFO] Switched to subscription: alz-gb-cg-p-paragon
+[2026-07-01 11:17:18] [ERROR] Update failed for GB-CG-P-SQL30 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 22b85eb3-777b-4666-a979-8e7896b49bac
+[2026-07-01 11:17:18] [INFO] Processing: IN-SG-D-AP006 | RG: rg-inc-in-sg-d-dmap | Sub: alz-in-sg-d-dmap
+[2026-07-01 11:17:19] [INFO] Switched to subscription: alz-in-sg-d-dmap
+[2026-07-01 11:17:51] [SUCCESS] SUCCESS – IN-SG-D-AP006 updated.
+[2026-07-01 11:17:51] [INFO] Processing: IT-LG-P-AP005 | RG: rg-gwc-it-lg-p-infor | Sub: alz-it-lg-p-infor
+[2026-07-01 11:17:53] [INFO] Switched to subscription: alz-it-lg-p-infor
+[2026-07-01 11:17:55] [ERROR] Update failed for IT-LG-P-AP005 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 506be4c1-a2ad-4319-8ba5-935a3f88612b
+[2026-07-01 11:17:55] [INFO] Processing: IT-LG-P-AP006 | RG: rg-gwc-it-lg-p-as400 | Sub: alz-it-lg-p-as400
+[2026-07-01 11:17:57] [INFO] Switched to subscription: alz-it-lg-p-as400
+[2026-07-01 11:17:59] [ERROR] Update failed for IT-LG-P-AP006 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 62a1e9c2-d053-4602-8095-5c030a08faec
+[2026-07-01 11:17:59] [INFO] Processing: NL-HQ-D-AP013 | RG: rg-euw-nl-hq-d-dmap | Sub: alz-nl-hq-d-dmap
+[2026-07-01 11:18:00] [INFO] Switched to subscription: alz-nl-hq-d-dmap
+[2026-07-01 11:18:01] [ERROR] Update failed for NL-HQ-D-AP013 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 252f5cb4-bc61-4b65-8dde-31049fd4b1dd
+[2026-07-01 11:18:01] [INFO] Processing: nl-hq-d-ap017 | RG: rg-euw-nl-hq-d-dmap | Sub: alz-nl-hq-d-dmap
+[2026-07-01 11:18:02] [ERROR] Update failed for nl-hq-d-ap017 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : b22023c4-3d0a-4594-9acd-2aa2557eb02c
+[2026-07-01 11:18:02] [INFO] Processing: NL-HQ-P-AP005 | RG: rg-euw-nl-hq-p-dmap | Sub: alz-nl-hq-p-dmap
+[2026-07-01 11:18:04] [INFO] Switched to subscription: alz-nl-hq-p-dmap
+[2026-07-01 11:18:07] [ERROR] Update failed for NL-HQ-P-AP005 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 2132d278-17fc-4a81-93f9-cf5b3fbf8bea
+[2026-07-01 11:18:07] [INFO] Processing: NL-HQ-P-AP012 | RG: rg-euw-nl-hq-p-iga | Sub: alz-nl-hq-p-iga
+[2026-07-01 11:18:08] [INFO] Switched to subscription: alz-nl-hq-p-iga
+[2026-07-01 11:18:08] [WARNING] NL-HQ-P-AP012 is not a Windows VM – skipping.
+[2026-07-01 11:18:08] [INFO] Processing: NL-HQ-P-AP016 | RG: rg-euw-nl-hq-p-dmap | Sub: alz-nl-hq-p-dmap
+[2026-07-01 11:18:10] [INFO] Switched to subscription: alz-nl-hq-p-dmap
+[2026-07-01 11:18:11] [ERROR] Update failed for NL-HQ-P-AP016 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : a839b377-8084-4d1a-b104-edb952af5d15
+[2026-07-01 11:18:11] [INFO] Processing: NL-HQ-P-AP026 | RG: rg-euw-nl-hq-p-dmap | Sub: alz-nl-hq-p-dmap
+[2026-07-01 11:18:15] [ERROR] Update failed for NL-HQ-P-AP026 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 3d80fa02-6c9b-4093-a17c-6a5de22f6d1e
+[2026-07-01 11:18:15] [INFO] Processing: NL-HQ-P-AP052 | RG: rg-euw-nl-hq-p-pam | Sub: alz-nl-hq-p-pam
+[2026-07-01 11:18:17] [INFO] Switched to subscription: alz-nl-hq-p-pam
+[2026-07-01 11:18:18] [ERROR] Update failed for NL-HQ-P-AP052 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 4b13fc0b-44ed-48df-a528-e940553dbdc3
+[2026-07-01 11:18:18] [INFO] Processing: NL-HQ-P-AP053 | RG: rg-euw-nl-hq-p-pam | Sub: alz-nl-hq-p-pam
+[2026-07-01 11:18:20] [ERROR] Update failed for NL-HQ-P-AP053 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 75de18e4-5ab8-4d55-b0df-2cbab1f5f2bd
+[2026-07-01 11:18:20] [INFO] Processing: NL-HQ-P-AP054 | RG: rg-euw-nl-hq-p-pam | Sub: alz-nl-hq-p-pam
+[2026-07-01 11:18:21] [ERROR] Update failed for NL-HQ-P-AP054 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 1415e639-58f6-4027-aa97-f484d06d183b
+[2026-07-01 11:18:21] [INFO] Processing: NL-HQ-P-AP091 | RG: rg-nl-hq-p-telemetry | Sub: CMP-NL-HQ-M-Telemetry
+[2026-07-01 11:18:22] [INFO] Switched to subscription: CMP-NL-HQ-M-Telemetry
+[2026-07-01 11:18:24] [ERROR] Update failed for NL-HQ-P-AP091 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : be2d23e6-eb98-4582-81ed-867839cb6200
+[2026-07-01 11:18:24] [INFO] Processing: NL-HQ-P-AP092 | RG: rg-nl-hq-p-telemetry | Sub: CMP-NL-HQ-M-Telemetry
+[2026-07-01 11:18:25] [ERROR] Update failed for NL-HQ-P-AP092 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 387e09d1-92c3-4ca4-ad78-3a1a63bb90f9
+[2026-07-01 11:18:25] [INFO] Processing: NL-HQ-P-AP110DR | RG: cmp-west-us-m-ads | Sub: GLOB-SHVE-ACT-SPOKE-WEST
+[2026-07-01 11:18:26] [INFO] Switched to subscription: GLOB-SHVE-ACT-SPOKE-WEST
+[2026-07-01 11:18:33] [ERROR] Update failed for NL-HQ-P-AP110DR : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : cd6b6485-e905-44b5-a2c3-eb0fb9044ca1
+[2026-07-01 11:18:33] [INFO] Processing: NL-HQ-S-AP059 | RG: rg-euw-nl-hq-s-test | Sub: alz-nl-hq-s-ccoeadm-sva
+[2026-07-01 11:18:34] [INFO] Switched to subscription: alz-nl-hq-s-ccoeadm-sva
+[2026-07-01 11:18:35] [WARNING] NL-HQ-S-AP059 is not a Windows VM – skipping.
+[2026-07-01 11:18:35] [INFO] Processing: NL-HQ-S-AP061 | RG: rg-ins-nl-hq-d-ccoeresh | Sub: alz-nl-hq-s-ccoeadm-resh
+[2026-07-01 11:18:36] [INFO] Switched to subscription: alz-nl-hq-s-ccoeadm-resh
+[2026-07-01 11:18:37] [WARNING] NL-HQ-S-AP061 is not a Windows VM – skipping.
+[2026-07-01 11:18:37] [INFO] Processing: NL-HQ-S-AP062 | RG: rg-euw-nl-hq-s-test | Sub: alz-nl-hq-s-ccoeadm-sva
+[2026-07-01 11:18:39] [INFO] Switched to subscription: alz-nl-hq-s-ccoeadm-sva
+[2026-07-01 11:18:39] [ERROR] VM not found – NL-HQ-S-AP062 in rg-euw-nl-hq-s-test : The Resource 'Microsoft.Compute/virtualMachines/NL-HQ-S-AP062' under resource group 'rg-euw-nl-hq-s-test' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorCode: ResourceNotFound
+ErrorMessage: The Resource 'Microsoft.Compute/virtualMachines/NL-HQ-S-AP062' under resource group 'rg-euw-nl-hq-s-test' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 6369b66e-f0fb-4877-bd7a-d86ee8c491a9
+[2026-07-01 11:18:39] [INFO] Processing: NL-HQ-T-AP006 | RG: rg-euw-nl-hq-t-dmap | Sub: alz-nl-hq-d-dmap
+[2026-07-01 11:18:40] [INFO] Switched to subscription: alz-nl-hq-d-dmap
+[2026-07-01 11:18:42] [ERROR] Update failed for NL-HQ-T-AP006 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 7dd69d22-6199-413a-aa06-8dabce7529a8
+[2026-07-01 11:18:42] [INFO] Processing: NL-HQ-T-IT004 | RG: rg-euw-nl-hq-d-ccoe | Sub: alz-nl-hq-d-ccoe
+[2026-07-01 11:18:43] [INFO] Switched to subscription: alz-nl-hq-d-ccoe
+[2026-07-01 11:19:17] [SUCCESS] SUCCESS – NL-HQ-T-IT004 updated.
+[2026-07-01 11:19:17] [INFO] Processing: NQ-HQ-T-AP02 | RG: rg-nl-hq-t-telemetry | Sub: CMP-NL-HQ-M-Telemetry
+[2026-07-01 11:19:18] [INFO] Switched to subscription: CMP-NL-HQ-M-Telemetry
+[2026-07-01 11:19:19] [ERROR] Update failed for NQ-HQ-T-AP02 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : fc9fc6a1-8347-4968-9142-3b3c9330c219
+[2026-07-01 11:19:19] [INFO] Processing: PL-GP-D-AP003 | RG: rg-euw-pl-gp-d-dmap | Sub: alz-pl-gp-d-dmap
+[2026-07-01 11:19:21] [INFO] Switched to subscription: alz-pl-gp-d-dmap
+[2026-07-01 11:19:54] [SUCCESS] SUCCESS – PL-GP-D-AP003 updated.
+[2026-07-01 11:19:54] [INFO] Processing: PL-GP-P-AP004 | RG: rg-euw-pl-gp-p-dmap | Sub: alz-pl-gp-p-dmap
+[2026-07-01 11:19:56] [INFO] Switched to subscription: alz-pl-gp-p-dmap
+[2026-07-01 11:20:28] [SUCCESS] SUCCESS – PL-GP-P-AP004 updated.
+[2026-07-01 11:20:28] [INFO] Processing: PL-GP-P-AP005 | RG: rg-euw-pl-gp-p-eea | Sub: CIP-PL-GP-P-AP001
+[2026-07-01 11:20:30] [INFO] Switched to subscription: CIP-PL-GP-P-AP001
+[2026-07-01 11:20:31] [ERROR] Update failed for PL-GP-P-AP005 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 04bd796f-14af-40e7-a0ff-408a98e91ed4
+[2026-07-01 11:20:31] [INFO] Processing: S-BR-M-DC004 | RG: cmp-south-br-m-ads | Sub: GLOB-SHVE-ACT-SPOKE-SOUTH
+[2026-07-01 11:20:32] [INFO] Switched to subscription: GLOB-SHVE-ACT-SPOKE-SOUTH
+[2026-07-01 11:22:40] [SUCCESS] SUCCESS – S-BR-M-DC004 updated.
+[2026-07-01 11:22:40] [INFO] Processing: S-BR-M-DC005 | RG: cmp-south-br-m-ads | Sub: GLOB-SHVE-ACT-SPOKE-SOUTH
+[2026-07-01 11:24:48] [SUCCESS] SUCCESS – S-BR-M-DC005 updated.
+[2026-07-01 11:24:48] [INFO] Processing: TR-IG-D-AP003 | RG: rg-gwc-tr-ig-d-sapgrc | Sub: alz-tr-ig-d-sapgrc
+[2026-07-01 11:24:49] [INFO] Switched to subscription: alz-tr-ig-d-sapgrc
+[2026-07-01 11:26:57] [SUCCESS] SUCCESS – TR-IG-D-AP003 updated.
+[2026-07-01 11:26:57] [INFO] Processing: TR-IG-P-AP002 | RG: rg-gwc-tr-ig-p-saps4 | Sub: alz-tr-ig-p-saps4
+[2026-07-01 11:26:58] [INFO] Switched to subscription: alz-tr-ig-p-saps4
+[2026-07-01 11:29:38] [SUCCESS] SUCCESS – TR-IG-P-AP002 updated.
+[2026-07-01 11:29:38] [INFO] Processing: TR-IG-P-AP003 | RG: rg-gwc-tr-ig-p-saps4 | Sub: alz-tr-ig-p-saps4
+[2026-07-01 11:31:45] [SUCCESS] SUCCESS – TR-IG-P-AP003 updated.
+[2026-07-01 11:31:45] [INFO] Processing: TR-IG-P-AP004 | RG: rg-gwc-tr-ig-p-sapcrm | Sub: alz-tr-ig-p-sapcrm
+[2026-07-01 11:31:46] [INFO] Switched to subscription: alz-tr-ig-p-sapcrm
+[2026-07-01 11:33:53] [SUCCESS] SUCCESS – TR-IG-P-AP004 updated.
+[2026-07-01 11:33:53] [INFO] Processing: TR-IG-P-AP005 | RG: rg-gwc-tr-ig-p-sapcrm | Sub: alz-tr-ig-p-sapcrm
+[2026-07-01 11:35:59] [SUCCESS] SUCCESS – TR-IG-P-AP005 updated.
+[2026-07-01 11:35:59] [INFO] Processing: TR-IG-P-AP006 | RG: rg-gwc-tr-ig-p-sapgrc | Sub: alz-tr-ig-p-sapgrc
+[2026-07-01 11:36:01] [INFO] Switched to subscription: alz-tr-ig-p-sapgrc
+[2026-07-01 11:38:08] [SUCCESS] SUCCESS – TR-IG-P-AP006 updated.
+[2026-07-01 11:38:08] [INFO] Processing: TR-IG-P-AP007 | RG: rg-gwc-tr-ig-p-sappo | Sub: alz-tr-ig-p-sappo
+[2026-07-01 11:38:10] [INFO] Switched to subscription: alz-tr-ig-p-sappo
+[2026-07-01 11:40:17] [SUCCESS] SUCCESS – TR-IG-P-AP007 updated.
+[2026-07-01 11:40:17] [INFO] Processing: TR-IG-P-AP008 | RG: rg-gwc-tr-ig-p-sapcloud | Sub: alz-tr-ig-p-shared
+[2026-07-01 11:40:19] [INFO] Switched to subscription: alz-tr-ig-p-shared
+[2026-07-01 11:42:25] [SUCCESS] SUCCESS – TR-IG-P-AP008 updated.
+[2026-07-01 11:42:25] [INFO] Processing: TR-IG-P-AP010 | RG: rg-gwc-tr-ig-p-sapbw | Sub: alz-tr-ig-p-sapbw
+[2026-07-01 11:42:27] [INFO] Switched to subscription: alz-tr-ig-p-sapbw
+[2026-07-01 11:44:37] [SUCCESS] SUCCESS – TR-IG-P-AP010 updated.
+[2026-07-01 11:44:37] [INFO] Processing: UP-PP-T-RCC07 | RG: rg-usc-us-pp-t-rcc | Sub: alz-us-pp-d-rcc
+[2026-07-01 11:44:39] [INFO] Switched to subscription: alz-us-pp-d-rcc
+[2026-07-01 11:44:41] [ERROR] Update failed for UP-PP-T-RCC07 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: Bad Request
+OperationID : c83c95cf-9e07-4ba2-8519-8ca92a2855f5
+[2026-07-01 11:44:41] [INFO] Processing: US-PP-D-RCC01 | RG: rg-usc-us-pp-d-rcc | Sub: alz-us-pp-d-rcc
+[2026-07-01 11:44:43] [ERROR] Update failed for US-PP-D-RCC01 : The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: Bad Request
+OperationID : 0d98950a-eabc-422b-bf30-40f7109cb71b
+[2026-07-01 11:44:43] [INFO] ==========================================
+[2026-07-01 11:44:43] [INFO] Done. Total: 48 | Success: 17 | Failed: 28 | Skipped: 3
+[2026-07-01 11:44:43] [INFO] Log saved to: .\VM_PatchUpdate_20260701_111527.log
+[2026-07-01 11:44:43] [INFO] Results CSV: .\VM_PatchUpdate_20260701_111527_Results.csv

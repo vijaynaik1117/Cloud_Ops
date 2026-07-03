@@ -1,0 +1,4 @@
+"VMName","SubscriptionName","ResourceGroup","Status","Reason"
+"NL-HQ-A-GE001","alz-nl-hq-p-genai","rg-gwc-nl-hq-a-genai","SUCCESS",""
+"NL-HQ-D-AP002","alz-nl-hq-d-dmap","rg-euw-nl-hq-d-dmap","SUCCESS",""
+"NL-HQ-D-AP012","alz-nl-hq-d-dmapstore","rg-euw-nl-hq-d-dmapstore","SUCCESS",""

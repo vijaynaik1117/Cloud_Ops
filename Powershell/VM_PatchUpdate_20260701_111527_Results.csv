@@ -1,0 +1,217 @@
+"VMName","SubscriptionName","ResourceGroup","Status","Reason"
+"CG-GB-D-PRG01","alz-gb-cg-d-paragon","rg-euw-gb-cg-d-paragon","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 6af3a431-e092-48c0-8ce0-a4bb81f721de"
+"FR-SR-T-DB001","alz-fr-sr-d-sql","rg-euw-fr-sr-t-sql","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 81225ac6-782a-4c13-b31f-0452932687d5"
+"FR-SRM-P-AP001","alz-fr-sr-p-dmap","rg-euw-fr-srm-p-dmap","SUCCESS",""
+"FR-SRM-T-SAP01","alz-fr-sr-d-sap","rg-euw-fr-sr-t-sap","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 6d8411f9-2de2-47dd-8508-56b49154e5eb"
+"FRLDMSNAV16-P","alz-fr-sr-p-navision","rg-euw-fr-sr-p-navision","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 19d335bb-5168-44ff-8620-231f8c4bdf29"
+"GB-CG-D-PTX01","alz-gb-cg-d-ptx","rg-euw-gb-cg-d-ptx","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 50a0945d-1da7-42e8-9070-b4701b98670e"
+"GB-CG-P-AP015","alz-gb-cg-p-aton","rg-euw-gb-cg-p-atonrams","SUCCESS",""
+"GB-CG-P-BAAS01","CIP-GB-CG-P-AP001","rg-gb-cg-p-baas","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 8f15b7fa-15ed-40be-a396-b03482fd7c85"
+"GB-CG-P-PRG01","alz-gb-cg-p-paragon","rg-euw-gb-cg-p-paragon","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 5286a4db-0b78-417d-a539-37422d5ae294"
+"GB-CG-P-PTX02","alz-gb-cg-p-ptx","rg-euw-gb-cg-p-ptx","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 5e1f13cf-9533-4dda-bfa1-dd8a757d8391"
+"GB-CG-P-SQL30","alz-gb-cg-p-paragon","rg-euw-gb-cg-p-paragon","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 22b85eb3-777b-4666-a979-8e7896b49bac"
+"IN-SG-D-AP006","alz-in-sg-d-dmap","rg-inc-in-sg-d-dmap","SUCCESS",""
+"IT-LG-P-AP005","alz-it-lg-p-infor","rg-gwc-it-lg-p-infor","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 506be4c1-a2ad-4319-8ba5-935a3f88612b"
+"IT-LG-P-AP006","alz-it-lg-p-as400","rg-gwc-it-lg-p-as400","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 62a1e9c2-d053-4602-8095-5c030a08faec"
+"NL-HQ-D-AP013","alz-nl-hq-d-dmap","rg-euw-nl-hq-d-dmap","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 252f5cb4-bc61-4b65-8dde-31049fd4b1dd"
+"nl-hq-d-ap017","alz-nl-hq-d-dmap","rg-euw-nl-hq-d-dmap","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : b22023c4-3d0a-4594-9acd-2aa2557eb02c"
+"NL-HQ-P-AP005","alz-nl-hq-p-dmap","rg-euw-nl-hq-p-dmap","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 2132d278-17fc-4a81-93f9-cf5b3fbf8bea"
+"NL-HQ-P-AP012","alz-nl-hq-p-iga","rg-euw-nl-hq-p-iga","SKIPPED","Not a Windows VM"
+"NL-HQ-P-AP016","alz-nl-hq-p-dmap","rg-euw-nl-hq-p-dmap","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : a839b377-8084-4d1a-b104-edb952af5d15"
+"NL-HQ-P-AP026","alz-nl-hq-p-dmap","rg-euw-nl-hq-p-dmap","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 3d80fa02-6c9b-4093-a17c-6a5de22f6d1e"
+"NL-HQ-P-AP052","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pam","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 4b13fc0b-44ed-48df-a528-e940553dbdc3"
+"NL-HQ-P-AP053","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pam","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 75de18e4-5ab8-4d55-b0df-2cbab1f5f2bd"
+"NL-HQ-P-AP054","alz-nl-hq-p-pam","rg-euw-nl-hq-p-pam","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 1415e639-58f6-4027-aa97-f484d06d183b"
+"NL-HQ-P-AP091","CMP-NL-HQ-M-Telemetry","rg-nl-hq-p-telemetry","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : be2d23e6-eb98-4582-81ed-867839cb6200"
+"NL-HQ-P-AP092","CMP-NL-HQ-M-Telemetry","rg-nl-hq-p-telemetry","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 387e09d1-92c3-4ca4-ad78-3a1a63bb90f9"
+"NL-HQ-P-AP110DR","GLOB-SHVE-ACT-SPOKE-WEST","cmp-west-us-m-ads","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : cd6b6485-e905-44b5-a2c3-eb0fb9044ca1"
+"NL-HQ-S-AP059","alz-nl-hq-s-ccoeadm-sva","rg-euw-nl-hq-s-test","SKIPPED","Not a Windows VM"
+"NL-HQ-S-AP061","alz-nl-hq-s-ccoeadm-resh","rg-ins-nl-hq-d-ccoeresh","SKIPPED","Not a Windows VM"
+"NL-HQ-S-AP062","alz-nl-hq-s-ccoeadm-sva","rg-euw-nl-hq-s-test","FAILED","VM not found: The Resource 'Microsoft.Compute/virtualMachines/NL-HQ-S-AP062' under resource group 'rg-euw-nl-hq-s-test' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorCode: ResourceNotFound
+ErrorMessage: The Resource 'Microsoft.Compute/virtualMachines/NL-HQ-S-AP062' under resource group 'rg-euw-nl-hq-s-test' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix
+ErrorTarget: 
+StatusCode: 404
+ReasonPhrase: Not Found
+OperationID : 6369b66e-f0fb-4877-bd7a-d86ee8c491a9"
+"NL-HQ-T-AP006","alz-nl-hq-d-dmap","rg-euw-nl-hq-t-dmap","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 7dd69d22-6199-413a-aa06-8dabce7529a8"
+"NL-HQ-T-IT004","alz-nl-hq-d-ccoe","rg-euw-nl-hq-d-ccoe","SUCCESS",""
+"NQ-HQ-T-AP02","CMP-NL-HQ-M-Telemetry","rg-nl-hq-t-telemetry","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : fc9fc6a1-8347-4968-9142-3b3c9330c219"
+"PL-GP-D-AP003","alz-pl-gp-d-dmap","rg-euw-pl-gp-d-dmap","SUCCESS",""
+"PL-GP-P-AP004","alz-pl-gp-p-dmap","rg-euw-pl-gp-p-dmap","SUCCESS",""
+"PL-GP-P-AP005","CIP-PL-GP-P-AP001","rg-euw-pl-gp-p-eea","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: 
+OperationID : 04bd796f-14af-40e7-a0ff-408a98e91ed4"
+"S-BR-M-DC004","GLOB-SHVE-ACT-SPOKE-SOUTH","cmp-south-br-m-ads","SUCCESS",""
+"S-BR-M-DC005","GLOB-SHVE-ACT-SPOKE-SOUTH","cmp-south-br-m-ads","SUCCESS",""
+"TR-IG-D-AP003","alz-tr-ig-d-sapgrc","rg-gwc-tr-ig-d-sapgrc","SUCCESS",""
+"TR-IG-P-AP002","alz-tr-ig-p-saps4","rg-gwc-tr-ig-p-saps4","SUCCESS",""
+"TR-IG-P-AP003","alz-tr-ig-p-saps4","rg-gwc-tr-ig-p-saps4","SUCCESS",""
+"TR-IG-P-AP004","alz-tr-ig-p-sapcrm","rg-gwc-tr-ig-p-sapcrm","SUCCESS",""
+"TR-IG-P-AP005","alz-tr-ig-p-sapcrm","rg-gwc-tr-ig-p-sapcrm","SUCCESS",""
+"TR-IG-P-AP006","alz-tr-ig-p-sapgrc","rg-gwc-tr-ig-p-sapgrc","SUCCESS",""
+"TR-IG-P-AP007","alz-tr-ig-p-sappo","rg-gwc-tr-ig-p-sappo","SUCCESS",""
+"TR-IG-P-AP008","alz-tr-ig-p-shared","rg-gwc-tr-ig-p-sapcloud","SUCCESS",""
+"TR-IG-P-AP010","alz-tr-ig-p-sapbw","rg-gwc-tr-ig-p-sapbw","SUCCESS",""
+"UP-PP-T-RCC07","alz-us-pp-d-rcc","rg-usc-us-pp-t-rcc","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: Bad Request
+OperationID : c83c95cf-9e07-4ba2-8519-8ca92a2855f5"
+"US-PP-D-RCC01","alz-us-pp-d-rcc","rg-usc-us-pp-d-rcc","FAILED","The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorCode: InvalidParameter
+ErrorMessage: The selected VM image is not supported for VM Guest patch operations. Learn more at: https://aka.ms/VMGuestPatchingCompatibility
+ErrorTarget: windowsConfiguration.patchSettings.patchMode
+StatusCode: 400
+ReasonPhrase: Bad Request
+OperationID : 0d98950a-eabc-422b-bf30-40f7109cb71b"

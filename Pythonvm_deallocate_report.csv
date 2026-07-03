@@ -1,7 +1,0 @@
-VMName,Subscription,ResourceGroup,OperationName,EventInitiatedBy,Status,TimeStamp
-admandybrown003,alz-nl-hq-s-ccoeadm-abrowne,devops-labs,Error,"(InvalidSubscriptionId) The provided subscription identifier 'alz-nl-hq-s-ccoeadm-abrowne' is malformed or invalid.
-Code: InvalidSubscriptionId
-Message: The provided subscription identifier 'alz-nl-hq-s-ccoeadm-abrowne' is malformed or invalid.",,
-APERP41-test,alz-br-sg-p-sap,rg-use2-br-sg-p-sap-asr,Error,"(InvalidSubscriptionId) The provided subscription identifier 'alz-br-sg-p-sap' is malformed or invalid.
-Code: InvalidSubscriptionId
-Message: The provided subscription identifier 'alz-br-sg-p-sap' is malformed or invalid.",,
