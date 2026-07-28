@@ -27,8 +27,8 @@ if (-not (Get-AzContext)) {
 # -------------------------
 # Input/Output Paths
 # -------------------------
-$inputFile  = "C:\Users\NaikVija\Scripts\vm_list.xlsx"          # ✅ Update path
-$outputFile = "C:\Users\NaikVija\Scripts\VM_Status_Report.xlsx"
+$inputFile  = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\vm_list.xlsx"        # ✅ Update path
+$outputFile = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\VM_Status_Report.xlsx"
 
 # -------------------------
 # Import Excel Data

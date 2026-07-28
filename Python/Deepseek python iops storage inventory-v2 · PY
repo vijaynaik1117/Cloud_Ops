@@ -846,8 +846,9 @@ def collect_storage_report():
             used_capacity_gb = bytes_to_gb(used_cap_bytes) if used_cap_bytes else "N/A"
             
             # Calculate estimated IOPS and throughput
-            estimated_iops = StorageSKUAnalyzer.calculate_estimated_iops(sku_name, used_capacity_gb if isinstance(used_capacity_gb, (int, float)) else 0)
-            estimated_throughput = StorageSKUAnalyzer.calculate_estimated_throughput(sku_name, used_capacity_gb if isinstance(used_capacity_gb, (int, float)) else 0)
+            sku_name_str = sku_name.value if hasattr(sku_name, "value") else str(sku_name)
+            estimated_iops = StorageSKUAnalyzer.calculate_estimated_iops(sku_name_str, used_capacity_gb if isinstance(used_capacity_gb, (int, float)) else 0)
+            estimated_throughput = StorageSKUAnalyzer.calculate_estimated_throughput(sku_name_str, used_capacity_gb if isinstance(used_capacity_gb, (int, float)) else 0)
             sku_details = StorageSKUAnalyzer.get_sku_details(sku_name)
             
             # Get actual IOPS
@@ -881,7 +882,7 @@ def collect_storage_report():
                 "Kind": kind,
                 
                 # SKU Analysis
-                "SKU": sku_name,
+                "SKU": sku_name_str,
                 "SKU_Tier": sku_details.get("tier", "N/A") if sku_details else "N/A",
                 "SKU_Replication": sku_details.get("replication", "N/A") if sku_details else "N/A",
                 "SKU_Description": sku_details.get("description", "N/A") if sku_details else "N/A",
@@ -923,8 +924,12 @@ def collect_storage_report():
                 "Throughput_Utilization_Percent": round((actual_throughput['average_ingress_mbps'] / estimated_throughput * 100), 2) if actual_throughput and isinstance(estimated_throughput, (int, float)) and estimated_throughput > 0 else "N/A",
                 
                 # Performance Recommendations
-                "Performance_Health": "Healthy" if (actual_iops and actual_iops['average_iops'] < estimated_iops * 0.8) else "Concerning" if actual_iops and actual_iops['average_iops'] > estimated_iops * 0.8 else "Unknown",
-                "Recommendation": cls._get_recommendation(sku_name, actual_iops, estimated_iops, actual_throughput, estimated_throughput) if actual_iops else "Insufficient data",
+                "Performance_Health": (
+                    "Healthy"    if (actual_iops and isinstance(estimated_iops, (int, float)) and estimated_iops > 0 and actual_iops['average_iops'] < estimated_iops * 0.8)
+                    else "Concerning" if (actual_iops and isinstance(estimated_iops, (int, float)) and estimated_iops > 0 and actual_iops['average_iops'] > estimated_iops * 0.8)
+                    else "Unknown"
+                ),
+                "Recommendation": _get_recommendation(sku_name_str, actual_iops, estimated_iops, actual_throughput, estimated_throughput) if actual_iops else "Insufficient data",
             }
             
             subscription_records.append(record)

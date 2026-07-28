@@ -1,0 +1,11 @@
+
+[
+	{
+        "ResourceGroup":"rg-euw-nl-hq-t-privateaccess",
+        "VMName":"NL-HQ-T-IT001"
+    },
+    {
+        "ResourceGroup":"rg-gwc-it-lg-p-infor",
+        "VMName":"IT-LG-T-AP010"
+    }
+]

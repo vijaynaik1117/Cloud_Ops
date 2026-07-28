@@ -11,7 +11,7 @@ Connect-AzAccount
 $InputCSV = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\Disks.csv"
 
 # Output Report
-$OutputCSV = "C:\Temp\Zone_Ind_Disk_Report.csv"
+$OutputCSV = "C:\Users\NaikVija\Scripts\Cloud_Ops\Powershell\Zone_Ind_Disk_Report.csv"
 
 $Results = @()
 
